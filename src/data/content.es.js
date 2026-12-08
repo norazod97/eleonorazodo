@@ -241,9 +241,9 @@ export default {
       process: [
         {
           title: 'Investigación contextual',
-          short: 'Acompañamiento (shadowing) y entrevistas a artesanos trabajando en [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer).',
+          short: 'Acompañamiento (shadowing) y entrevistas a artesanos trabajando en [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/).',
           paragraphs: [
-            'Para comprender las prácticas manuales concretas y situadas de los trabajadores responsables del control de calidad y el acabado de lavabos cerámicos, visitamos la fábrica de [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer). Acompañamos a los trabajadores durante la tarea (shadowing) y los entrevistamos para identificar las buenas prácticas y las dificultades inherentes a la tarea manual, y observamos cómo el entorno físico condiciona su trabajo. La planta es ruidosa y sucia, por lo que elegimos una retroalimentación visual en lugar de auditiva para la interfaz.',
+            'Para comprender las prácticas manuales concretas y situadas de los trabajadores responsables del control de calidad y el acabado de lavabos cerámicos, visitamos la fábrica de [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/). Acompañamos a los trabajadores durante la tarea (shadowing) y los entrevistamos para identificar las buenas prácticas y las dificultades inherentes a la tarea manual, y observamos cómo el entorno físico condiciona su trabajo. La planta es ruidosa y sucia, por lo que elegimos una retroalimentación visual en lugar de auditiva para la interfaz.',
           ],
         },
         {

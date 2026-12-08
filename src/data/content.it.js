@@ -241,9 +241,9 @@ export default {
       process: [
         {
           title: 'Contextual inquiry',
-          short: 'Affiancati (shadowing) e intervistati gli artigiani al lavoro presso [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer).',
+          short: 'Affiancati (shadowing) e intervistati gli artigiani al lavoro presso [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/).',
           paragraphs: [
-            'Per comprendere le pratiche manuali concrete e situate degli operai responsabili del controllo qualità e della rifinitura dei lavabi in ceramica, abbiamo visitato la fabbrica di [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer). Abbiamo affiancato gli operai durante il compito (shadowing) e li abbiamo intervistati per identificare le buone pratiche e le difficoltà intrinseche del compito manuale, osservando come l’ambiente fisico plasma il loro lavoro. Il reparto è rumoroso e sporco, quindi abbiamo scelto un feedback visivo anziché uditivo per l’interfaccia.',
+            'Per comprendere le pratiche manuali concrete e situate degli operai responsabili del controllo qualità e della rifinitura dei lavabi in ceramica, abbiamo visitato la fabbrica di [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/). Abbiamo affiancato gli operai durante il compito (shadowing) e li abbiamo intervistati per identificare le buone pratiche e le difficoltà intrinseche del compito manuale, osservando come l’ambiente fisico plasma il loro lavoro. Il reparto è rumoroso e sporco, quindi abbiamo scelto un feedback visivo anziché uditivo per l’interfaccia.',
           ],
         },
         {

@@ -375,13 +375,13 @@ export const projects = [
     process: [
       {
         title: 'Contextual inquiry',
-        short: 'Shadowed and interviewed craftsmen at work at [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer).',
+        short: 'Shadowed and interviewed craftsmen at work at [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/).',
         stack: true,
         imagesUnderText: 1,
         images: ['images/inquiry.gif', 'images/ait-factory-visit.jpg'],
         imageAlts: ['A worker polishing a washbasin by hand', 'A worker showing the sanding tool next to a washbasin, face pixelated'],
         paragraphs: [
-          'To understand the concrete and situated manual practices of workers responsible for the quality control and refinement of ceramic washbasins, we visited the [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) factory. We shadowed and interviewed the workers to identify best practices and inherent difficulties involved in the manual task, and observed how the physical environment shapes their work. The shop floor is noisy and dirty, so we chose visual feedback over auditory feedback for the interface.',
+          'To understand the concrete and situated manual practices of workers responsible for the quality control and refinement of ceramic washbasins, we visited the [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/) factory. We shadowed and interviewed the workers to identify best practices and inherent difficulties involved in the manual task, and observed how the physical environment shapes their work. The shop floor is noisy and dirty, so we chose visual feedback over auditory feedback for the interface.',
         ],
       },
       {

@@ -241,9 +241,9 @@ export default {
       process: [
         {
           title: 'Contextueel onderzoek',
-          short: 'Vakmensen aan het werk bij [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) geschaduwd en geïnterviewd.',
+          short: 'Vakmensen aan het werk bij [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/) geschaduwd en geïnterviewd.',
           paragraphs: [
-            'Om de concrete en gesitueerde handmatige praktijken te begrijpen van werknemers die verantwoordelijk zijn voor de kwaliteitscontrole en afwerking van keramische wastafels, bezochten we de fabriek van [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer). We schaduwden en interviewden de werknemers om goede praktijken en inherente moeilijkheden van de handmatige taak in kaart te brengen, en observeerden hoe de fysieke omgeving hun werk vormgeeft. De werkvloer is lawaaierig en vuil, daarom kozen we voor visuele in plaats van auditieve feedback in de interface.',
+            'Om de concrete en gesitueerde handmatige praktijken te begrijpen van werknemers die verantwoordelijk zijn voor de kwaliteitscontrole en afwerking van keramische wastafels, bezochten we de fabriek van [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/). We schaduwden en interviewden de werknemers om goede praktijken en inherente moeilijkheden van de handmatige taak in kaart te brengen, en observeerden hoe de fysieke omgeving hun werk vormgeeft. De werkvloer is lawaaierig en vuil, daarom kozen we voor visuele in plaats van auditieve feedback in de interface.',
           ],
         },
         {
