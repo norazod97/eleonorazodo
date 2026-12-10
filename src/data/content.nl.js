@@ -3,10 +3,10 @@
 
 export default {
   profile: {
-    tagline: 'Onderzoeker in mens-robotsamenwerking:\nik onderzoek hoe mensen interacteren met fysieke AI',
+    tagline: 'Onderzoeker in mens-robotsamenwerking:\nik onderzoek hoe mensen interacteren met fysieke AI.',
     keepTogether: ['mens-robotsamenwerking', 'fysieke AI'],
     offer: {
-      title: 'Wat ik mijn werkgever te bieden heb',
+      title: 'Wat ik mijn werkgever te bieden heb:',
       items: [
         'Leervermogen en intellectuele eerlijkheid, met een nieuwsgierige en reflectieve houding.',
         'Lateraal denken voor creatieve probleemoplossing.',
@@ -84,7 +84,7 @@ export default {
       subtitle: 'Mens-machine-interfaces ontwerpen om multi-robotcellen voor booglassen op maat aan te sturen',
       location: 'Eindhoven, Nederland',
       summary:
-        'Een ontwerpgerichte casestudy met gemengde methoden over hoe AI-gestuurde lascellen met meerdere robots het werk van operators zullen veranderen, en hoe interfaces hun autonomie en competentie kunnen ondersteunen in plaats van uithollen.',
+        'Een ontwerpgerichte casestudy met gemengde methoden over hoe AI-gestuurde lascellen met meerdere robots het werk van operators zullen veranderen, en hoe interfaces hun gevoel van autonomie en competentie kunnen ondersteunen.',
       role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'Het project COROB (Cooperative robotics powered by AI and data for flexible production cells) wordt gefinancierd door het ',

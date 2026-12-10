@@ -3,10 +3,10 @@
 
 export default {
   profile: {
-    tagline: 'Investigadora en colaboración humano-robot:\ninvestigo cómo interactúan las personas con la IA física',
+    tagline: 'Investigadora en colaboración humano-robot:\ninvestigo cómo interactúan las personas con la IA física.',
     keepTogether: ['colaboración humano-robot', 'la IA física'],
     offer: {
-      title: 'Lo que ofrezco a mi empleador',
+      title: 'Lo que ofrezco a mi empleador:',
       items: [
         'Capacidad de aprendizaje y honestidad intelectual, con un enfoque curioso y reflexivo.',
         'Pensamiento lateral para resolver problemas de forma creativa.',
@@ -84,7 +84,7 @@ export default {
       subtitle: 'Diseñar interfaces hombre-máquina para controlar células multirrobot de soldadura por arco a medida',
       location: 'Eindhoven, Países Bajos',
       summary:
-        'Un caso de estudio de diseño con métodos mixtos sobre cómo las células de soldadura multirrobot impulsadas por IA cambiarán el trabajo de los operarios, y cómo las interfaces pueden apoyar su autonomía y competencia en lugar de erosionarlas.',
+        'Un caso de estudio de diseño con métodos mixtos sobre cómo las células de soldadura multirrobot impulsadas por IA cambiarán el trabajo de los operarios, y cómo las interfaces pueden apoyar su sentido de autonomía y competencia.',
       role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'El proyecto COROB (Cooperative robotics powered by AI and data for flexible production cells) está financiado por el programa ',

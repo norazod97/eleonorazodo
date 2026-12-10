@@ -4,10 +4,10 @@
 
 export default {
   profile: {
-    tagline: 'Chercheuse en collaboration humain-robot :\nj’étudie comment les humains interagissent avec l’IA physique',
+    tagline: 'Chercheuse en collaboration humain-robot :\nj’étudie comment les humains interagissent avec l’IA physique.',
     keepTogether: ['collaboration humain-robot', 'l’IA physique'],
     offer: {
-      title: 'Ce que j’apporte à mon employeur',
+      title: 'Ce que j’apporte à mon employeur :',
       items: [
         'Capacité d’apprentissage et honnêteté intellectuelle, avec une approche curieuse et réflexive.',
         'Pensée latérale pour résoudre les problèmes de façon créative.',
@@ -85,7 +85,7 @@ export default {
       subtitle: 'Concevoir des interfaces homme-machine pour piloter des cellules multi-robots de soudage à l’arc sur mesure',
       location: 'Eindhoven, Pays-Bas',
       summary:
-        'Une étude de cas de conception à méthodes mixtes sur la façon dont des cellules de soudage multi-robots pilotées par l’IA vont transformer le travail des opérateurs, et sur la manière dont les interfaces peuvent soutenir leur autonomie et leur compétence au lieu de les éroder.',
+        'Une étude de cas de conception à méthodes mixtes sur la façon dont des cellules de soudage multi-robots pilotées par l’IA vont transformer le travail des opérateurs, et sur la manière dont les interfaces peuvent soutenir leur sentiment d’autonomie et de compétence.',
       role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'Le projet COROB (Cooperative robotics powered by AI and data for flexible production cells) est financé par le programme ',

@@ -3,10 +3,10 @@
 
 export default {
   profile: {
-    tagline: 'Ricercatrice nella collaborazione umano-robot:\nstudio come le persone interagiscono con la Physical AI',
+    tagline: 'Ricercatrice nella collaborazione umano-robot:\nstudio come le persone interagiscono con la Physical AI.',
     keepTogether: ['collaborazione umano-robot', 'Physical AI'],
     offer: {
-      title: 'Cosa offro al mio datore di lavoro',
+      title: 'Cosa offro al mio datore di lavoro:',
       items: [
         'Capacità di apprendimento e onestà intellettuale, con un approccio curioso e riflessivo.',
         'Pensiero laterale per risolvere i problemi in modo creativo.',
@@ -84,7 +84,7 @@ export default {
       subtitle: 'Progettare interfacce umano-macchina per controllare celle multi-robot per la saldatura ad arco su misura',
       location: 'Eindhoven, Paesi Bassi',
       summary:
-        'Un caso studio di design a metodi misti su come le celle di saldatura multi-robot basate sull’IA cambieranno il lavoro degli operatori, e su come le interfacce possano sostenerne l’autonomia e la competenza invece di eroderle.',
+        'Un caso studio di design a metodi misti su come le celle di saldatura multi-robot basate sull’IA cambieranno il lavoro degli operatori, e su come le interfacce possano sostenerne il senso di autonomia e di competenza.',
       role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'Il progetto COROB (Cooperative robotics powered by AI and data for flexible production cells) è finanziato dal programma ',

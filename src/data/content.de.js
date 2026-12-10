@@ -3,10 +3,10 @@
 
 export default {
   profile: {
-    tagline: 'Forscherin im Bereich Mensch-Roboter-Kollaboration:\nIch untersuche, wie Menschen mit physischer KI interagieren',
+    tagline: 'Forscherin im Bereich Mensch-Roboter-Kollaboration:\nIch untersuche, wie Menschen mit physischer KI interagieren.',
     keepTogether: ['Mensch-Roboter-Kollaboration', 'physischer KI'],
     offer: {
-      title: 'Was ich meinem Arbeitgeber biete',
+      title: 'Was ich meinem Arbeitgeber biete:',
       items: [
         'Lernfähigkeit und intellektuelle Ehrlichkeit, mit einer neugierigen und reflektierten Herangehensweise.',
         'Laterales Denken für kreatives Problemlösen.',
@@ -84,7 +84,7 @@ export default {
       subtitle: 'Mensch-Maschine-Schnittstellen zur Steuerung von Multi-Roboter-Zellen für das kundenspezifische Lichtbogenschweißen gestalten',
       location: 'Eindhoven, Niederlande',
       summary:
-        'Eine Design-Fallstudie mit gemischten Methoden darüber, wie KI-gestützte Mehrroboter-Schweißzellen die Arbeit von Bedienern verändern werden und wie Schnittstellen ihre Autonomie und Kompetenz stärken können, statt sie auszuhöhlen.',
+        'Eine Design-Fallstudie mit gemischten Methoden darüber, wie KI-gestützte Mehrroboter-Schweißzellen die Arbeit von Bedienern verändern werden und wie Schnittstellen ihr Gefühl von Autonomie und Kompetenz stärken können.',
       role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'Das Projekt COROB (Cooperative robotics powered by AI and data for flexible production cells) wird im Rahmen des EU-Programms ',
