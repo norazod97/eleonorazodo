@@ -80,7 +80,7 @@ export default {
 
   projects: [
     {
-      title: 'Rafforzare l’autonomia e la competenza dei saldatori di fronte all’automazione',
+      title: 'Potenziare l’autonomia e la competenza dei saldatori di fronte all’automazione',
       subtitle: 'Progettare interfacce umano-macchina per controllare celle multi-robot per la saldatura ad arco su misura',
       location: 'Eindhoven, Paesi Bassi',
       summary:
