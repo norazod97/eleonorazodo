@@ -149,9 +149,9 @@ export default function ProjectDetail() {
           ))}
         </Grid>
         {p.funding && (
-          <Stack direction="row" spacing={1.25} alignItems="flex-start" sx={{ mt: 3, maxWidth: 820, color: 'text.secondary' }}>
+          <Stack direction="row" spacing={1.25} alignItems="flex-start" sx={{ mt: 3, color: 'text.secondary' }}>
             <AccountBalanceOutlinedIcon fontSize="small" sx={{ mt: '2px' }} />
-            <Typography variant="body2" sx={{ lineHeight: 1.6 }}>
+            <Typography variant="body2" sx={{ lineHeight: 1.6, maxWidth: 'none' }}>
               {p.funding.before}
               <Link href={p.funding.url} target="_blank" rel="noopener">{p.funding.linkText}</Link>
               {p.funding.after}
