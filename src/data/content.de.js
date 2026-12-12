@@ -212,7 +212,7 @@ export default {
         'An einem funktionalen Prototyp der Benutzeroberfläche arbeiten (mit modernen Frontend-Frameworks), der über industrielle IIoT-Netzwerkprotokolle mit dem digitalen Zwilling der Mehrroboterzellen kommuniziert. Neue Literatur zum Einsatz von ML bei der Automatisierung des kundenspezifischen Lichtbogenschweißens in das Prototypdesign einbeziehen und Lösungen der erklärbaren KI erkunden, um das Verständnis der Nutzer für KI-Vorhersagen zu verbessern.',
         'Ihn in einer Wizard-of-Oz-Laborstudie mit den Zielgruppen testen.',
         'Zwei Konfigurationen vergleichen, die sich in der Art der Unterstützung für die Nutzer unterscheiden.',
-        'Die UX mit validierten Skalen zur Mensch-Roboter-Kollaboration und zur Mensch-KI-Interaktion bewerten.',
+        'Die UX mit validierten Skalen bewerten, um die Qualität der Mensch-Roboter-Kollaboration und der Mensch-KI-Interaktion zu messen.',
       ],
     },
     {

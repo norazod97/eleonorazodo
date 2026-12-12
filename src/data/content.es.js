@@ -212,7 +212,7 @@ export default {
         'Trabajar en un prototipo funcional de la interfaz (con frameworks modernos de desarrollo front-end) que pueda conectarse al gemelo digital de las células multirrobot mediante protocolos industriales de red IIoT. Integrar en el diseño del prototipo nueva literatura sobre la aplicación del ML a la automatización de la soldadura por arco a medida, y explorar soluciones de IA explicable para mejorar la comprensión del usuario de las predicciones de la IA.',
         'Probarlo en un estudio de laboratorio de Mago de Oz con los grupos de usuarios objetivo.',
         'Comparar dos configuraciones que difieren en el tipo de asistencia ofrecida al usuario.',
-        'Evaluar la UX con escalas validadas sobre colaboración humano-robot e interacción humano-IA.',
+        'Evaluar la UX con escalas validadas para medir la calidad de la colaboración humano-robot y de la interacción humano-IA.',
       ],
     },
     {

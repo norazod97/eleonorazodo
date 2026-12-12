@@ -213,7 +213,7 @@ export default {
         'Travailler sur un prototype fonctionnel de l’interface (avec des frameworks front-end modernes) qui se connecte au jumeau numérique des cellules multi-robots via des protocoles réseau industriels IIoT. Intégrer dans la conception du prototype de nouveaux travaux sur l’application du ML à l’automatisation du soudage à l’arc sur mesure, et explorer des solutions d’IA explicable pour mieux faire comprendre aux utilisateurs les prédictions de l’IA.',
         'Le tester lors d’une étude en laboratoire en Magicien d’Oz avec les groupes d’utilisateurs cibles.',
         'Comparer deux configurations qui diffèrent par le type d’assistance offerte à l’utilisateur.',
-        'Évaluer l’UX avec des échelles validées sur la collaboration humain-robot et l’interaction humain-IA.',
+        'Évaluer l’UX avec des échelles validées pour mesurer la qualité de la collaboration humain-robot et de l’interaction humain-IA.',
       ],
     },
     {

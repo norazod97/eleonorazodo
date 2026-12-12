@@ -212,7 +212,7 @@ export default {
         'Lavorare a un prototipo funzionale dell’interfaccia (con framework moderni di sviluppo front-end) collegabile al digital twin delle celle multi-robot tramite protocolli di rete industriali IIoT. Integrare nel design del prototipo nuova letteratura sull’applicazione del ML all’automazione della saldatura ad arco su misura, ed esplorare soluzioni di AI spiegabile per migliorare la comprensione delle previsioni dell’AI da parte degli utenti.',
         'Testarlo in uno studio di laboratorio Wizard-of-Oz con i gruppi di utenti target.',
         'Confrontare due configurazioni che differiscono per il tipo di assistenza offerta all’utente.',
-        'Valutare la UX con scale validate sulla collaborazione umano-robot e sull’interazione umano-IA.',
+        'Valutare la UX con scale validate per misurare la qualità della collaborazione umano-robot e dell’interazione umano-IA.',
       ],
     },
     {

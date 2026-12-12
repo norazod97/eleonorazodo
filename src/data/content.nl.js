@@ -212,7 +212,7 @@ export default {
         'Werken aan een functioneel prototype van de interface (met moderne front-end-frameworks) dat via industriële IIoT-netwerkprotocollen verbinding maakt met de digitale tweeling van de multi-robotcellen. Nieuwe literatuur over de toepassing van ML bij de automatisering van booglassen op maat in het prototypeontwerp verwerken, en oplossingen voor uitlegbare AI verkennen om gebruikers meer inzicht te geven in AI-voorspellingen.',
         'Het testen in een Wizard-of-Oz-labstudie met de doelgroepen.',
         'Twee configuraties vergelijken die verschillen in het type ondersteuning voor de gebruiker.',
-        'De UX beoordelen met gevalideerde schalen voor mens-robotsamenwerking en mens-AI-interactie.',
+        'De UX beoordelen met gevalideerde schalen om de kwaliteit van mens-robotsamenwerking en mens-AI-interactie te meten.',
       ],
     },
     {
