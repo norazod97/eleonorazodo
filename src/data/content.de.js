@@ -82,6 +82,7 @@ export default {
     {
       title: 'Autonomie und Kompetenz von Schweißern angesichts der Automatisierung stärken',
       subtitle: 'Mensch-Maschine-Schnittstellen zur Steuerung von Multi-Roboter-Zellen für das kundenspezifische Lichtbogenschweißen gestalten',
+      tags: ['Mensch-Roboter-Kollaboration', 'Menschzentrierte Fertigung', 'HMI-Design', 'Qualitative Nutzerforschung'],
       location: 'Eindhoven, Niederlande',
       summary:
         'Eine Design-Fallstudie mit gemischten Methoden darüber, wie KI-gestützte Mehrroboter-Schweißzellen die Arbeit von Bedienern verändern werden und wie Schnittstellen ihr Gefühl von Autonomie und Kompetenz stärken können.',
@@ -95,9 +96,9 @@ export default {
         'Die Integration fortschrittlicher Machine-Learning-Modelle (ML) zur Steuerung von Robotern droht erfahrene Schweißer zu passiven Aufsichtspersonen automatisierter Prozesse zu machen. Automatisierung verspricht mehr Sicherheit und Produktivität, doch die Forschung hat ihre Auswirkungen auf die psychologischen Bedürfnisse der Beschäftigten kaum untersucht.\nWie kann die Mensch-Maschine-Schnittstelle das Gefühl von Kontrolle und Kompetenz der Schweißer über die automatisierte Montage stärken und sie befähigen, Fehler an der Wurzel zu beheben?',
       roleDetail: [
         'Contextual Inquiry und Experteninterview im F&E-Zentrum von [LORTEK](https://www.lortek.es/en) durchgeführt, um die Funktionsweise einer Multi-Roboter-Zelle zum Schweißen kundenspezifischer Bauteile zu verstehen und eine HITL-Lösung (Human-in-the-Loop) zu entwerfen.',
-        'Szenariobasierte Umfrage an Fachleute für Fertigungsautomatisierung (aus dem COROB-Konsortium) verteilt, um die erwartete User Experience (UX) der Multi-Roboter-Zelle zu erfassen.',
+        'Szenariobasierte Umfrage an Fachleute für Fertigungsautomatisierung (aus dem COROB-Konsortium) verteilt, um die künftige User Experience der Bedienenden der Roboterzellen abzuschätzen.',
         'Szenariobasierte Fokusgruppen (mit User-Personas und Workflow als Probes) durchgeführt, um mögliche Probleme bei der Akzeptanz der Roboter durch die Endnutzer zu erkennen.',
-        'Daten mithilfe des METUX-Modells ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) analysiert und die Ergebnisse in Gestaltungsimplikationen übersetzt.',
+        'Daten mithilfe des METUX-Modells ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) analysiert und die Ergebnisse in Gestaltungsrichtlinien für die Schnittstelle übersetzt.',
       ],
       outcomes: [
         'Reibungspunkte beim Wechsel vom manuellen zum robotergestützten Schweißen erfasst.',
@@ -216,6 +217,7 @@ export default {
     },
     {
       subtitle: 'Design einer projektionsbasierten Schnittstelle für die Mensch-Roboter-Kollaboration bei der teilautomatisierten Qualitätsprüfung und Nachbearbeitung polierter Oberflächen',
+      tags: ['Mensch-Roboter-Kollaboration', 'Nutzertests in VR', 'Menschzentrierte Fertigung', 'Nutzerforschung mit gemischten Methoden'],
       location: 'Wien, Österreich',
       summary:
         'Eine Human-in-the-Loop-Lösung zur Teilautomatisierung von Qualitätsprüfung und Polieren keramischer Waschbecken, mit und für Beschäftigte in der Fertigung gestaltet und in einer VR-Simulation evaluiert.',
@@ -396,6 +398,7 @@ export default {
     },
     {
       subtitle: 'UX-Design-Praktikantin in einer Digitalagentur',
+      tags: ['CX-Design', 'Agile', 'Wireframing', 'UAT', 'Praktikum'],
       summary:
         'Ein sechsmonatiges Pflichtpraktikum in einer Digitalagentur: Ideenfindung, Gestaltung und Test von Webplattformen für das Konsortium für technologische Innovation der Union der italienischen Handelskammern, mit einem agilen Ansatz.',
       role: 'UX-Design-Praktikantin',
@@ -459,6 +462,7 @@ export default {
     {
       imageAlt: 'Konzeptskizze: Ein Smartphone-Display zeigt virtuelle Bäume und eine Bank vor dem Eingang einer U-Bahn-Station, die mit der Zahl der von einem Sensor gezählten Passanten wachsen',
       subtitle: 'Eine AR-Installation in Wien entwickeln',
+      tags: ['Generative Forschung', 'Qualitative UX-Forschung', 'Mock-ups'],
       university: 'TU Wien — MSc Media and Human-Centered Computing (Erasmus)',
       course: 'Design Thinking — Ideenfindung',
       role: 'Forscherin und Kreative in einem gleichberechtigten Team',
@@ -488,6 +492,7 @@ export default {
       title: 'E-Learning-Plattform',
       imageAlt: 'Entity-Relationship-Diagramm in Miro: die Entitäten Schüler:in, Lektion, Aktivität und Bild mit ihren Attributen sowie die Aktionen Erstellen, Lesen, Bearbeiten und Löschen für jede Entität',
       subtitle: 'Für Schüler:innen mit sonderpädagogischem Förderbedarf',
+      tags: ['Barrierefreies Design', 'Iteratives Prototyping', 'Heuristische Evaluation'],
       university: 'Universität Trient — MSc Human-Computer Interaction',
       course: 'Bildungstechnologie',
       role: 'UX-Designerin in einem gleichberechtigten Team',

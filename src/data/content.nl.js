@@ -82,6 +82,7 @@ export default {
     {
       title: 'De autonomie en competentie van lassers versterken in het licht van automatisering',
       subtitle: 'Mens-machine-interfaces ontwerpen om multi-robotcellen voor booglassen op maat aan te sturen',
+      tags: ['Mens-robotsamenwerking', 'Mensgerichte productie', 'HMI-ontwerp', 'Kwalitatief gebruikersonderzoek'],
       location: 'Eindhoven, Nederland',
       summary:
         'Een ontwerpgerichte casestudy met gemengde methoden over hoe AI-gestuurde lascellen met meerdere robots het werk van operators zullen veranderen, en hoe interfaces hun gevoel van autonomie en competentie kunnen ondersteunen.',
@@ -95,9 +96,9 @@ export default {
         'De integratie van geavanceerde Machine Learning-modellen (ML) om robots aan te sturen dreigt ervaren lassers te veranderen in passieve toezichthouders van geautomatiseerde processen. Automatisering belooft de veiligheid en productiviteit te verbeteren, maar onderzoek heeft de impact ervan op de psychologische behoeften van werknemers nauwelijks verkend.\nHoe kan de mens-machine-interface het gevoel van controle en competentie van lassers over de geautomatiseerde assemblage ondersteunen, en hen in staat stellen storingen bij de wortel op te lossen?',
       roleDetail: [
         'Voerde het contextueel onderzoek en het expertinterview uit bij het R&D-centrum van [LORTEK](https://www.lortek.es/en) om de werking te begrijpen van een multirobotcel voor het lassen van maatwerkcomponenten en een HITL-oplossing (human-in-the-loop) te bedenken.',
-        'Verspreidde een scenariogebaseerde enquête onder experts in productieautomatisering (uit het COROB-consortium) om de verwachte gebruikerservaring (UX) van de multirobotcel in kaart te brengen.',
+        'Verspreidde een scenariogebaseerde enquête onder experts in productieautomatisering (uit het COROB-consortium) om de toekomstige gebruikerservaring van de operator van de robotcellen in te schatten.',
         'Voerde scenariogebaseerde focusgroepen uit (met userpersona’s en workflow als probes) om mogelijke problemen rond de adoptie van de robots door eindgebruikers te identificeren.',
-        'Analyseerde de data via het METUX-raamwerk ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) en vertaalde de bevindingen naar ontwerpimplicaties.',
+        'Analyseerde de data via het METUX-raamwerk ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) en vertaalde de bevindingen naar richtlijnen voor het ontwerp van de interface.',
       ],
       outcomes: [
         'De knelpunten van de overstap van handmatig naar robotlassen in kaart gebracht.',
@@ -216,6 +217,7 @@ export default {
     },
     {
       subtitle: 'Ontwerp van een projectiegebaseerde interface voor mens-robotsamenwerking bij semi-geautomatiseerde kwaliteitsinspectie en afwerking van gepolijste oppervlakken',
+      tags: ['Mens-robotsamenwerking', 'Gebruikerstests in VR', 'Mensgerichte productie', 'Gebruikersonderzoek met gemengde methoden'],
       location: 'Wenen, Oostenrijk',
       summary:
         'Een Human-in-the-Loop-oplossing om de kwaliteitsinspectie en het polijsten van keramische wastafels semi-automatisch te maken, ontworpen met en voor werknemers op de werkvloer en geëvalueerd in een VR-simulatie.',
@@ -396,6 +398,7 @@ export default {
     },
     {
       subtitle: 'Stagiair UX-designer bij een digitaal bureau',
+      tags: ['CX-ontwerp', 'Agile', 'Wireframing', 'UAT', 'Stage'],
       summary:
         'Een curriculaire stage van 6 maanden bij een digitaal bureau: ideevorming, ontwerp en tests van webplatforms voor het Consortium voor Technologische Innovatie van de Unie van Italiaanse Kamers van Koophandel, met een Agile aanpak.',
       role: 'Stagiair UX-design',
@@ -459,6 +462,7 @@ export default {
     {
       imageAlt: 'Conceptschets: een telefoonscherm toont virtuele bomen en een bank voor de ingang van een metrostation, die groeien naarmate een sensor voorbijgangers telt',
       subtitle: 'Een AR-installatie bedenken in Wenen',
+      tags: ['Generatief onderzoek', 'Kwalitatief UX-onderzoek', 'Mock-ups'],
       university: 'TU Wien — MSc Media and Human-Centered Computing (Erasmus)',
       course: 'Design Thinking — Ideevorming',
       role: 'Onderzoeker en creatieveling in een horizontaal team',
@@ -488,6 +492,7 @@ export default {
       title: 'E-learningplatform',
       imageAlt: 'Entiteit-relatiediagram in Miro: de entiteiten leerling, les, activiteit en afbeelding met hun attributen, en de acties aanmaken, bekijken, wijzigen en verwijderen voor elk',
       subtitle: 'Voor leerlingen met specifieke onderwijsbehoeften',
+      tags: ['Toegankelijk ontwerp', 'Iteratief prototypen', 'Heuristische evaluatie'],
       university: 'Universiteit van Trento — MSc Human-Computer Interaction',
       course: 'Onderwijstechnologie',
       role: 'UX-designer in een horizontaal team',

@@ -3,7 +3,7 @@
 
 export default {
   profile: {
-    tagline: 'Ricercatrice nella collaborazione umano-robot:\nstudio come le persone interagiscono con la Physical AI.',
+    tagline: 'Ricercatrice specializzata in collaborazione umano-robot:\nstudio come le persone interagiscono con la Physical AI.',
     keepTogether: ['collaborazione umano-robot', 'Physical AI'],
     offer: {
       title: 'Cosa offro al mio datore di lavoro:',
@@ -82,9 +82,10 @@ export default {
     {
       title: 'Potenziare l’autonomia e la competenza dei saldatori di fronte all’automazione',
       subtitle: 'Progettare interfacce umano-macchina per controllare celle multi-robot per la saldatura ad arco su misura',
+      tags: ['Collaborazione umano-robot', 'Manifattura centrata sulla persona', 'Design di HMI', 'Ricerca qualitativa sugli utenti'],
       location: 'Eindhoven, Paesi Bassi',
       summary:
-        'Un caso studio di design a metodi misti su come le celle di saldatura multi-robot basate sull’IA cambieranno il lavoro degli operatori, e su come le interfacce possano sostenerne il senso di autonomia e di competenza.',
+        'Caso di studio che utilizza il design partecipativo per investigare l’adozione di celle robotiche per la saldatura di componenti custom che integrano modelli AI e per sviluppare interfacce che supportino autonomia e competenza percepite dall’operatore.',
       role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'Il progetto COROB (Cooperative robotics powered by AI and data for flexible production cells) è finanziato dal programma ',
@@ -92,16 +93,16 @@ export default {
         after: ' dell’UE nell’ambito dell’accordo di sovvenzione n. 101120640. Le opinioni espresse sono tuttavia solo quelle dell’autore o degli autori e non riflettono necessariamente quelle dell’Unione europea. Né l’Unione europea né l’autorità concedente possono esserne ritenute responsabili.',
       },
       problem:
-        'L’integrazione di modelli avanzati di Machine Learning (ML) per guidare i robot è destinata a trasformare saldatori esperti in supervisori passivi di processi automatizzati. L’automazione promette di migliorare sicurezza e produttività, ma la ricerca ha esplorato poco il suo impatto sui bisogni psicologici dei lavoratori.\nCome può l’interfaccia uomo-macchina sostenere il senso di controllo e di competenza dei saldatori sull’assemblaggio automatizzato e permettere loro di risolvere i guasti alla radice?',
+        'L’integrazione di modelli avanzati di Machine Learning (ML) per guidare i robot è destinata a trasformare saldatori esperti in supervisori passivi di processi automatizzati. L’automazione promette di migliorare sicurezza e produttività, ma il suo impatto sui bisogni psicologici dei lavoratori rimane poco esplorato.\nCome può l’interfaccia uomo-macchina sostenere il senso di controllo e di competenza dei saldatori sull’assemblaggio automatizzato e permettere loro di risolvere i guasti alla radice?',
       roleDetail: [
         'Ho condotto la contextual inquiry e l’intervista all’esperto presso il centro di R&S di [LORTEK](https://www.lortek.es/en) per capire il funzionamento di una cella multi-robot per saldare componenti su misura e ideare una soluzione HITL (human-in-the-loop).',
-        'Ho distribuito un questionario basato su scenari a esperti di automazione manifatturiera (del consorzio COROB) per inquadrare la user experience (UX) anticipata della cella multi-robot.',
+        'Ho distribuito un questionario basato su scenari a esperti di automazione manifatturiera (del consorzio COROB) per stimare la futura user experience dell’operatore delle celle robotiche.',
         'Ho condotto focus group basati su scenari (con user personas e workflow come probe) per individuare potenziali problemi legati all’adozione dei robot da parte degli utenti finali.',
-        'Ho analizzato i dati attraverso il framework METUX ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) e tradotto i risultati in implicazioni di design.',
+        'Ho analizzato i dati attraverso il framework METUX ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) e tradotto i risultati in linee guida per il design dell’interfaccia.',
       ],
       outcomes: [
         'Mappati i punti critici del passaggio dalla saldatura manuale a quella robotizzata.',
-        '5 implicazioni di design (ad es. onboarding progressivo, punti di approvazione sulle decisioni basate sull’IA, avvisi con risoluzione guidata degli errori).',
+        '5 implicazioni di design (ad es. onboarding progressivo, punti di approvazione sulle decisioni generate dall’AI, avvisi con risoluzione guidata degli errori).',
         'Modulo di interfaccia low-code per addestrare modelli di ML per il rilevamento dei difetti (concept).',
       ],
       background: [
@@ -191,7 +192,7 @@ export default {
           link: { label: 'Guarda il poster della conferenza' },
           short: 'Risultati ricondotti ad autonomia, competenza e relazione; pubblicati a NordiCHI ’26.',
           paragraphs: [
-            'I risultati delle tre fonti sono stati triangolati e ricondotti ad autonomia, competenza e relazione attraverso il **framework METUX** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX descrive se e come una tecnologia – e il suo design – soddisfa o frustra tre bisogni psicologici di base: **autonomia**, cioè sentirsi agenti, riconoscersi nelle proprie azioni (self-endorsement) e averne il controllo; **competenza**, cioè sentirsi capaci, efficaci e in grado di crescere; e **relazione**, cioè sentirsi connessi agli altri e parte di un gruppo. Delle sue sei sfere dell’esperienza tecnologica, mi sono concentrata su tre: **adozione**, **interfaccia** e **compito**. Sono emersi tre temi:\n- Onboarding e preparazione sono grandi ostacoli all’adozione.\n- L’esperienza tacita di saldatura e le competenze di robotica sono complementari, non intercambiabili.\n- Gli operatori vogliono trasparenza e l’ultima parola sulle decisioni basate sull’IA (predizioni).',
+            'I risultati delle tre fonti sono stati triangolati e ricondotti ad autonomia, competenza e relazione attraverso il **framework METUX** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX descrive se e come una tecnologia – e il suo design – soddisfa o frustra tre bisogni psicologici di base: **autonomia**, cioè sentirsi agenti, riconoscersi nelle proprie azioni (self-endorsement) e averne il controllo; **competenza**, cioè sentirsi capaci, efficaci e in grado di crescere; e **relazione**, cioè sentirsi connessi agli altri e parte di un gruppo. Delle sue sei sfere dell’esperienza tecnologica, mi sono concentrata su tre: **adozione**, **interfaccia** e **compito**. Sono emersi tre temi:\n- Onboarding e preparazione sono grandi ostacoli all’adozione.\n- L’esperienza tacita di saldatura e le competenze di robotica sono complementari, non intercambiabili.\n- Gli operatori vogliono trasparenza e l’ultima parola sulle decisioni generate dall’AI (predizioni).',
             'Da questi risultati, fondati sulla ricerca sul campo, sono nate 5 implicazioni di design:\n1. Offrire un onboarding ai nuovi operatori (tutorial e chatbot basato su LLM).\n2. Consentire agli operatori di configurare l’assemblaggio e guidarli, in particolare nel caso di nuovi lotti personalizzati.\n3. Mostrare i parametri essenziali del processo e messaggi di errore espliciti con cause probabili e passaggi di risoluzione (tramite wizard), basati sul registro delle attività di operatori esperti.\n4. Mostrare chiaramente le affordance per intervenire sull’attività dei robot e i checkpoint che richiedono l’input dell’operatore sulle decisioni critiche.\n5. Coinvolgere gli operatori nell’addestramento degli algoritmi di ML tramite soluzioni low-code per il rilevamento e la classificazione dei difetti.',
           ],
         },
@@ -216,12 +217,13 @@ export default {
     },
     {
       subtitle: 'Design di un’interfaccia basata su proiezione per la collaborazione umano-robot nell’ispezione di qualità e nella finitura semi-automatizzate di superfici lucidate',
+      tags: ['Collaborazione umano-robot', 'Test con utenti in VR', 'Manifattura centrata sulla persona', 'Ricerca sugli utenti a metodi misti'],
       location: 'Vienna, Austria',
       summary:
         'Una soluzione Human-in-the-Loop per semi-automatizzare l’ispezione di qualità e la lucidatura di lavabi in ceramica, progettata con e per gli operai e valutata in una simulazione in realtà virtuale.',
       role: 'Ricercatrice junior in collaborazione uomo-robot',
       problem:
-        'Ispezionare la qualità e lucidare la superficie dei lavabi in ceramica per correggere i difetti è un compito manuale fisicamente faticoso che richiede una conoscenza tacita sviluppata in anni di pratica. Alcune PMI austriache volevano semi-automatizzarlo con un robot mantenendo gli operatori esperti nel processo.\nIn che modo lavoratori e robot possono eseguire il compito manuale in modo collaborativo, sicuro ed efficiente, e che risulti naturale?',
+        'Ispezionare la qualità e lucidare la superficie dei lavabi in ceramica per correggere i difetti è un compito manuale fisicamente faticoso che richiede una conoscenza tacita sviluppata in anni di pratica. Alcune PMI austriache volevano semi-automatizzarlo con un robot tenendo gli operatori esperti a guida del processo.\nIn che modo lavoratori e robot possono eseguire il compito manuale in modo collaborativo, sicuro ed efficiente, e che risulti naturale?',
       roleDetail: [
         'Ho partecipato alla contextual inquiry con gli utenti finali.',
         'Ho contribuito a modellare il nuovo scenario di attività umano-robot.',
@@ -396,6 +398,7 @@ export default {
     },
     {
       subtitle: 'Stagista UX designer in un’agenzia digitale',
+      tags: ['CX design', 'Agile', 'Wireframing', 'UAT', 'Tirocinio'],
       summary:
         'Un tirocinio curriculare di 6 mesi in un’agenzia digitale: ideazione, progettazione e test di piattaforme web per il Consorzio per l’Innovazione Tecnologica dell’Unione italiana delle Camere di Commercio, con un approccio Agile.',
       role: 'Stagista UX Design',
@@ -459,6 +462,7 @@ export default {
     {
       imageAlt: 'Schizzo del concept: lo schermo di uno smartphone mostra alberi virtuali e una panchina davanti all’ingresso di una stazione della metro, che crescono man mano che un sensore conta i passanti',
       subtitle: 'Ideare un’installazione in realtà aumentata a Vienna',
+      tags: ['Ricerca generativa', 'UXR qualitativa', 'Mock-up'],
       university: 'TU Wien — MSc Media and Human-Centered Computing (Erasmus)',
       course: 'Design Thinking — Ideazione',
       role: 'Ricercatrice e creativa in un team orizzontale',
@@ -488,6 +492,7 @@ export default {
       title: 'Piattaforma di e-learning',
       imageAlt: 'Diagramma entità-relazione in Miro: le entità studente, lezione, attività e immagine con i loro attributi, e le azioni di creazione, lettura, modifica ed eliminazione per ciascuna',
       subtitle: 'Per alunni con Bisogni Educativi Speciali',
+      tags: ['Design accessibile', 'Prototipazione iterativa', 'Valutazione euristica'],
       university: 'Università di Trento — MSc Human-Computer Interaction',
       course: 'Tecnologie per l’educazione',
       role: 'UX designer in un team orizzontale',

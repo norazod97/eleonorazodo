@@ -185,9 +185,9 @@ export const projects = [
       'The integration of advanced Machine Learning (ML) models to power robots is set to turn skilled welders into passive supervisors of automated processes. Automation promises to improve safety and productivity, but research has barely explored its impact on workers’ psychological needs.\nHow can the human-machine interface support welders’ sense of control and competence over the automated assembly and enable them to resolve failures at their root?',
     roleDetail: [
       'Conducted the contextual inquiry and expert interview at the [LORTEK](https://www.lortek.es/en) R&D centre to understand the functioning of a multi-robot cell to weld custom components and ideate a HITL (human-in-the-loop) solution.',
-      'Distributed a scenario-based survey to manufacturing automation experts (from the COROB consortium) to frame the anticipated user experience (UX) of the multi-robot cell.',
+      'Distributed a scenario-based survey to manufacturing automation experts (from the COROB consortium) to estimate the future user experience of the robotic cells’ operator.',
       'Conducted scenario-based focus groups (with user personas and workflow as probes) to identify potential issues related to end-user adoption of the robots.',
-      'Analysed data via the lens of the METUX framework ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) and translated findings into design implications.',
+      'Analysed data via the lens of the METUX framework ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) and translated findings into interface design guidelines.',
     ],
     outcomes: [
       'Mapped the friction points of moving from manual to robotic welding.',

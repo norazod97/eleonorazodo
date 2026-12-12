@@ -83,6 +83,7 @@ export default {
     {
       title: 'Renforcer l’autonomie et la compétence des soudeurs face à l’automatisation',
       subtitle: 'Concevoir des interfaces homme-machine pour piloter des cellules multi-robots de soudage à l’arc sur mesure',
+      tags: ['Collaboration humain-robot', 'Fabrication centrée sur l’humain', 'Design d’IHM', 'Recherche utilisateur qualitative'],
       location: 'Eindhoven, Pays-Bas',
       summary:
         'Une étude de cas de conception à méthodes mixtes sur la façon dont des cellules de soudage multi-robots pilotées par l’IA vont transformer le travail des opérateurs, et sur la manière dont les interfaces peuvent soutenir leur sentiment d’autonomie et de compétence.',
@@ -96,9 +97,9 @@ export default {
         'L’intégration de modèles avancés de Machine Learning (ML) pour piloter les robots va transformer des soudeurs qualifiés en superviseurs passifs de processus automatisés. L’automatisation promet d’améliorer la sécurité et la productivité, mais la recherche a à peine exploré son impact sur les besoins psychologiques des travailleurs.\nComment l’interface humain-machine peut-elle soutenir le sentiment de contrôle et de compétence des soudeurs sur l’assemblage automatisé, et leur permettre de résoudre les défaillances à la racine ?',
       roleDetail: [
         'J’ai mené l’enquête contextuelle et l’entretien d’expert au centre de R&D de [LORTEK](https://www.lortek.es/en) pour comprendre le fonctionnement d’une cellule multi-robots destinée à souder des composants sur mesure et imaginer une solution HITL (human-in-the-loop).',
-        'J’ai diffusé un questionnaire basé sur des scénarios auprès d’experts en automatisation de la production (du consortium COROB) pour cerner l’expérience utilisateur (UX) anticipée de la cellule multi-robots.',
+        'J’ai diffusé un questionnaire basé sur des scénarios auprès d’experts en automatisation de la production (du consortium COROB) pour estimer la future expérience utilisateur de l’opérateur des cellules robotiques.',
         'J’ai mené des focus groups basés sur des scénarios (avec des user personas et le flux de travail comme sondes) pour identifier les problèmes potentiels liés à l’adoption des robots par les utilisateurs finaux.',
-        'J’ai analysé les données à travers le cadre METUX ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) et traduit les résultats en implications de conception.',
+        'J’ai analysé les données à travers le cadre METUX ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) et traduit les résultats en lignes directrices pour la conception de l’interface.',
       ],
       outcomes: [
         'Cartographie des points de friction du passage du soudage manuel au soudage robotisé.',
@@ -217,6 +218,7 @@ export default {
     },
     {
       subtitle: 'Conception d’une interface par projection pour la collaboration humain-robot dans l’inspection qualité et la finition semi-automatisées de surfaces polies',
+      tags: ['Collaboration humain-robot', 'Tests utilisateurs en RV', 'Fabrication centrée sur l’humain', 'Recherche utilisateur à méthodes mixtes'],
       location: 'Vienne, Autriche',
       summary:
         'Une solution Human-in-the-Loop pour semi-automatiser l’inspection qualité et le polissage de lavabos en céramique, conçue avec et pour les ouvriers d’atelier et évaluée dans une simulation en réalité virtuelle.',
@@ -397,6 +399,7 @@ export default {
     },
     {
       subtitle: 'Stagiaire UX designer en agence digitale',
+      tags: ['Design CX', 'Agile', 'Wireframing', 'UAT', 'Stage'],
       summary:
         'Un stage curriculaire de 6 mois dans une agence digitale : idéation, conception et tests de plateformes web pour le Consortium pour l’innovation technologique de l’Union des Chambres de commerce italiennes, avec une approche Agile.',
       role: 'Stagiaire UX Design',
@@ -460,6 +463,7 @@ export default {
     {
       imageAlt: 'Esquisse du concept : l’écran d’un téléphone montre des arbres virtuels et un banc devant l’entrée d’une station de métro, qui poussent à mesure qu’un capteur compte les passants',
       subtitle: 'Imaginer une installation en réalité augmentée à Vienne',
+      tags: ['Recherche générative', 'UXR qualitative', 'Maquettes'],
       university: 'TU Wien — MSc Media and Human-Centered Computing (Erasmus)',
       course: 'Design Thinking — Idéation',
       role: 'Chercheuse et créative dans une équipe horizontale',
@@ -489,6 +493,7 @@ export default {
       title: 'Plateforme d’e-learning',
       imageAlt: 'Diagramme entité-association dans Miro : les entités élève, leçon, activité et image avec leurs attributs, et les actions créer, lire, modifier et supprimer pour chacune',
       subtitle: 'Pour des élèves à besoins éducatifs particuliers',
+      tags: ['Design accessible', 'Prototypage itératif', 'Évaluation heuristique'],
       university: 'Université de Trente — MSc Human-Computer Interaction',
       course: 'Technologies éducatives',
       role: 'UX designer dans une équipe horizontale',

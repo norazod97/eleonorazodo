@@ -82,6 +82,7 @@ export default {
     {
       title: 'Reforzar la autonomía y la competencia de los soldadores frente a la automatización',
       subtitle: 'Diseñar interfaces hombre-máquina para controlar células multirrobot de soldadura por arco a medida',
+      tags: ['Colaboración humano-robot', 'Fabricación centrada en las personas', 'Diseño de HMI', 'Investigación cualitativa de usuarios'],
       location: 'Eindhoven, Países Bajos',
       summary:
         'Un caso de estudio de diseño con métodos mixtos sobre cómo las células de soldadura multirrobot impulsadas por IA cambiarán el trabajo de los operarios, y cómo las interfaces pueden apoyar su sentido de autonomía y competencia.',
@@ -95,9 +96,9 @@ export default {
         'La integración de modelos avanzados de Machine Learning (ML) para impulsar los robots va a convertir a soldadores cualificados en supervisores pasivos de procesos automatizados. La automatización promete mejorar la seguridad y la productividad, pero la investigación apenas ha explorado su impacto en las necesidades psicológicas de los trabajadores.\n¿Cómo puede la interfaz humano-máquina apoyar la sensación de control y competencia de los soldadores sobre el ensamblaje automatizado y permitirles resolver los fallos de raíz?',
       roleDetail: [
         'Realicé la investigación contextual y la entrevista a un experto en el centro de I+D de [LORTEK](https://www.lortek.es/en) para entender el funcionamiento de una celda multirrobot para soldar componentes a medida e idear una solución HITL (human-in-the-loop).',
-        'Distribuí una encuesta basada en escenarios a expertos en automatización de la fabricación (del consorcio COROB) para definir la experiencia de usuario (UX) anticipada de la celda multirrobot.',
+        'Distribuí una encuesta basada en escenarios a expertos en automatización de la fabricación (del consorcio COROB) para estimar la futura experiencia de usuario del operario de las celdas robóticas.',
         'Realicé grupos focales basados en escenarios (con user personas y el flujo de trabajo como sondas) para identificar posibles problemas relacionados con la adopción de los robots por parte de los usuarios finales.',
-        'Analicé los datos a través del marco METUX ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) y traduje los hallazgos en implicaciones de diseño.',
+        'Analicé los datos a través del marco METUX ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) y traduje los hallazgos en pautas para el diseño de la interfaz.',
       ],
       outcomes: [
         'Mapa de los puntos de fricción al pasar de la soldadura manual a la robotizada.',
@@ -216,6 +217,7 @@ export default {
     },
     {
       subtitle: 'Diseño de una interfaz basada en proyección para la colaboración humano-robot en la inspección de calidad y el acabado semiautomatizados de superficies pulidas',
+      tags: ['Colaboración humano-robot', 'Pruebas de usuario en RV', 'Fabricación centrada en las personas', 'Investigación de usuarios con métodos mixtos'],
       location: 'Viena, Austria',
       summary:
         'Una solución Human-in-the-Loop para semiautomatizar la inspección de calidad y el pulido de lavabos de cerámica, diseñada con y para los trabajadores de planta y evaluada en una simulación de realidad virtual.',
@@ -396,6 +398,7 @@ export default {
     },
     {
       subtitle: 'Becaria de diseño UX en una agencia digital',
+      tags: ['Diseño CX', 'Agile', 'Wireframing', 'UAT', 'Prácticas'],
       summary:
         'Unas prácticas curriculares de 6 meses en una agencia digital: ideación, diseño y pruebas de plataformas web para el Consorcio para la Innovación Tecnológica de la Unión de Cámaras de Comercio italianas, con un enfoque ágil.',
       role: 'Becaria de diseño UX',
@@ -459,6 +462,7 @@ export default {
     {
       imageAlt: 'Boceto conceptual: la pantalla de un móvil muestra árboles virtuales y un banco ante la entrada de una estación de metro, que crecen a medida que un sensor cuenta a los transeúntes',
       subtitle: 'Idear una instalación de realidad aumentada en Viena',
+      tags: ['Investigación generativa', 'UXR cualitativa', 'Maquetas'],
       university: 'TU Wien — MSc Media and Human-Centered Computing (Erasmus)',
       course: 'Design Thinking — Ideación',
       role: 'Investigadora y creativa en un equipo horizontal',
@@ -488,6 +492,7 @@ export default {
       title: 'Plataforma de e-learning',
       imageAlt: 'Diagrama entidad-relación en Miro: las entidades alumno, lección, actividad e imagen con sus atributos, y las acciones de crear, consultar, modificar y eliminar para cada una',
       subtitle: 'Para alumnado con necesidades educativas especiales',
+      tags: ['Diseño accesible', 'Prototipado iterativo', 'Evaluación heurística'],
       university: 'Universidad de Trento — MSc Human-Computer Interaction',
       course: 'Tecnología educativa',
       role: 'Diseñadora UX en un equipo horizontal',
