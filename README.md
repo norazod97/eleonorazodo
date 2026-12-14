@@ -11,7 +11,7 @@ React + Material UI (Vite) portfolio, ready for GitHub Pages.
 ## Edit content
 All text lives in [`src/data/content.js`](src/data/content.js). Images are in `public/images/`.
 
-**Add your CV:** save it as `public/cv/Eleonora_Zodo_CV.pdf`.
+**Add your CV:** save the English one as `public/cv/Eleonora_Zodo_CV.pdf`, and the translations as `Eleonora_Zodo_CV_DE.pdf`, `_ES`, `_FR`, `_IT` and `_NL` in the same folder.
 
 ## Run locally
 ```bash

@@ -3,6 +3,11 @@
 // `null` = garder la version anglaise.
 
 export default {
+  cv: {
+    pdf: 'cv/Eleonora_Zodo_CV_FR.pdf',
+    pdfName: 'Eleonora_Zodo_CV_FR.pdf',
+  },
+
   profile: {
     tagline: 'Chercheuse en collaboration humain-robot :\nj’étudie comment les humains interagissent avec l’IA physique.',
     keepTogether: ['collaboration humain-robot', 'l’IA physique'],

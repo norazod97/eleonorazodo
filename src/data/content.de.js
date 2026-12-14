@@ -2,6 +2,11 @@
 // kommen aus content.js. Listen folgen derselben Reihenfolge wie im Englischen.
 
 export default {
+  cv: {
+    pdf: 'cv/Eleonora_Zodo_CV_DE.pdf',
+    pdfName: 'Eleonora_Zodo_CV_DE.pdf',
+  },
+
   profile: {
     tagline: 'Forscherin im Bereich Mensch-Roboter-Kollaboration:\nIch untersuche, wie Menschen mit physischer KI interagieren.',
     keepTogether: ['Mensch-Roboter-Kollaboration', 'physischer KI'],
