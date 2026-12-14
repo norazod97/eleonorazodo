@@ -2,6 +2,7 @@
 // namen komen uit content.js. Lijsten volgen dezelfde volgorde als het Engels.
 
 export default {
+  cv: { pdf: 'cv/Eleonora_Zodo_CV_NL.pdf', pdfName: 'Eleonora_Zodo_CV_NL.pdf' },
   profile: {
     tagline: 'Onderzoeker in mens-robotsamenwerking:\nik onderzoek hoe mensen interacteren met fysieke AI.',
     keepTogether: ['mens-robotsamenwerking', 'fysieke AI'],

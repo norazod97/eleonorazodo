@@ -2,6 +2,7 @@
 // arrivano da content.js. Gli elenchi seguono lo stesso ordine dell’inglese.
 
 export default {
+  cv: { pdf: 'cv/Eleonora_Zodo_CV_IT.pdf', pdfName: 'Eleonora_Zodo_CV_IT.pdf' },
   profile: {
     tagline: 'Ricercatrice specializzata in collaborazione umano-robot:\nstudio come le persone interagiscono con la Physical AI.',
     keepTogether: ['collaborazione umano-robot', 'Physical AI'],
