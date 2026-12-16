@@ -136,7 +136,7 @@ export default {
         },
         {
           title: 'Questionnaire',
-          short: 'J’ai mené un questionnaire auprès de 12 experts en automatisation industrielle et en soudage, recrutés via le [consortium COROB](https://corob-project.eu/meet-the-consortium/), pour étudier l’acceptation et l’UX de la technologie et recueillir leur avis sur la répartition des tâches et les modalités d’interaction.',
+          short: 'J’ai mené un questionnaire auprès de 12 experts en automatisation industrielle et en soudage, recrutés via le [consortium COROB](https://corob-project.eu/meet-the-consortium/), pour étudier l’acceptation et la perception de la technologie et recueillir leur avis sur la répartition des tâches et les modalités d’interaction.',
           chart: {
             title: 'Résultats du questionnaire',
             subtitle: 'Moyennes sur 7. N = 12, mesuré sur une échelle de Likert en 5 points et converti linéairement sur une échelle en 7 points, le format d’origine de TAM-R et HUROX. Les scores élevés indiquent une attitude plus favorable envers la technologie.',

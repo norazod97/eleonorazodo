@@ -135,7 +135,7 @@ export default {
         },
         {
           title: 'Encuesta',
-          short: 'Encuesté a 12 expertos en automatización industrial y soldadura, reclutados a través del [consorcio COROB](https://corob-project.eu/meet-the-consortium/), para investigar la aceptación y la UX de la tecnología y recoger opiniones sobre el reparto de tareas y las modalidades de interacción.',
+          short: 'Encuesté a 12 expertos en automatización industrial y soldadura, reclutados a través del [consorcio COROB](https://corob-project.eu/meet-the-consortium/), para investigar la aceptación y la percepción de la tecnología y recoger opiniones sobre el reparto de tareas y las modalidades de interacción.',
           chart: {
             title: 'Resultados de la encuesta',
             subtitle: 'Medias sobre 7. N = 12, medido en una escala Likert de 5 puntos y reescalado linealmente a una escala de 7 puntos, el formato original de TAM-R y HUROX. Las puntuaciones más altas indican una actitud más favorable hacia la tecnología.',
