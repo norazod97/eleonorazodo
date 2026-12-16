@@ -65,7 +65,7 @@ export default {
       gallery: [
         {
           alt: 'Eleonora mit sieben anderen jungen Menschen vor der Wand „Recharge Europe“ beim Europäischen Forum Alpbach',
-          text: 'Ich bin Vorstandsmitglied des [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (ehemals Club Alpbach Trentino), dem ich beigetreten bin, nachdem ich ein Stipendium für die Teilnahme am [Europäischen Forum Alpbach 2022](https://www.alpbach.org/) gewonnen hatte. In meiner aktuellen Rolle kümmere ich mich um das **Social-Media-Management**; zuvor war ich für **Fundraising & Alumni Engagement** verantwortlich. Außerdem bin ich als **Buddy** im Einsatz und übernehme andere Aufgaben, wenn anderen Vorstandsmitgliedern die Kapazität fehlt.',
+          text: 'Ich bin Vorstandsmitglied des [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (ehemals Club Alpbach Trentino), dem ich beigetreten bin, nachdem ich ein Stipendium für die Teilnahme am [Europäischen Forum Alpbach 2022](https://www.alpbach.org/) gewonnen hatte. Ich habe die Aufgaben Social-Media-Management sowie Fundraising & Alumni Engagement übernommen.',
         },
         {
           alt: 'Eine große Gruppe Pfadfinder sitzt zusammen auf einem gepflasterten Platz vor einer Kuppelkirche',

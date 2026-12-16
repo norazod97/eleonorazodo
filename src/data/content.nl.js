@@ -65,7 +65,7 @@ export default {
       gallery: [
         {
           alt: 'Eleonora met zeven andere jongeren voor de wand “Recharge Europe” op het European Forum Alpbach',
-          text: 'Ik ben bestuurslid van [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (voorheen Club Alpbach Trentino), waar ik bij kwam nadat ik een beurs had gewonnen om deel te nemen aan het [European Forum Alpbach 2022](https://www.alpbach.org/). In mijn huidige rol zorg ik voor het **socialemediabeheer**; daarvoor was ik verantwoordelijk voor **Fundraising & Alumni Engagement**. Daarnaast ben ik **buddy** en neem ik andere taken over wanneer andere bestuursleden daar geen tijd voor hebben.',
+          text: 'Ik ben bestuurslid van [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (voorheen Club Alpbach Trentino), waar ik bij kwam nadat ik een beurs had gewonnen om deel te nemen aan het [European Forum Alpbach 2022](https://www.alpbach.org/). Ik heb de functies van social media manager en fundraising & alumni engagement vervuld.',
         },
         {
           alt: 'Een grote groep scouts die samen op een geplaveid plein voor een koepelkerk zit',

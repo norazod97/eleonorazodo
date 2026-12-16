@@ -118,7 +118,7 @@ export const story = {
       {
         image: 'images/fact-alpbach.jpg',
         alt: 'Eleonora with seven other young people in front of the “Recharge Europe” wall at the European Forum Alpbach',
-        text: 'I am a board member of [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (formerly Club Alpbach Trentino), which I joined after winning a scholarship to participate in the [European Forum Alpbach 2022](https://www.alpbach.org/). In my current role I take care of **social media management**; previously, I was responsible for **Fundraising & Alumni Engagement**. I also act as a **buddy**, covering other functions when fellow board members don’t have the capacity.',
+        text: 'I am a board member of [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (formerly Club Alpbach Trentino), which I joined after winning a scholarship to participate in the [European Forum Alpbach 2022](https://www.alpbach.org/). I have covered the roles of social media manager and fundraising & alumni engagement.',
       },
       {
         image: 'images/fact-scouts.jpg',

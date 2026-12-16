@@ -65,7 +65,7 @@ export default {
       gallery: [
         {
           alt: 'Eleonora con otros siete jóvenes delante del mural «Recharge Europe» del Foro Europeo de Alpbach',
-          text: 'Soy miembro de la junta directiva del [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (antes Club Alpbach Trentino), al que me uní tras ganar una beca para participar en el [Foro Europeo de Alpbach 2022](https://www.alpbach.org/). En mi puesto actual me ocupo de la **gestión de redes sociales**; antes era responsable de **Fundraising & Alumni Engagement**. También hago de **buddy**, cubriendo otras funciones cuando otros miembros de la junta no tienen capacidad.',
+          text: 'Soy miembro de la junta directiva del [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (antes Club Alpbach Trentino), al que me uní tras ganar una beca para participar en el [Foro Europeo de Alpbach 2022](https://www.alpbach.org/). He desempeñado las funciones de social media manager y de fundraising & alumni engagement.',
         },
         {
           alt: 'Un gran grupo de scouts sentados juntos en una plaza adoquinada frente a una iglesia con cúpula',
