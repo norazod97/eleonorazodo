@@ -432,7 +432,7 @@ export default function ProjectDetail() {
                       />
                     </Box>
                     <Typography component="figcaption" variant="body2" color="text.secondary" sx={{ mt: 1 }}>
-                      {d.title}
+                      {d.title}. {t('detail.demoCredit')}
                     </Typography>
                   </Box>
                 </Grid>
