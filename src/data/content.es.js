@@ -90,7 +90,7 @@ export default {
       tags: ['Colaboración humano-robot', 'Fabricación centrada en las personas', 'Diseño de HMI', 'Investigación cualitativa de usuarios'],
       location: 'Eindhoven, Países Bajos',
       summary:
-        'Un caso de estudio de diseño con métodos mixtos sobre cómo las células de soldadura multirrobot impulsadas por IA cambiarán el trabajo de los operarios, y cómo las interfaces pueden apoyar su sentido de autonomía y competencia.',
+        'Un caso de estudio de diseño con métodos mixtos sobre cómo las células de soldadura multirrobot impulsadas por IA cambiarán la práctica de los soldadores, y cómo el diseño de un sistema Human-in-the-Loop puede apoyar su bienestar psicológico.',
       role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'El proyecto COROB (Cooperative robotics powered by AI and data for flexible production cells) está financiado por el programa ',

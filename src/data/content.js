@@ -165,7 +165,7 @@ export const projects = [
     location: 'Eindhoven, Netherlands',
     cover: 'images/corob-cell.jpg',
     summary:
-      'A mixed-methods design case study on how AI-powered multi-robot welding cells will change operators’ work, and how interfaces can support their sense of autonomy and competence.',
+      'A mixed-methods design case study on how AI-powered multi-robot welding cells will change welders’ practice, and how the design of a Human-in-the-Loop system can support their psychological wellbeing.',
     role: 'Engineering Doctorate (EngD) Trainee',
     methods: 'Design case study: documentation analysis, contextual inquiry, survey, scenario-based focus groups, METUX analysis',
     output: 'Design implications, interface concept, NordiCHI ’26 paper',
