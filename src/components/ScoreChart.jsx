@@ -83,12 +83,19 @@ export default function ScoreChart({ data, compact = false }) {
             >
               <Typography variant="overline" component="span" sx={{ textTransform: 'none', letterSpacing: '0.01em', lineHeight: 1.6, flex: 1 }}>{g.title}</Typography>
               {g.score != null && (
-                // Overall scale score, shown before the item count
-                <Typography variant="body2" component="span" sx={{ fontWeight: 700, color: 'text.primary' }}>
+                // Overall scale score and its standard deviation
+                <Typography variant="body2" component="span" sx={{ fontWeight: 700, color: 'text.primary', whiteSpace: 'nowrap' }}>
                   M = {g.score.toLocaleString(lang, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                  {g.sd != null && (
+                    <Box component="span" sx={{ fontWeight: 400, color: 'text.secondary' }}>
+                      {' · SD = '}{g.sd.toLocaleString(lang, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                    </Box>
+                  )}
                 </Typography>
               )}
-              <Typography variant="caption" color="text.secondary" component="span">· {g.items.length}</Typography>
+              {g.score == null && (
+                <Typography variant="caption" color="text.secondary" component="span">{g.items.length}</Typography>
+              )}
               <ExpandMoreIcon className="chev" fontSize="small" sx={{ transition: 'transform .2s' }} />
             </Box>
             <Box sx={{ pt: 1, pb: 1.5 }}>
