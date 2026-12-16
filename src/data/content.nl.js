@@ -144,7 +144,6 @@ export default {
               {
                 title: 'Technologieaffiniteit (ATI)',
                 items: [
-                  { label: 'Affiniteit met technologie-interactie', desc: 'Gemiddelde van de negen items hieronder.' },
                   { label: 'Nieuwe functies testen', desc: 'Ik test graag de functies van nieuwe technische systemen.' },
                   { label: 'Systemen grondig verkennen', desc: 'Ik verdiep me graag in technische systemen.' },
                   { label: 'Willen weten hoe iets werkt', desc: 'Het is voor mij genoeg dat een technisch systeem werkt; hoe of waarom maakt me niet uit.' },
@@ -180,10 +179,10 @@ export default {
               {
                 title: 'Mens-robotervaring (HUROX)',
                 items: [
-                  { label: 'Tevredenheid' },
-                  { label: 'Leerbaarheid' },
-                  { label: 'Bestuurbaarheid' },
-                  { label: 'Vertrouwen' },
+                  { label: 'Tevredenheid', desc: 'Met plezier naast de robots werken.' },
+                  { label: 'Leerbaarheid', desc: 'Het systeem vanaf het eerste gebruik kunnen bedienen en met oefening beheersen.' },
+                  { label: 'Bestuurbaarheid', desc: 'Het gevoel de robots onder controle te hebben.' },
+                  { label: 'Vertrouwen', desc: 'Geloven dat de robots werken zoals bedoeld zonder iemand schade te doen.' },
                 ],
               },
             ],

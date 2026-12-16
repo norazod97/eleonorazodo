@@ -240,9 +240,8 @@ export const projects = [
           caption: 'Ethical and social implications (fear of job loss and of losing contact with colleagues) are reverse-coded, so a high score means little concern. Three ATI items are reverse-coded as well: using technology by choice, caring how a system works and going beyond the basics.',
           groups: [
             {
-              title: 'Affinity for technology (ATI)',
+              title: 'Affinity for technology (ATI)', score: 5.26,
               items: [
-                { label: 'Affinity for technology interaction', value: 5.25, level: 'high', desc: 'Mean of the nine items below.' },
                 { label: 'Testing new functions', value: 6.25, level: 'high', desc: 'I like testing the functions of new technical systems.' },
                 { label: 'Exploring systems in detail', value: 5.63, level: 'high', desc: 'I like to occupy myself in greater detail with technical systems.' },
                 { label: 'Caring how a system works', value: 5.63, level: 'high', desc: 'It is enough for me that a technical system works; I don’t care how or why.' },
@@ -255,7 +254,7 @@ export const projects = [
               ],
             },
             {
-              title: 'Technology acceptance (TAM-R)',
+              title: 'Technology acceptance (TAM-R)', score: 5.21,
               items: [
                 { label: 'Subjective norm', value: 6.25, level: 'high', desc: 'Feeling that people who matter to me think I should use the robots.' },
                 { label: 'Self-efficacy', value: 5.88, level: 'high', desc: 'Feeling confident that I can operate the robots.' },
@@ -276,12 +275,12 @@ export const projects = [
               ],
             },
             {
-              title: 'Human-robot experience (HUROX)',
+              title: 'Human-robot experience (HUROX)', score: 5.03,
               items: [
-                { label: 'Satisfaction', value: 5.67, level: 'high' },
-                { label: 'Learnability', value: 5.13, level: 'high' },
-                { label: 'Controllability', value: 4.92, level: 'mid' },
-                { label: 'Trust', value: 4.38, level: 'mid' },
+                { label: 'Satisfaction', value: 5.67, level: 'high', desc: 'Being pleased with working alongside the robots.' },
+                { label: 'Learnability', value: 5.13, level: 'high', desc: 'Being able to use the system from the first encounter and become proficient with practice.' },
+                { label: 'Controllability', value: 4.92, level: 'mid', desc: 'Feeling in control of the robots.' },
+                { label: 'Trust', value: 4.38, level: 'mid', desc: 'Believing the robots will work as intended without harming anyone.' },
               ],
             },
           ],

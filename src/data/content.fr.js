@@ -145,7 +145,6 @@ export default {
               {
                 title: 'Affinité technologique (ATI)',
                 items: [
-                  { label: 'Affinité pour l’interaction technologique', desc: 'Moyenne des neuf items ci-dessous.' },
                   { label: 'Tester de nouvelles fonctions', desc: 'J’aime tester les fonctions des nouveaux systèmes techniques.' },
                   { label: 'Explorer les systèmes en détail', desc: 'J’aime m’occuper des systèmes techniques de manière approfondie.' },
                   { label: 'S’intéresser au fonctionnement', desc: 'Il me suffit qu’un système technique fonctionne ; peu m’importe comment ou pourquoi.' },
@@ -181,10 +180,10 @@ export default {
               {
                 title: 'Expérience humain-robot (HUROX)',
                 items: [
-                  { label: 'Satisfaction' },
-                  { label: 'Facilité d’apprentissage' },
-                  { label: 'Contrôlabilité' },
-                  { label: 'Confiance' },
+                  { label: 'Satisfaction', desc: 'Être à l’aise en travaillant aux côtés des robots.' },
+                  { label: 'Facilité d’apprentissage', desc: 'Pouvoir utiliser le système dès le premier contact et le maîtriser avec la pratique.' },
+                  { label: 'Contrôlabilité', desc: 'Le sentiment de maîtriser les robots.' },
+                  { label: 'Confiance', desc: 'Croire que les robots fonctionneront comme prévu sans blesser personne.' },
                 ],
               },
             ],
