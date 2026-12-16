@@ -101,8 +101,8 @@ export default {
         'L’integrazione di modelli avanzati di Machine Learning (ML) per guidare i robot è destinata a trasformare saldatori esperti in supervisori passivi di processi automatizzati. L’automazione promette di migliorare sicurezza e produttività, ma il suo impatto sui bisogni psicologici dei lavoratori rimane poco esplorato.\nCome può l’interfaccia uomo-macchina sostenere il senso di controllo e di competenza dei saldatori di fronte all’automazione e permettere loro di risolvere guasti alla radice?',
       roleDetail: [
         'Ho visitato il centro di R&S [LORTEK](https://www.lortek.es/en) per capire il funzionamento di una cella multi-robotica per saldare componenti su misura e ideare una soluzione HITL (human-in-the-loop).',
-        'Ho distribuito un questionario basato su scenari a esperti di automazione e saldatura (via consorzio COROB) per sondare l'esperienza utente dell’operatore delle celle robotiche.',
-        'Ho condotto focus groups basati su scenari d'uso realistici per individuare potenziali problemi relativi all'adozione dei robot da parte degli operatori di produzione.',
+        'Ho distribuito un questionario basato su scenari a esperti di automazione e saldatura (via consorzio COROB) per sondare l’esperienza utente dell’operatore delle celle robotiche.',
+        'Ho condotto focus groups basati su scenari d’uso realistici per individuare potenziali problemi relativi all’adozione dei robot da parte degli operatori di produzione.',
         'Ho analizzato i dati attraverso la matrice METUX ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) e tradotto i risultati in linee guida per il design dell’interfaccia.',
       ],
       outcomes: [
@@ -117,7 +117,7 @@ export default {
       ],
       process: [
         {
-          title: 'Revisione della letteratura accademica e della documentazione di processo',
+          title: 'Revisione della letteratura accademica e della documentazione di progetto',
           imageCaption: 'Mappatura dei dispositivi edge per ricavare la distribuzione dei compiti e il workflow utente.',
           short: 'Mappata la distribuzione dei compiti tra l’operatore e le celle robotiche, tenendo conto delle rispettive capacità e limiti rispetto ai processi da automatizzare (GMAW e WAAM).',
           paragraphs: [
@@ -127,9 +127,9 @@ export default {
         },
         {
           title: 'Contextual inquiry',
-          short: 'Visita al [centro R&S di LORTEK](https://www.lortek.es/en): shadowing del personale nelle celle di saldatura ad arco e nel laboratorio per prove distruttive, e intervista a un ex saldatore manuale.',
+          short: 'Visita al [centro R&S di LORTEK](https://www.lortek.es/en): shadowing del personale nelle celle di saldatura ad arco e nel laboratorio per prove sui materiali, e intervista ad operatori di robot per saldatura.',
           paragraphs: [
-            'Nel [centro di R&S di LORTEK](https://www.lortek.es/en), il principale partner del progetto, ho affiancato il personale (shadowing) nelle celle di saldatura ad arco e nel laboratorio per prove distruttive, osservando come l’ambiente fisico plasma la produzione e l’interazione con gli strumenti digitali. L’obiettivo era capire cosa comportasse la transizione da processi di produzione manuali ad automatizzati e fondare sulla ricerca sul campo la progettazione di un’interfaccia ricca di dati per le celle multi-robot. Ho condotto un’intervista semi-strutturata a un ex saldatore manuale che oggi lavora come tecnico di saldatura robotizzata, con la mediazione di un giovane ingegnere ricercatore che ha aiutato a tradurre dall’inglese allo spagnolo/euskera (e viceversa) quando necessario.',
+            'Nel [centro di R&S di LORTEK](https://www.lortek.es/en), il principale partner del progetto, ho affiancato il personale (shadowing) nelle celle di saldatura ad arco e nel laboratorio per prove sui materiali, osservando come l’ambiente fisico plasma la produzione e l’interazione con gli strumenti digitali. L’obiettivo era capire cosa comportasse la transizione da processi di produzione manuali ad automatizzati e fondare sulla ricerca sul campo la progettazione di un’interfaccia ricca di dati per le celle multi-robot. Ho condotto un’intervista semi-strutturata a un ex saldatore manuale che oggi lavora come tecnico di saldatura robotizzata, con la mediazione di un giovane ingegnere ricercatore che ha aiutato a tradurre dall’inglese allo spagnolo/euskera (e viceversa) quando necessario.',
             'La codifica aperta ha fatto emergere temi come il passaggio dal sapere artigiano tacito a un’indagine basata sui dati, il guadagno in sicurezza e produttività contro la perdita della maestria artigianale, l’ostacolo di una preparazione dispendiosa in termini di tempo e di un’esecuzione rigida dell’assemblaggio, e la crescita delle competenze grazie al mentoring di esperti di automazione.',
           ],
         },
