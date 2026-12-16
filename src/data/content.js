@@ -407,7 +407,7 @@ export const projects = [
       },
       {
         title: 'Iterative prototyping',
-        short: 'I sketched 4 projection-based interaction variants.',
+        short: 'I sketched 4 projection-based interaction variants and iteratively reviewed them with AIT research engineers and Profactor engineers until I obtained a validated version.',
         image: 'images/digital-sketch.png',
         imageAlt: 'Sketches of the steps in C1, from inspecting the workpiece to the end of the polishing process',
         imageCaption: 'Preview of configuration C1 (illustrative).',
@@ -419,7 +419,7 @@ export const projects = [
       },
       {
         title: 'User testing',
-        short: 'I developed a VR simulation at the [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) and tested it with 28 participants.',
+        short: 'I developed a VR simulation at the [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) and tested it with 28 participants to identify the optimal configuration in terms of task performance and user experience (UX).',
         imageCaptions: ['Illustrative screenshot of configuration C3.', 'Illustrative screenshot of configuration C4.', ''],
         stack: true,
         images: ['images/vr-simulation.jpg', 'images/ait-vr-scan.jpg', 'images/ait-vr-testing.jpg'],
@@ -435,6 +435,7 @@ export const projects = [
       },
       {
         title: 'Results',
+        continues: true,
         short: 'I triangulated data to identify the optimal interface configuration in terms of user experience (UX).',
         stack: true,
         chart: {

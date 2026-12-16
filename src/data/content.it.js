@@ -273,7 +273,7 @@ export default {
         {
           title: 'Prototipazione iterativa',
           imageCaption: 'Anteprima della configurazione C1 (illustrativa).',
-          short: 'Ho schizzato 4 varianti di interazione basate su proiezione.',
+          short: 'Ho schizzato 4 varianti di interazione basate su proiezione e le ho riviste in modo iterativo con i research engineer dell’AIT e gli ingegneri di Profactor fino a ottenere una versione validata.',
           paragraphs: [
             'A partire dal modello di allocazione dei compiti, ho ideato un’interfaccia basata su proiezione per mediare l’esecuzione del compito. L’agente umano (HA) (ossia l’operaio) e l’agente robotico (RA) (ossia il cobot) collaborano in modo fluido, ma comunque sequenziale: 1. L’operaio segna i difetti della superficie con una penna, disegnando il perimetro dell’area da lucidare e la traiettoria da seguire. 2. Il sistema robotico scansiona il lavabo e mostra i segni rilevati tramite rettangoli blu che gli utenti possono eliminare. 3. L’operaio imposta o regola parametri come pressione e traiettoria e avvia la lucidatura automatizzata.',
             'Per progettare lungo lo spettro digitale-fisico, ho proposto due mezzi che differiscono in termini di risoluzione e portabilità: direttamente sul pezzo o su un touchscreen (cioè come interfaccia grafica utente portatile – GUI), in quattro configurazioni:\n- **C1:** segnare e modificare sul pezzo.\n- **C2:** segnare sul pezzo, modificare sul touchscreen.\n- **C3:** segnare sul touchscreen, modificare sul pezzo.\n- **C4:** segnare e modificare sul touchscreen.',
@@ -282,7 +282,7 @@ export default {
         },
         {
           title: 'Test con gli utenti',
-          short: 'Ho sviluppato una simulazione in VR presso l’[AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) e l’ho testata con 28 partecipanti.',
+          short: 'Ho sviluppato una simulazione in VR presso l’[AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) e l’ho testata con 28 partecipanti per individuare la configurazione ottimale in termini di prestazioni nel compito ed esperienza utente (UX).',
           imageCaptions: ['Screenshot illustrativo della configurazione C3.', 'Screenshot illustrativo della configurazione C4.', ''],
           paragraphs: [
             'Con l’aiuto di un ingegnere software junior, ho trasformato i miei schizzi digitali in una simulazione in realtà virtuale (VR) per riprodurre e testare lo scenario d’uso in modo immersivo. Abbiamo realizzato la simulazione in **Unity** per il visore **Varjo XR-3**, con una penna stampata in 3D tracciata da un HTC Vive Tracker.',

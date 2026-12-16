@@ -273,7 +273,7 @@ export default {
         {
           title: 'Iteratief prototypen',
           imageCaption: 'Voorbeeld van configuratie C1 (illustratief).',
-          short: 'Ik schetste 4 projectiegebaseerde interactievarianten.',
+          short: 'Ik schetste 4 projectiegebaseerde interactievarianten en besprak ze iteratief met onderzoeksingenieurs van het AIT en ingenieurs van Profactor tot ik een gevalideerde versie had.',
           paragraphs: [
             'Uitgaand van het taakverdelingsmodel bedacht ik een projectiegebaseerde interface om de uitvoering van de taak te mediëren. De menselijke agent (HA) (d.w.z. de werknemer) en de robotagent (RA) (d.w.z. de cobot) werken naadloos maar nog steeds sequentieel samen: 1. De werknemer markeert oppervlaktedefecten met een pen en tekent de omtrek van het te polijsten gebied en het te volgen traject. 2. Het robotsysteem scant de wastafel en toont de gedetecteerde markeringen met blauwe rechthoeken die gebruikers kunnen verwijderen. 3. De werknemer stelt parameters zoals druk en traject in of past ze aan en start het automatische polijsten.',
             'Om over het hele digitaal-fysieke spectrum te ontwerpen, stelde ik twee media voor die verschillen in resolutie en draagbaarheid: rechtstreeks op het werkstuk of op een touchscreen (d.w.z. als draagbare grafische gebruikersinterface – GUI), in vier configuraties:\n- **C1:** markeren en bewerken op het werkstuk.\n- **C2:** markeren op het werkstuk, bewerken op het touchscreen.\n- **C3:** markeren op het touchscreen, bewerken op het werkstuk.\n- **C4:** markeren en bewerken op het touchscreen.',
@@ -282,7 +282,7 @@ export default {
         },
         {
           title: 'Gebruikerstests',
-          short: 'Ik ontwikkelde een VR-simulatie in het [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) en testte die met 28 deelnemers.',
+          short: 'Ik ontwikkelde een VR-simulatie in het [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) en testte die met 28 deelnemers om de optimale configuratie te bepalen op het gebied van taakprestaties en gebruikerservaring (UX).',
           imageCaptions: ['Illustratieve schermafbeelding van configuratie C3.', 'Illustratieve schermafbeelding van configuratie C4.', ''],
           paragraphs: [
             'Met hulp van een junior software-engineer zette ik mijn digitale schetsen om in een virtualrealitysimulatie (VR) om het gebruiksscenario immersief na te bootsen en te testen. We bouwden de simulatie in **Unity** voor de **Varjo XR-3**-headset, met een 3D-geprinte pen die een HTC Vive Tracker volgde.',

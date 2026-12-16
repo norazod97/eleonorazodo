@@ -187,7 +187,7 @@ function FullCard({ project }) {
       <Collapse in={open} timeout="auto" unmountOnExit>
         <Box sx={{ px: { xs: 3, md: 5 }, py: 3, borderTop: '1px solid', borderColor: 'divider' }}>
           <Stack direction={{ xs: 'column', md: 'row' }} spacing={1.5}>
-            {project.process.map((s, i) => (
+            {project.process.filter((s) => !s.continues).map((s, i) => (
               <Button
                 key={s.title}
                 component={RouterLink}

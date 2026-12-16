@@ -129,9 +129,9 @@ export default function ProjectDetail() {
           }}
         >
           <Typography variant="overline" color="primary" sx={{ textTransform: 'none', letterSpacing: '0.01em', display: 'block', mb: 2 }}>
-            {t('detail.timeline', { n: p.process.length })}
+            {t('detail.timeline', { n: p.process.filter((s) => !s.continues).length })}
           </Typography>
-          <ProjectTimeline steps={p.process} active={active} onSelect={scrollToPhase} />
+          <ProjectTimeline steps={p.process.filter((s) => !s.continues)} active={active} onSelect={scrollToPhase} />
         </Paper>
       </Container>
 
@@ -176,7 +176,11 @@ export default function ProjectDetail() {
                 {step.period && (
                   <Typography variant="overline" color="text.secondary" sx={{ display: 'block', lineHeight: 1.5, mb: 1 }}>{step.period}</Typography>
                 )}
-                {/* Phase number in a square badge, left of the heading */}
+                {/* A phase that continues the previous one gets a plain subheading, no number */}
+                {step.continues ? (
+                  <Typography variant="h6" component="h4" sx={{ mb: 1.5 }}>{step.title}</Typography>
+                ) : (
+                /* Phase number in a square badge, left of the heading */
                 <Stack direction="row" spacing={2} alignItems="center" sx={{ mb: 2 }}>
                   <Box
                     aria-hidden
@@ -193,6 +197,7 @@ export default function ProjectDetail() {
                     {step.title}
                   </Typography>
                 </Stack>
+                )}
                 {step.paragraphs.map((t, k) => {
                   // Lines starting with "- " after the first line render as a bullet list
                   // ("1. ", "2. " … instead of "- " gives a numbered list)
@@ -233,7 +238,8 @@ export default function ProjectDetail() {
               </Box>
             );
             const text = phaseText(step, i);
-            const sectionSx = { scrollMarginTop: { xs: 80, md: 96 } };
+            // A continuing phase sits close under the previous one and counts as it for the timeline highlight
+            const sectionSx = { scrollMarginTop: { xs: 80, md: 96 }, ...(step.continues && { mt: { xs: -4, md: -5 } }) };
             // Two phases side by side with one image: image left, both texts right, next phase's figure below
             if (step.pairNext) {
               const next = p.process[i + 1];
@@ -268,7 +274,7 @@ export default function ProjectDetail() {
             // Phase with a chart: text on the left, chart on the right (stacked on phones)
             if (step.chart && images.length === 0) {
               return (
-                <Box key={step.title} id={phaseId(i)} data-index={i} component="section" sx={sectionSx}>
+                <Box key={step.title} id={phaseId(i)} data-index={step.continues ? i - 1 : i} component="section" sx={sectionSx}>
                   <Grid container spacing={{ xs: 3, md: 6 }} alignItems="flex-start">
                     {/* Text stays in view while the taller chart scrolls past */}
                     <Grid size={{ xs: 12, md: 6 }} sx={{ position: { md: 'sticky' }, top: { md: 96 } }}>{text}</Grid>

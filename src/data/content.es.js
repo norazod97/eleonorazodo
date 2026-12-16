@@ -273,7 +273,7 @@ export default {
         {
           title: 'Prototipado iterativo',
           imageCaption: 'Vista previa de la configuración C1 (ilustrativa).',
-          short: 'Hice bocetos de 4 variantes de interacción basadas en proyección.',
+          short: 'Hice bocetos de 4 variantes de interacción basadas en proyección y los revisé de forma iterativa con ingenieros de investigación del AIT e ingenieros de Profactor hasta obtener una versión validada.',
           paragraphs: [
             'A partir del modelo de asignación de tareas, ideé una interfaz basada en proyección para mediar la ejecución de la tarea. El agente humano (HA) (es decir, el trabajador) y el agente robótico (RA) (es decir, el cobot) colaboran de forma fluida, pero aún secuencial: 1. El trabajador marca los defectos de la superficie con un lápiz, dibujando el perímetro de la zona que hay que pulir y la trayectoria que hay que seguir. 2. El sistema robótico escanea el lavabo y muestra las marcas detectadas mediante rectángulos azules que los usuarios pueden eliminar. 3. El trabajador define o ajusta parámetros como la presión y la trayectoria e inicia el pulido automatizado.',
             'Para diseñar a lo largo del espectro digital-físico, propuse dos medios que difieren en resolución y portabilidad: directamente sobre la pieza o en una pantalla táctil (es decir, como interfaz gráfica de usuario portátil – GUI), en cuatro configuraciones:\n- **C1:** marcar y editar sobre la pieza.\n- **C2:** marcar sobre la pieza, editar en la pantalla táctil.\n- **C3:** marcar en la pantalla táctil, editar sobre la pieza.\n- **C4:** marcar y editar en la pantalla táctil.',
@@ -282,7 +282,7 @@ export default {
         },
         {
           title: 'Pruebas con usuarios',
-          short: 'Desarrollé una simulación en RV en el [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) y la probé con 28 participantes.',
+          short: 'Desarrollé una simulación en RV en el [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) y la probé con 28 participantes para identificar la configuración óptima en términos de rendimiento en la tarea y experiencia de usuario (UX).',
           imageCaptions: ['Captura de pantalla ilustrativa de la configuración C3.', 'Captura de pantalla ilustrativa de la configuración C4.', ''],
           paragraphs: [
             'Con la ayuda de un ingeniero de software júnior, convertí mis bocetos digitales en una simulación de realidad virtual (RV) para reproducir y probar el escenario de uso de forma inmersiva. Desarrollamos la simulación en **Unity** para el visor **Varjo XR-3**, con un lápiz impreso en 3D seguido por un HTC Vive Tracker.',
