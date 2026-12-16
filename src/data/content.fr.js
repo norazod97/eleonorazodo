@@ -88,7 +88,7 @@ export default {
     {
       title: 'Renforcer l’autonomie et la compétence des soudeurs face à l’automatisation',
       subtitle: 'Concevoir des interfaces homme-machine pour piloter des cellules multi-robots de soudage à l’arc sur mesure',
-      tags: ['Collaboration humain-robot', 'Fabrication centrée sur l’humain', 'Design d’IHM', 'Recherche utilisateur qualitative'],
+      tags: ['Collaboration humain-robot', 'Fabrication centrée sur l’humain', 'Design d’IHM', 'Recherche utilisateur en méthodes mixtes'],
       location: 'Eindhoven, Pays-Bas',
       summary:
         'Une étude mêlant entretiens, questionnaire et expériences sur la façon dont des cellules de soudage multi-robots pilotées par l’IA vont transformer la pratique des soudeurs, et sur la manière dont la conception d’un système Human-in-the-Loop peut soutenir leur bien-être psychologique.',
@@ -136,7 +136,7 @@ export default {
         },
         {
           title: 'Questionnaire',
-          short: '12 experts en automatisation industrielle et en soudage, recrutés via le [consortium COROB](https://corob-project.eu/meet-the-consortium/), ont évalué l’acceptation et l’UX de la technologie et donné leur avis sur la répartition des tâches et les modalités d’interaction.',
+          short: 'Questionnaire auprès de 12 experts en automatisation industrielle et en soudage, recrutés via le [consortium COROB](https://corob-project.eu/meet-the-consortium/), pour étudier l’acceptation et l’UX de la technologie et recueillir leur avis sur la répartition des tâches et les modalités d’interaction.',
           chart: {
             title: 'Résultats du questionnaire',
             subtitle: 'Moyennes sur 7. N = 12, mesuré sur une échelle de Likert en 5 points et converti linéairement sur une échelle en 7 points, le format d’origine de TAM-R et HUROX. Les scores élevés indiquent une attitude plus favorable envers la technologie.',

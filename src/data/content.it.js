@@ -87,7 +87,7 @@ export default {
     {
       title: 'Potenziare l’autonomia e la competenza degli operatori di celle robotiche avanzate',
       subtitle: 'Progettare interfacce umano-macchina per controllare celle multi-robot per la saldatura ad arco su misura',
-      tags: ['Collaborazione umano-robot', 'Manifattura centrata sulla persona', 'Design di HMI', 'Ricerca qualitativa sugli utenti'],
+      tags: ['Collaborazione umano-robot', 'Manifattura centrata sulla persona', 'Design di HMI', 'Ricerca sugli utenti con metodi misti'],
       location: 'Eindhoven, Paesi Bassi',
       summary:
         'Uso del design partecipativo per investigare l’adozione di celle robotiche per la saldatura di componenti “custom” che integrano modelli AI e per sviluppare interfacce che supportino autonomia e competenza percepite dall’operatore.',
@@ -135,7 +135,7 @@ export default {
         },
         {
           title: 'Questionario',
-          short: '12 esperti di automazione industriale e saldatura, reclutati tramite il [consorzio COROB](https://corob-project.eu/meet-the-consortium/), hanno valutato accettazione e UX della tecnologia e dato feedback su distribuzione dei compiti e modalità di interazione.',
+          short: 'Questionario a 12 esperti di automazione industriale e saldatura, reclutati tramite il [consorzio COROB](https://corob-project.eu/meet-the-consortium/), per indagare accettazione e UX della tecnologia e raccogliere feedback su distribuzione dei compiti e modalità di interazione.',
           chart: {
             title: 'Risultati del questionario',
             subtitle: 'Medie su 7. N = 12, misurato su una scala Likert a 5 punti e riscalato linearmente su una scala a 7 punti, il formato originale di TAM-R e HUROX. Punteggi più alti indicano un atteggiamento più favorevole verso la tecnologia.',

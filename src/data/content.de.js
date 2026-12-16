@@ -87,7 +87,7 @@ export default {
     {
       title: 'Autonomie und Kompetenz von Schweißern angesichts der Automatisierung stärken',
       subtitle: 'Mensch-Maschine-Schnittstellen zur Steuerung von Multi-Roboter-Zellen für das kundenspezifische Lichtbogenschweißen gestalten',
-      tags: ['Mensch-Roboter-Kollaboration', 'Menschzentrierte Fertigung', 'HMI-Design', 'Qualitative Nutzerforschung'],
+      tags: ['Mensch-Roboter-Kollaboration', 'Menschzentrierte Fertigung', 'HMI-Design', 'Mixed-Methods-Nutzerforschung'],
       location: 'Eindhoven, Niederlande',
       summary:
         'Eine Studie mit Interviews, einer Umfrage und Experimenten darüber, wie KI-gestützte Mehrroboter-Schweißzellen die Arbeitspraxis von Schweißern verändern werden und wie die Gestaltung eines Human-in-the-Loop-Systems ihr psychisches Wohlbefinden fördern kann.',
@@ -135,7 +135,7 @@ export default {
         },
         {
           title: 'Umfrage',
-          short: '12 Fachleute für Industrieautomatisierung und Schweißen, rekrutiert über das [COROB-Konsortium](https://corob-project.eu/meet-the-consortium/), bewerteten Akzeptanz und UX der Technologie und gaben Feedback zu Aufgabenverteilung und Interaktionsmodalitäten.',
+          short: 'Befragung von 12 Fachleuten für Industrieautomatisierung und Schweißen, rekrutiert über das [COROB-Konsortium](https://corob-project.eu/meet-the-consortium/), um Akzeptanz und UX der Technologie zu untersuchen und Feedback zu Aufgabenverteilung und Interaktionsmodalitäten einzuholen.',
           chart: {
             title: 'Umfrageergebnisse',
             subtitle: 'Mittelwerte von 7. N = 12, erhoben auf einer 5-stufigen Likert-Skala und linear auf eine 7-stufige Skala umgerechnet, das ursprüngliche Format von TAM-R und HUROX. Höhere Werte zeigen eine positivere Einstellung gegenüber der Technologie.',

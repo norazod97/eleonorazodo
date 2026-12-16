@@ -87,7 +87,7 @@ export default {
     {
       title: 'Reforzar la autonomía y la competencia de los soldadores frente a la automatización',
       subtitle: 'Diseñar interfaces hombre-máquina para controlar células multirrobot de soldadura por arco a medida',
-      tags: ['Colaboración humano-robot', 'Fabricación centrada en las personas', 'Diseño de HMI', 'Investigación cualitativa de usuarios'],
+      tags: ['Colaboración humano-robot', 'Fabricación centrada en las personas', 'Diseño de HMI', 'Investigación de usuarios con métodos mixtos'],
       location: 'Eindhoven, Países Bajos',
       summary:
         'Un estudio con entrevistas, una encuesta y experimentos sobre cómo las células de soldadura multirrobot impulsadas por IA cambiarán la práctica de los soldadores, y cómo el diseño de un sistema Human-in-the-Loop puede apoyar su bienestar psicológico.',
@@ -135,7 +135,7 @@ export default {
         },
         {
           title: 'Encuesta',
-          short: '12 expertos en automatización industrial y soldadura, reclutados a través del [consorcio COROB](https://corob-project.eu/meet-the-consortium/), valoraron la aceptación y la UX de la tecnología y opinaron sobre el reparto de tareas y las modalidades de interacción.',
+          short: 'Encuesta a 12 expertos en automatización industrial y soldadura, reclutados a través del [consorcio COROB](https://corob-project.eu/meet-the-consortium/), para investigar la aceptación y la UX de la tecnología y recoger opiniones sobre el reparto de tareas y las modalidades de interacción.',
           chart: {
             title: 'Resultados de la encuesta',
             subtitle: 'Medias sobre 7. N = 12, medido en una escala Likert de 5 puntos y reescalado linealmente a una escala de 7 puntos, el formato original de TAM-R y HUROX. Las puntuaciones más altas indican una actitud más favorable hacia la tecnología.',

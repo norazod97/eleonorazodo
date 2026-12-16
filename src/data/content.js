@@ -180,7 +180,7 @@ export const projects = [
       { label: 'WAAM repair', title: 'COROB WAAM Use Case Demonstrator', youtubeId: 'da92h24TwRM', url: 'https://www.youtube.com/watch?v=da92h24TwRM' },
     ],
     poster: { url: 'documents/poster-nordichi26.pdf', conference: 'NordiCHI ’26', conferenceUrl: 'https://sites.uwasa.fi/nordichi2026/' },
-    tags: ['Human-robot collaboration', 'Human-centric manufacturing', 'HMI design', 'Qualitative user research'],
+    tags: ['Human-robot collaboration', 'Human-centric manufacturing', 'HMI design', 'Mixed-methods user research'],
     problem:
       'The integration of advanced Machine Learning (ML) models to power robots is set to turn skilled welders into passive supervisors of automated processes. Automation promises to improve safety and productivity, but research has barely explored its impact on workers’ psychological needs.\nHow can the human-machine interface support welders’ sense of control and competence over the automated assembly and enable them to resolve failures at their root?',
     roleDetail: [
@@ -232,7 +232,7 @@ export const projects = [
       },
       {
         title: 'Survey',
-        short: '12 industrial automation and welding experts, recruited via the [COROB consortium](https://corob-project.eu/meet-the-consortium/), rated the technology’s acceptance and UX and gave feedback on task allocation and interaction modalities.',
+        short: 'Surveyed 12 industrial automation and welding experts, recruited via the [COROB consortium](https://corob-project.eu/meet-the-consortium/), to investigate the technology’s acceptance and UX and gather feedback on task allocation and interaction modalities.',
         chart: {
           title: 'Survey results',
           subtitle: 'Mean scores out of 7. N = 12, measured on a 5-point Likert scale and linearly rescaled to a 7-point scale, the original format of TAM-R and HUROX. Higher scores indicate a more favourable attitude towards the technology.',
