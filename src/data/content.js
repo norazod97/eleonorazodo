@@ -197,7 +197,7 @@ export const projects = [
     background: [
       {
         label: 'Context',
-        text: '[COROB](https://corob-project.eu/), an EU Horizon Europe project developing two AI-powered multi-robot cells: jigless arc welding (GMAW) and tool repair via wire arc additive manufacturing (WAAM). Within the consortium, [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) led the human-centred UX design and evaluation of the COROB digital platform.',
+        text: '[COROB](https://corob-project.eu/), an EU Horizon Europe project developing two AI-powered multi-robot cells: jigless arc welding (GMAW) and tool repair via wire arc additive manufacturing (WAAM). My team at [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) led the human-centred UX design and evaluation of the COROB digital platform.',
       },
       {
         label: 'Project scope',
