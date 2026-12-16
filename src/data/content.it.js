@@ -65,7 +65,7 @@ export default {
       gallery: [
         {
           alt: 'Eleonora con altri sette giovani davanti alla parete «Recharge Europe» dello European Forum Alpbach',
-          text: 'Sono membro del consiglio direttivo del [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (ex Club Alpbach Trentino), in cui sono entrata dopo aver vinto una borsa di studio per prendere parte all’[European Forum Alpbach 2022](https://www.alpbach.org/). Nel mio ruolo attuale mi occupo della **gestione dei social media**; in precedenza ero responsabile di **Fundraising & Alumni Engagement**. Faccio anche da **buddy**, coprendo altre funzioni quando gli altri membri del direttivo non hanno disponibilità.',
+          text: 'Sono membro del consiglio direttivo del [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (ex Club Alpbach Trentino), in cui sono entrata dopo aver vinto una borsa di studio per partecipare all’[European Forum Alpbach 2022](https://www.alpbach.org/). Nel mio ruolo attuale seguo i social media**; in precedenza ero responsabile di **Fundraising & Alumni Engagement**. Faccio anche da **jolly**, coprendo altre funzioni quando gli altri membri del direttivo non hanno disponibilità.',
         },
         {
           alt: 'Un grande gruppo di scout seduti insieme in una piazza lastricata davanti a una chiesa con cupola',
@@ -73,7 +73,7 @@ export default {
         },
         {
           alt: 'Amici sorridenti attorno a una tavola apparecchiata per una cena italiana, sotto bandierine tricolori',
-          text: 'Faccio parte della community [Donatues](https://donatues.com/): ogni tanto mi piace organizzare una **cena italiana** per studenti **neurodivergenti** nel campus della TU/e.',
+          text: 'Faccio parte della community [Donatues](https://donatues.com/): ogni tanto mi piace organizzare una **cena italiana** per studenti **neurodivergenti** nel campus universitario',
         },
         {
           alt: 'Foto di gruppo in un cortile piastrellato, con alcune persone che reggono un collage di carta disegnato a mano',
@@ -98,15 +98,15 @@ export default {
         after: ' dell’UE nell’ambito dell’accordo di sovvenzione n. 101120640. Le opinioni espresse sono tuttavia solo quelle dell’autore o degli autori e non riflettono necessariamente quelle dell’Unione europea. Né l’Unione europea né l’autorità concedente possono esserne ritenute responsabili.',
       },
       problem:
-        'L’integrazione di modelli avanzati di Machine Learning (ML) per guidare i robot è destinata a trasformare saldatori esperti in supervisori passivi di processi automatizzati. L’automazione promette di migliorare sicurezza e produttività, ma il suo impatto sui bisogni psicologici dei lavoratori rimane poco esplorato.\nCome può l’interfaccia uomo-macchina sostenere il senso di controllo e di competenza dei saldatori sull’assemblaggio automatizzato e permettere loro di risolvere i guasti alla radice?',
+        'L’integrazione di modelli avanzati di Machine Learning (ML) per guidare i robot è destinata a trasformare saldatori esperti in supervisori passivi di processi automatizzati. L’automazione promette di migliorare sicurezza e produttività, ma il suo impatto sui bisogni psicologici dei lavoratori rimane poco esplorato.\nCome può l’interfaccia uomo-macchina sostenere il senso di controllo e di competenza dei saldatori di fronte all’automazione e permettere loro di risolvere guasti alla radice?',
       roleDetail: [
-        'Ho condotto la contextual inquiry e l’intervista all’esperto presso il centro di R&S di [LORTEK](https://www.lortek.es/en) per capire il funzionamento di una cella multi-robot per saldare componenti su misura e ideare una soluzione HITL (human-in-the-loop).',
-        'Ho distribuito un questionario basato su scenari a esperti di automazione manifatturiera (del consorzio COROB) per stimare la futura user experience dell’operatore delle celle robotiche.',
-        'Ho condotto focus group basati su scenari (con user personas e workflow come probe) per individuare potenziali problemi legati all’adozione dei robot da parte degli utenti finali.',
-        'Ho analizzato i dati attraverso il framework METUX ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) e tradotto i risultati in linee guida per il design dell’interfaccia.',
+        'Ho visitato il centro di R&S [LORTEK](https://www.lortek.es/en) per capire il funzionamento di una cella multi-robotica per saldare componenti su misura e ideare una soluzione HITL (human-in-the-loop).',
+        'Ho distribuito un questionario basato su scenari a esperti di automazione e saldatura (via consorzio COROB) per sondare l'esperienza utente dell’operatore delle celle robotiche.',
+        'Ho condotto focus groups basati su scenari d'uso realistici per individuare potenziali problemi relativi all'adozione dei robot da parte degli operatori di produzione.',
+        'Ho analizzato i dati attraverso la matrice METUX ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) e tradotto i risultati in linee guida per il design dell’interfaccia.',
       ],
       outcomes: [
-        'Mappati i punti critici del passaggio dalla saldatura manuale a quella robotizzata.',
+        'Mappati i punti critici del passaggio dalla saldatura manuale a quella automatizzata.',
         '5 implicazioni di design (ad es. onboarding progressivo, punti di approvazione sulle decisioni generate dall’AI, avvisi con risoluzione guidata degli errori).',
         'Modulo di interfaccia low-code per addestrare modelli di ML per il rilevamento dei difetti (concept).',
       ],
@@ -119,7 +119,7 @@ export default {
         {
           title: 'Revisione della letteratura accademica e della documentazione di processo',
           imageCaption: 'Mappatura dei dispositivi edge per ricavare la distribuzione dei compiti e il workflow utente.',
-          short: 'Mappata la distribuzione dei compiti tra l’operatore e il sistema robotico, tenendo conto delle rispettive capacità e limiti rispetto ai processi da automatizzare (GMAW e WAAM).',
+          short: 'Mappata la distribuzione dei compiti tra l’operatore e le celle robotiche, tenendo conto delle rispettive capacità e limiti rispetto ai processi da automatizzare (GMAW e WAAM).',
           paragraphs: [
             'Ho analizzato la documentazione del progetto COROB per mappare funzionalità e vincoli delle due celle al loro livello di maturità tecnologica (TRL) previsto. L’obiettivo era inquadrare il ruolo dei saldatori come futuri early adopter della tecnologia e individuare quali competenze servono per configurare, monitorare e ispezionare la qualità finale dei processi automatizzati, e quali funzionalità l’interfaccia dovrebbe integrare per facilitare il controllo di processo.',
             'Per massimizzare sicurezza ed efficienza, umani e robot condividono spazio di lavoro e obiettivo ma agiscono in sequenza: la pianificazione delle attività rientra nella collaborazione sequenziale ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisione delle pubblicazioni recenti più rilevanti ha evidenziato la mancanza di studi che considerino i **fattori umani** e le **dimensioni psicologiche dell’esperienza utente (UX)** nello sviluppo delle HMI e nella progettazione dell’architettura di sistemi human-in-the-loop.',
