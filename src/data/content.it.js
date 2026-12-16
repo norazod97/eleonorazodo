@@ -90,7 +90,7 @@ export default {
       tags: ['Collaborazione umano-robot', 'Manifattura centrata sulla persona', 'Design di HMI', 'Ricerca qualitativa sugli utenti'],
       location: 'Eindhoven, Paesi Bassi',
       summary:
-        'Caso di studio che utilizza il design partecipativo per investigare l’adozione di celle robotiche per la saldatura di componenti custom che integrano modelli AI e per sviluppare interfacce che supportino autonomia e competenza percepite dall’operatore.',
+        'Caso di studio che utilizza il design partecipativo per investigare l’adozione di celle robotiche per la saldatura di componenti “custom” che integrano modelli AI e per sviluppare interfacce che supportino autonomia e competenza percepite dall’operatore.',
       role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'Il progetto COROB (Cooperative robotics powered by AI and data for flexible production cells) è finanziato dal programma ',
