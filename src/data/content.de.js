@@ -100,20 +100,20 @@ export default {
       problem:
         'Die Integration fortschrittlicher Machine-Learning-Modelle (ML) zur Steuerung von Robotern droht erfahrene Schweißer zu passiven Aufsichtspersonen automatisierter Prozesse zu machen. Automatisierung verspricht mehr Sicherheit und Produktivität, doch die Forschung hat ihre Auswirkungen auf die psychologischen Bedürfnisse der Beschäftigten kaum untersucht.\nWie kann die Mensch-Maschine-Schnittstelle das Gefühl von Kontrolle und Kompetenz der Schweißer über die automatisierte Montage stärken und sie befähigen, Fehler an der Wurzel zu beheben?',
       roleDetail: [
-        'Contextual Inquiry und Experteninterview im F&E-Zentrum von [LORTEK](https://www.lortek.es/en) durchgeführt, um die Funktionsweise einer Multi-Roboter-Zelle zum Schweißen kundenspezifischer Bauteile zu verstehen und eine HITL-Lösung (Human-in-the-Loop) zu entwerfen.',
-        'Szenariobasierte Umfrage an Fachleute für Fertigungsautomatisierung (aus dem COROB-Konsortium) verteilt, um die künftige User Experience der Bedienenden der Roboterzellen abzuschätzen.',
-        'Szenariobasierte Fokusgruppen (mit User-Personas und Workflow als Probes) durchgeführt, um mögliche Probleme bei der Akzeptanz der Roboter durch die Endnutzer zu erkennen.',
-        'Daten mithilfe des METUX-Modells ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) analysiert und die Ergebnisse in Gestaltungsrichtlinien für die Schnittstelle übersetzt.',
+        'Ich führte die Contextual Inquiry und das Experteninterview im F&E-Zentrum von [LORTEK](https://www.lortek.es/en) durch, um die Funktionsweise einer Multi-Roboter-Zelle zum Schweißen kundenspezifischer Bauteile zu verstehen und eine HITL-Lösung (Human-in-the-Loop) zu entwerfen.',
+        'Ich verteilte eine szenariobasierte Umfrage an Fachleute für Fertigungsautomatisierung (aus dem COROB-Konsortium), um die künftige User Experience der Bedienenden der Roboterzellen abzuschätzen.',
+        'Ich führte szenariobasierte Fokusgruppen (mit User-Personas und Workflow als Probes) durch, um mögliche Probleme bei der Akzeptanz der Roboter durch die Endnutzer zu erkennen.',
+        'Ich analysierte die Daten mithilfe des METUX-Modells ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) und übersetzte die Ergebnisse in Gestaltungsrichtlinien für die Schnittstelle.',
       ],
       outcomes: [
-        'Reibungspunkte beim Wechsel vom manuellen zum robotergestützten Schweißen erfasst.',
+        'Ich erfasste die Reibungspunkte beim Wechsel vom manuellen zum robotergestützten Schweißen.',
         '5 Gestaltungsimplikationen (z. B. schrittweises Onboarding, Freigabepunkte für KI-basierte Entscheidungen, Warnungen mit angeleiteter Fehlerbehebung).',
         'Low-Code-Interface-Modul zum Trainieren von ML-Modellen für die Fehlererkennung (Konzept).',
       ],
       background: [
         { label: 'Kontext', text: '[COROB](https://corob-project.eu/), ein EU-Projekt im Rahmen von Horizon Europe, das zwei KI-gestützte Mehrroboterzellen entwickelt: vorrichtungsfreies Lichtbogenschweißen (GMAW) und Werkzeugreparatur durch drahtbasierte additive Fertigung (WAAM). Mein Team an der [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) leitete das menschzentrierte UX-Design und die Evaluation der digitalen COROB-Plattform.' },
         { label: 'Projektumfang', text: 'Untersuchen, wie die Einführung der Roboter die manuelle Arbeitspraxis von Bedienern verändern wird und wie die Mensch-Maschine-Schnittstelle gestaltet sein sollte, um ihre psychologischen Grundbedürfnisse zu unterstützen.' },
-        { label: 'Methode', text: 'Design-Fallstudie ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) mit qualitativen und quantitativen Forschungsmethoden. Die erhobenen Daten wurden induktiv und deduktiv durch die Linse des METUX-Modells ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) ausgewertet, um abzuschätzen, wie die Einführung der Roboter das Autonomie- und Kompetenzerleben der Bediener beeinflussen wird.' },
+        { label: 'Methode', text: 'Design-Fallstudie ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) mit qualitativen und quantitativen Forschungsmethoden. Ich wertete die erhobenen Daten induktiv und deduktiv durch die Linse des METUX-Modells ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) aus, um abzuschätzen, wie die Einführung der Roboter das Autonomie- und Kompetenzerleben der Bediener beeinflussen wird.' },
       ],
       process: [
         {
@@ -122,7 +122,7 @@ export default {
           short: 'Ich sichtete wissenschaftliche Publikationen und die technische Dokumentation des COROB-Konsortiums.',
           paragraphs: [
             'Ich habe die Projektdokumentation von COROB ausgewertet, um Funktionen und Einschränkungen der beiden Zellen auf ihrem angestrebten Technologie-Reifegrad (TRL) zu erfassen. Ziel war es, die Rolle von Schweißern als künftige Early Adopter der Technologie zu umreißen und herauszufinden, welche Fähigkeiten nötig sind, um die automatisierten Prozesse zu konfigurieren, zu überwachen und ihre Endqualität zu prüfen, und welche Funktionen die Benutzeroberfläche integrieren sollte, um die Prozesssteuerung zu erleichtern.',
-            'Um Sicherheit und Effizienz zu maximieren, teilen Mensch und Roboter Arbeitsraum und Ziel, handeln aber nacheinander: Die Ablaufplanung entspricht einer sequenziellen Kollaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Eine Sichtung aktueller einschlägiger Publikationen zeigte, dass es kaum Studien gibt, die bei der Entwicklung von HMIs und beim Entwurf der Architektur von Human-in-the-Loop-Systemen **Human Factors** und die **psychologischen Dimensionen der User Experience (UX)** berücksichtigen.',
+            'Um Sicherheit und Effizienz zu maximieren, teilen Mensch und Roboter Arbeitsraum und Ziel, handeln aber nacheinander: Die Ablaufplanung entspricht einer sequenziellen Kollaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Meine Sichtung aktueller einschlägiger Publikationen zeigte, dass es kaum Studien gibt, die bei der Entwicklung von HMIs und beim Entwurf der Architektur von Human-in-the-Loop-Systemen **Human Factors** und die **psychologischen Dimensionen der User Experience (UX)** berücksichtigen.',
           ],
         },
         {
@@ -130,7 +130,7 @@ export default {
           short: 'Ich besuchte das [F&E-Zentrum von LORTEK](https://www.lortek.es/en), um Mitarbeitende bei der Entwicklung der Lichtbogenschweißzellen zu begleiten (Shadowing).',
           paragraphs: [
             'Im [F&E-Zentrum von LORTEK](https://www.lortek.es/en), dem Hauptprojektpartner, habe ich das Personal in den Lichtbogenschweißzellen und im Labor für zerstörende Prüfung bei der Arbeit begleitet (Shadowing) und beobachtet, wie die physische Umgebung die Produktion und den Umgang mit digitalen Werkzeugen prägt. Ziel war es zu verstehen, was der Übergang von manuellen zu automatisierten Fertigungsprozessen mit sich bringt, und die Gestaltung einer datenreichen Benutzeroberfläche für die Multi-Roboter-Zellen in der Feldforschung zu verankern. Ich habe ein halbstrukturiertes Interview mit einem ehemaligen Handschweißer geführt, der heute als Techniker für Roboterschweißen arbeitet; ein Junior-Forschungsingenieur half bei Bedarf beim Übersetzen zwischen Englisch und Spanisch/Euskera.',
-            'Offenes Kodieren brachte Themen hervor wie den Wandel von implizitem Handwerkswissen zu datengestütztem Vorgehen, mehr Sicherheit und Produktivität gegenüber dem Verlust von Handwerkskunst, die Hürde zeitaufwendiger Einrichtung und starrer Montageausführung sowie Weiterqualifizierung durch Mentoring von Automatisierungsfachleuten.',
+            'Durch offenes Kodieren identifizierte ich Themen wie den Wandel von implizitem Handwerkswissen zu datengestütztem Vorgehen, mehr Sicherheit und Produktivität gegenüber dem Verlust von Handwerkskunst, die Hürde zeitaufwendiger Einrichtung und starrer Montageausführung sowie Weiterqualifizierung durch Mentoring von Automatisierungsfachleuten.',
           ],
         },
         {
@@ -188,7 +188,7 @@ export default {
           title: 'Fokusgruppen',
           short: 'Ich leitete Design-Fiction-Workshops mit Fachleuten aus der Branche, um kritisch über die künftige Einführung der Roboter in neuen Umgebungen nachzudenken und Bedürfnisse und Pain Points der Nutzer zu erheben.',
           paragraphs: [
-            'Versuche, örtliche Schweißbetriebe und Schweißschulen persönlich zu besuchen, waren nicht erfolgreich, daher haben wir **zwei szenariobasierte Online-Fokusgruppen** organisiert:\n- **COROB-Stakeholder** (30 Min.): ein leitender Automatisierungsingenieur, zwei Forschende in Digitalisierung und Robotersteuerung, ein IIoT-Datenarchitekt und ein Softwareingenieur mit Expertise in Anthropologie.\n- **Externe Fachleute** (75 Min.), rekrutiert über mein berufliches Netzwerk: ein Berater für digitale Transformation in der Metallbearbeitung und ehemaliger Schweißer, ein UX/UI-Berater mit Promotion in HRI und ein leitender HRI-Wissenschaftler.',
+            'Versuche, örtliche Schweißbetriebe und Schweißschulen persönlich zu besuchen, waren nicht erfolgreich, daher habe ich **zwei szenariobasierte Online-Fokusgruppen** organisiert:\n- **COROB-Stakeholder** (30 Min.): ein leitender Automatisierungsingenieur, zwei Forschende in Digitalisierung und Robotersteuerung, ein IIoT-Datenarchitekt und ein Softwareingenieur mit Expertise in Anthropologie.\n- **Externe Fachleute** (75 Min.), rekrutiert über mein berufliches Netzwerk: ein Berater für digitale Transformation in der Metallbearbeitung und ehemaliger Schweißer, ein UX/UI-Berater mit Promotion in HRI und ein leitender HRI-Wissenschaftler.',
             'Die Teilnehmenden gingen Workflow-Probes beider Zellen und vier fiktive Personas durch, vom erfahrenen Schweißer mit 30 Jahren Berufspraxis bis zum jungen Robotikingenieur, und diskutierten, wo sich Bediener in Kontrolle fühlen würden und wo nicht.',
           ],
         },
@@ -197,8 +197,8 @@ export default {
           link: { label: 'Zum Konferenzposter' },
           short: 'Ich wertete die in jeder Phase erhobenen Daten aus, um abzuschätzen, wie die anfängliche Einführung der Roboter in einer aufgabenorientierten Interaktion die wahrgenommene Autonomie und Kompetenz der Nutzer beeinflusst (mithilfe der METUX-Matrix).',
           paragraphs: [
-            'Die Ergebnisse der drei Quellen wurden trianguliert und mithilfe des **METUX-Modells** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) auf Autonomie, Kompetenz und Verbundenheit bezogen. METUX beschreibt, ob und wie eine Technologie – und ihr Design – drei psychologische Grundbedürfnisse erfüllt oder frustriert: **Autonomie**, d. h. Handlungsfähigkeit und Selbstbestimmtheit (Self-Endorsement) erleben und das eigene Handeln unter Kontrolle haben; **Kompetenz**, d. h. sich fähig und wirksam fühlen und wachsen können; und **soziale Eingebundenheit**, d. h. sich verbunden und zugehörig fühlen. Von den sechs Sphären der Technologieerfahrung habe ich mich auf drei konzentriert: **Adoption**, **Interface** und **Aufgabe**. Drei Themen stachen hervor:\n- Onboarding und Einrichtung sind große Hürden für die Einführung.\n- Implizites Schweißwissen und Robotikkenntnisse ergänzen sich und sind nicht austauschbar.\n- Bediener wünschen sich Transparenz und das letzte Wort bei KI-basierten Entscheidungen (Vorhersagen).',
-            'Aus diesen in der Feldforschung verankerten Ergebnissen entstanden 5 Gestaltungsimplikationen:\n1. Onboarding für neue Bedienpersonen bereitstellen (Tutorial und LLM-gestützter Chatbot).\n2. Bedienpersonen befähigen und anleiten, die Baugruppe zu konfigurieren, insbesondere bei neuen Sonderserien.\n3. Wesentliche Prozessparameter und explizite Fehlermeldungen mit wahrscheinlichen Ursachen und Lösungsschritten (per Wizard) anzeigen, basierend auf dem Aktivitätsprotokoll erfahrener Bedienpersonen.\n4. Möglichkeiten zum Eingreifen in die Roboteraktivität und Kontrollpunkte, die bei kritischen Entscheidungen eine Eingabe der Bedienperson erfordern, deutlich anzeigen.\n5. Bedienpersonen über Low-Code-Lösungen zur Fehlererkennung und -klassifizierung in das Training der ML-Algorithmen einbeziehen.',
+            'Ich triangulierte die Ergebnisse der drei Quellen und bezog sie mithilfe des **METUX-Modells** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) auf Autonomie, Kompetenz und Verbundenheit. METUX beschreibt, ob und wie eine Technologie – und ihr Design – drei psychologische Grundbedürfnisse erfüllt oder frustriert: **Autonomie**, d. h. Handlungsfähigkeit und Selbstbestimmtheit (Self-Endorsement) erleben und das eigene Handeln unter Kontrolle haben; **Kompetenz**, d. h. sich fähig und wirksam fühlen und wachsen können; und **soziale Eingebundenheit**, d. h. sich verbunden und zugehörig fühlen. Von den sechs Sphären der Technologieerfahrung habe ich mich auf drei konzentriert: **Adoption**, **Interface** und **Aufgabe**. Drei Themen stachen hervor:\n- Onboarding und Einrichtung sind große Hürden für die Einführung.\n- Implizites Schweißwissen und Robotikkenntnisse ergänzen sich und sind nicht austauschbar.\n- Bediener wünschen sich Transparenz und das letzte Wort bei KI-basierten Entscheidungen (Vorhersagen).',
+            'Aus diesen in der Feldforschung verankerten Ergebnissen leitete ich 5 Gestaltungsimplikationen ab:\n1. Onboarding für neue Bedienpersonen bereitstellen (Tutorial und LLM-gestützter Chatbot).\n2. Bedienpersonen befähigen und anleiten, die Baugruppe zu konfigurieren, insbesondere bei neuen Sonderserien.\n3. Wesentliche Prozessparameter und explizite Fehlermeldungen mit wahrscheinlichen Ursachen und Lösungsschritten (per Wizard) anzeigen, basierend auf dem Aktivitätsprotokoll erfahrener Bedienpersonen.\n4. Möglichkeiten zum Eingreifen in die Roboteraktivität und Kontrollpunkte, die bei kritischen Entscheidungen eine Eingabe der Bedienperson erfordern, deutlich anzeigen.\n5. Bedienpersonen über Low-Code-Lösungen zur Fehlererkennung und -klassifizierung in das Training der ML-Algorithmen einbeziehen.',
           ],
         },
         {
@@ -206,7 +206,7 @@ export default {
           short: 'Ich erstellte ein Mock-up der digitalen COROB-Plattform (HMI).',
           paragraphs: [
             'Parallel zur Nutzerforschung, die die erwartete User Experience (UX) umriss, haben wir am **Mock-up der webbasierten Benutzeroberfläche** gearbeitet. Dank an [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), die das Designsystem im Rahmen ihres Final Master Project am Fachbereich Industrial Design der TU/e mitentwickelt hat.',
-            'Als Teammitglied habe ich mich auf das Design des **Qualitätsprüfungsmoduls** konzentriert. Die Funktion dient als Low-Code-Werkzeug, mit dem Schweißexperten ML-Modelle zur Fehlererkennung trainieren können. Sie basiert auf der Active-Learning-Lösung, die COROB-Partner entwickelt haben. Nutzer annotieren während des Prozesses erfasste Daten, bestätigen erkannte Fehler und ergänzen neue, sodass ihre Expertise im Mittelpunkt bleibt.',
+            'Als Teammitglied habe ich mich auf das Design des **Qualitätsprüfungsmoduls** konzentriert. Die Funktion dient als Low-Code-Werkzeug, mit dem Schweißexperten ML-Modelle zur Fehlererkennung trainieren können. Sie basiert auf der Active-Learning-Lösung, die COROB-Partner entwickelt haben. Schweißer annotieren während des Prozesses erfasste Daten, bestätigen erkannte Fehler und ergänzen neue, sodass ihre Expertise im Mittelpunkt bleibt.',
           ],
           after: [
             'Ich habe das Mock-up in heuristischen Evaluationen mit COROB-Partnern von V1.0 bis V2.2 weiterentwickelt und dabei an den Richtlinien von Frijns und Schmidbauer ([Frijns & Schmidbauer, 2021](https://link.springer.com/content/pdf/10.1007/978-3-030-85613-7_28.pdf)) ausgerichtet. Das öffentliche Deliverable [D3.3 „Human-centred UX Design and Evaluation“](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf) dokumentiert Konzept und Screens. Das Mock-up diente als Vorlage für die eigentliche digitale Plattform, die von den [Begünstigten des COROB-Konsortiums](https://corob-project.eu/beneficiaries/) im Rahmen der Lösung CAN-IA entwickelt wurde. Die Videos unten zeigen eine Vorschau der umgesetzten Plattform.',
@@ -214,10 +214,10 @@ export default {
         },
       ],
       nextSteps: [
-        'An einem funktionalen Prototyp der Benutzeroberfläche arbeiten (mit modernen Frontend-Frameworks), der über industrielle IIoT-Netzwerkprotokolle mit dem digitalen Zwilling der Mehrroboterzellen kommuniziert. Neue Literatur zum Einsatz von ML bei der Automatisierung des kundenspezifischen Lichtbogenschweißens in das Prototypdesign einbeziehen und Lösungen der erklärbaren KI erkunden, um das Verständnis der Nutzer für KI-Vorhersagen zu verbessern.',
-        'Ihn in einer Wizard-of-Oz-Laborstudie mit den Zielgruppen testen.',
-        'Zwei Konfigurationen vergleichen, die sich in der Art der Unterstützung für die Nutzer unterscheiden.',
-        'Die UX mit validierten Skalen bewerten, um die Qualität der Mensch-Roboter-Kollaboration und der Mensch-KI-Interaktion zu messen.',
+        'Ich arbeite an einem funktionalen Prototyp der Benutzeroberfläche (mit modernen Frontend-Frameworks), der über industrielle IIoT-Netzwerkprotokolle mit dem digitalen Zwilling der Mehrroboterzellen kommuniziert. Ich werde neue Literatur zum Einsatz von ML bei der Automatisierung des kundenspezifischen Lichtbogenschweißens in das Prototypdesign einbeziehen und Lösungen der erklärbaren KI erkunden, um das Verständnis der Nutzer für KI-Vorhersagen zu verbessern.',
+        'Ich werde ihn in einer Wizard-of-Oz-Laborstudie mit den Zielgruppen testen.',
+        'Ich werde zwei Konfigurationen vergleichen, die sich in der Art der Unterstützung für die Nutzer unterscheiden.',
+        'Ich werde die UX mit validierten Skalen bewerten, um die Qualität der Mensch-Roboter-Kollaboration und der Mensch-KI-Interaktion zu messen.',
       ],
     },
     {
@@ -230,10 +230,10 @@ export default {
       problem:
         'Die Qualitätsprüfung und das Polieren der Oberfläche keramischer Waschbecken zur Korrektur von Fehlern sind eine körperlich belastende manuelle Aufgabe, die implizites, über Jahre der Praxis entwickeltes Wissen erfordert. Österreichische KMU wollten sie mit einem Roboter teilautomatisieren und dabei erfahrene Bedienpersonen einbinden.\nAuf welche Weise können Beschäftigte und Roboter die manuelle Aufgabe gemeinsam so ausführen, dass sie sicher und effizient ist und sich natürlich anfühlt?',
       roleDetail: [
-        'An der Contextual Inquiry mit Endnutzern mitgewirkt.',
-        'Beim Modellieren des neuen Mensch-Roboter-Aufgabenszenarios mitgearbeitet.',
-        'Die digitalen Skizzen der vier Interaktionskonzepte gezeichnet.',
-        'An der VR-Nutzerstudie und der Datenauswertung mitgearbeitet.',
+        'Ich wirkte an der Contextual Inquiry mit Endnutzern mit.',
+        'Ich arbeitete beim Modellieren des neuen Mensch-Roboter-Aufgabenszenarios mit.',
+        'Ich zeichnete die digitalen Skizzen der vier Interaktionskonzepte.',
+        'Ich arbeitete an der VR-Nutzerstudie und der Datenauswertung mit.',
       ],
       outcomes: [
         'Ein Modell der Aufgabenverteilung, das auf der ursprünglichen Arbeitspraxis basiert und mit der Arbeitsumgebung der Beschäftigten in der Fertigung vereinbar ist.',
@@ -248,14 +248,14 @@ export default {
       process: [
         {
           title: 'Contextual Inquiry',
-          short: 'Handwerker bei [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/) bei der Arbeit begleitet (Shadowing) und befragt.',
+          short: 'Ich begleitete Handwerker bei [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/) bei der Arbeit (Shadowing) und befragte sie.',
           paragraphs: [
-            'Um die konkreten und situierten manuellen Praktiken der Beschäftigten zu verstehen, die für die Qualitätskontrolle und Nachbearbeitung keramischer Waschbecken verantwortlich sind, besuchten wir das Werk der [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/). Wir begleiteten die Beschäftigten bei der Arbeit (Shadowing) und befragten sie, um bewährte Praktiken und inhärente Schwierigkeiten der manuellen Aufgabe zu ermitteln, und beobachteten, wie die physische Umgebung ihre Arbeit prägt. Die Werkhalle ist laut und schmutzig, daher entschieden wir uns für visuelles statt auditives Feedback in der Benutzeroberfläche.',
+            'Um die konkreten und situierten manuellen Praktiken der Beschäftigten zu verstehen, die für die Qualitätskontrolle und Nachbearbeitung keramischer Waschbecken verantwortlich sind, besuchte ich das Werk der [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/). Ich begleitete die Beschäftigten bei der Arbeit (Shadowing) und befragten sie, um bewährte Praktiken und inhärente Schwierigkeiten der manuellen Aufgabe zu ermitteln, und beobachteten, wie die physische Umgebung ihre Arbeit prägt. Die Werkhalle ist laut und schmutzig, daher entschied ich mich für visuelles statt auditives Feedback in der Benutzeroberfläche.',
           ],
         },
         {
           title: 'Aufgabenmodell',
-          short: 'Ein zaunloses Szenario der Mensch-Roboter-Kollaboration modelliert.',
+          short: 'Ich modellierte ein zaunloses Szenario der Mensch-Roboter-Kollaboration.',
           paragraphs: [
             'Ich fasste die in der Contextual Inquiry erhobenen Daten zusammen und sichtete wissenschaftliche Literatur zur Gestaltung von Interfaces, mit denen industrielle Cobots gesteuert und individuelle Fertigungsprozesse teilautomatisiert werden. Ich entwickelte das Modell der Aufgabenverteilung so, dass es der ursprünglichen Arbeitspraxis der Beschäftigten ähnelt und zugleich die damit verbundene körperliche Belastung verringert, indem es das Polieren an den Roboter überträgt.',
           ],
@@ -263,16 +263,16 @@ export default {
         {
           title: 'Iteratives Prototyping',
           imageCaption: 'Vorschau von C1 (illustrativ).',
-          short: '4 projektionsbasierte Interaktionsvarianten skizziert.',
+          short: 'Ich skizzierte 4 projektionsbasierte Interaktionsvarianten.',
           paragraphs: [
             'Ausgehend vom Modell der Aufgabenverteilung entwarf ich ein projektionsbasiertes Interface, das die Ausführung der Aufgabe vermittelt. Der menschliche Akteur (HA) (d. h. die Arbeitskraft) und der Roboter-Akteur (RA) (d. h. der Cobot) arbeiten nahtlos, aber weiterhin sequenziell zusammen: 1. Die Arbeitskraft markiert Oberflächenfehler mit einem Stift und zeichnet den Umriss der zu polierenden Fläche und die zu folgende Bahn. 2. Das Robotersystem scannt das Becken und zeigt die erkannten Markierungen mit blauen Rechtecken an, die Nutzer löschen können. 3. Die Arbeitskraft stellt Parameter wie Druck und Bahn ein bzw. passt sie an und startet das automatisierte Polieren.',
-            'Um über das digital-physische Spektrum hinweg zu gestalten, schlugen wir zwei Medien vor, die sich in Auflösung und Portabilität unterscheiden: direkt auf dem Werkstück oder auf einem Touchscreen (d. h. als portable grafische Benutzeroberfläche – GUI), in vier Konfigurationen:\n- **C1:** Markieren und Bearbeiten auf dem Werkstück.\n- **C2:** Markieren auf dem Werkstück, Bearbeiten auf dem Touchscreen.\n- **C3:** Markieren auf dem Touchscreen, Bearbeiten auf dem Werkstück.\n- **C4:** Markieren und Bearbeiten auf dem Touchscreen.',
+            'Um über das digital-physische Spektrum hinweg zu gestalten, schlug ich zwei Medien vor, die sich in Auflösung und Portabilität unterscheiden: direkt auf dem Werkstück oder auf einem Touchscreen (d. h. als portable grafische Benutzeroberfläche – GUI), in vier Konfigurationen:\n- **C1:** Markieren und Bearbeiten auf dem Werkstück.\n- **C2:** Markieren auf dem Werkstück, Bearbeiten auf dem Touchscreen.\n- **C3:** Markieren auf dem Touchscreen, Bearbeiten auf dem Werkstück.\n- **C4:** Markieren und Bearbeiten auf dem Touchscreen.',
             'Ich skizzierte die Konfigurationen digital mit Procreate. In regelmäßigen Design-Kritikrunden überprüfte und verbesserte ich die skizzierten Konfigurationen iterativ, bis Fachingenieure für Human-Centered Computing sie validierten.',
           ],
         },
         {
           title: 'Nutzertests',
-          short: 'Eine VR-Simulation im [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) entwickelt und mit 28 Teilnehmenden getestet.',
+          short: 'Ich entwickelte eine VR-Simulation im [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) und testete sie mit 28 Teilnehmenden.',
           imageCaptions: ['Illustrativer Screenshot der Bedingung C3.', 'Illustrativer Screenshot der Bedingung C4.', ''],
           paragraphs: [
             'Mit Unterstützung eines Junior-Softwareentwicklers setzte ich meine digitalen Skizzen in eine Virtual-Reality-Simulation (VR) um, um das Nutzungsszenario immersiv nachzubilden und zu testen. Wir setzten die Simulation in **Unity** für das Headset **Varjo XR-3** um, mit einem 3D-gedruckten Stift, den ein HTC-Vive-Tracker erfasste.',
@@ -284,7 +284,7 @@ export default {
         },
         {
           title: 'Ergebnisse',
-          short: 'Daten trianguliert, um die optimale Interface-Konfiguration hinsichtlich der User Experience (UX) zu ermitteln.',
+          short: 'Ich triangulierte die Daten, um die optimale Interface-Konfiguration hinsichtlich der User Experience (UX) zu ermitteln.',
           chart: {
             title: 'Ergebnisse der Vorbefragung, Mittelwerte',
             caption: 'SD = Standardabweichung, Md = Median.',
@@ -377,27 +377,27 @@ export default {
             ],
           },
           paragraphs: [
-            'Um die Bedingungen zu vergleichen und uns für das Wohlbefinden der Endnutzenden einzusetzen, kombinierten wir quantitative Daten (Aufgabenleistung in der VR-Simulation und Werte aus den Fragebögen nach jeder Bedingung) mit qualitativen Erkenntnissen (thematische Analyse von Interviewtranskripten und Beobachtungsnotizen).',
+            'Um die Bedingungen zu vergleichen und mich für das Wohlbefinden der Endnutzenden einzusetzen, kombinierte ich quantitative Daten (Aufgabenleistung in der VR-Simulation und Werte aus den Fragebögen nach jeder Bedingung) mit qualitativen Erkenntnissen (thematische Analyse von Interviewtranskripten und Beobachtungsnotizen).',
             '**Stichprobenmerkmale:** 71 % der Teilnehmenden identifizierten sich als männlich und 29 % als weiblich (N = 28), bei einem Durchschnittsalter von 39 Jahren (SD = 13). Die Stichprobe stand Technologie insgesamt positiv gegenüber. Von den Teilnehmenden im Labor (N = 23) hatten 82,6 % bereits VR genutzt und schätzten vor allem Immersion und Realismus, viele empfanden es jedoch als anstrengend, das Headset lange zu tragen.',
             '**Aufgabenleistung:** Wenn die Teilnehmenden nur über den Monitor arbeiteten (C4), waren sie signifikant schneller und produktiver, doch die schlechte Auflösung erschwerte eine sorgfältige Fehlererkennung. C1 war der beste Kompromiss aus Bearbeitungszeit, fertigen Werkstücken und übersehenen Fehlern.',
             '**Subjektives Erleben:** Keine Konfiguration hob sich klar ab; jede hatte Vor- und Nachteile und Verbesserungspotenzial. User Experience (UX) insgesamt und pragmatische Qualität, die einzelnen Beanspruchungsdimensionen und die Technologieakzeptanz unterschieden sich nicht signifikant. Signifikante Unterschiede zeigten sich nur bei der hedonischen Qualität (UEQ-S, −3 bis +3), die in C4 (M = 1,07) höher war als in C2 (M = 0,63), und beim *Vertrauen in die Automatisierung* (1–7), das in C3 (M = 5,82) höher war als in C2 (M = 5,32).',
             '**Interviewanalyse:** Eine thematische Analyse der Interviewtranskripte und Beobachtungsnotizen ergab folgende Themen:\n- Fehler wirkten auf dem Monitor unscharf, deshalb prüften die Teilnehmenden vor dem Markieren das Waschbecken selbst.\n- Der Wechsel zwischen Werkstück und Monitor war ermüdend und verwirrend, deshalb bevorzugten die Teilnehmenden einen einzigen Arbeitsplatz.\n- Den Monitor schätzten die Teilnehmenden dennoch für den Überblick über das ganze Werkstück, verlassen wollten sie sich aber nicht allein darauf.\n- Die Vorlieben hingen von persönlichen Merkmalen wie Körpergröße und Sehvermögen ab, was für einen anpassbaren Aufbau spricht.\n- Die Benutzeroberfläche wirkte intuitiv und selbsterklärend, ihre Tasten waren aber zu klein und zu nah beieinander, um sie mit dem Stift präzise zu wählen.\n- Die Teilnehmenden im Labor fanden das Einstellen der Polierparameter mühsam, die Beschäftigten aus der Fabrik schlugen dagegen weitere Optionen für eine präzise Nachbearbeitung vor.',
-            'Daraus ergaben sich vier Gestaltungsrichtlinien für die nächste Version:\n- Bewegung und verteilte Interaktion vermeiden.\n- Bei einer anpassbaren Benutzeroberfläche bleiben.\n- Einen mobilen Monitor mit Zoom und einstellbarer Helligkeit verwenden, für den Überblick über die zu polierende Fläche und die Fernsteuerung des Roboters.\n- Das Waschbecken als Referenz zum Markieren der Fehler nutzen und es später durch Ertasten prüfen.',
+            'Daraus leitete ich vier Gestaltungsrichtlinien für die nächste Version ab:\n- Bewegung und verteilte Interaktion vermeiden.\n- Bei einer anpassbaren Benutzeroberfläche bleiben.\n- Einen mobilen Monitor mit Zoom und einstellbarer Helligkeit verwenden, für den Überblick über die zu polierende Fläche und die Fernsteuerung des Roboters.\n- Das Waschbecken als Referenz zum Markieren der Fehler nutzen und es später durch Ertasten prüfen.',
             'Die Teilnehmenden gewöhnten sich schnell an VR und verstanden den Systemzustand und ihre nächste Aufgabe. Nachteile: 11 von 28 mochten die Monitor-Bedingungen wegen der schlechten Auflösung nicht, der Wechsel zwischen Werkstück und Monitor war anstrengend, und das Headset war schwer.',
-            'Aus diesem Feedback leiteten wir vier Empfehlungen für VR-Nutzerstudien in der HRI ab:\n- Die Absichten des Roboters transparent machen.\n- Für eine gut kontrollierte Testumgebung sorgen.\n- Ergonomie und Ermüdung berücksichtigen.\n- Elemente leicht unterscheidbar und realistisch gestalten.',
+            'Aus diesem Feedback leitete ich vier Empfehlungen für VR-Nutzerstudien in der HRI ab:\n- Die Absichten des Roboters transparent machen.\n- Für eine gut kontrollierte Testumgebung sorgen.\n- Ergonomie und Ermüdung berücksichtigen.\n- Elemente leicht unterscheidbar und realistisch gestalten.',
             'Einschränkungen sind der Fokus auf die Aufgabe statt auf Kontextfaktoren, der Einfluss der Anwesenheit der Forschenden und der Vergütung, Nebenwirkungen von VR sowie Sprachbarrieren.',
           ],
         },
       ],
       results: [
-        'Veröffentlichtes Paper beim [6th International Workshop on Virtual, Augmented, and Mixed-Reality for Human-Robot Interactions](https://publications.ait.ac.at/en/publications/unlocking-the-potential-of-virtual-reality-in-human-robot-interac/) (HRI 2023).',
+        'Ich bin Mitautorin eines Papers beim [6th International Workshop on Virtual, Augmented, and Mixed-Reality for Human-Robot Interactions](https://publications.ait.ac.at/en/publications/unlocking-the-potential-of-virtual-reality-in-human-robot-interac/) (HRI 2023).',
         'Konzept von Forschenden des AIT Center for Technology Experience weiterentwickelt und als Grundlage für [weitere Publikationen](https://dl.acm.org/doi/epdf/10.1145/3594739.3610719) genutzt.',
         'Vom Industriepartner [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) umgesetzt.',
       ],
       learnings: [
-        'Meine Fähigkeiten in digitalem Design und Skizzieren geschärft.',
-        'Mehrere Forschungswerkzeuge und Analysemethoden eingesetzt, um eine Triangulation zu erreichen.',
-        'Berichten und Präsentieren auf Englisch und Deutsch verbessert.',
+        'Ich schärfte meine Fähigkeiten in digitalem Design und Skizzieren.',
+        'Ich setzte mehrere Forschungswerkzeuge und Analysemethoden ein, um eine Triangulation zu erreichen.',
+        'Ich verbesserte mein Berichten und Präsentieren auf Englisch und Deutsch.',
         'Teamarbeit in einem multikulturellen, interdisziplinären Umfeld.',
       ],
     },
@@ -410,10 +410,10 @@ export default {
       problem:
         'Das Konsortium für technologische Innovation der [Union der italienischen Handelskammern](https://www.unioncamere.gov.it/) beauftragte eine Neugestaltung zweier Webplattformen rund um ihre Nutzer, mit agiler Umsetzung.',
       roleDetail: [
-        'Personas mittels Desk Research entwickelt.',
-        'Eine Customer Journey skizziert, um die User Experience (UX) abzubilden.',
-        'Wireframes für Webseiten mit dem Junior Visual Designer erstellt und mich mit dem Entwicklungsteam für die Übergabe der Features abgestimmt.',
-        'Die Tabelle für die internen User Acceptance Tests (UAT) entworfen.',
+        'Ich entwickelte Personas mittels Desk Research.',
+        'Ich skizzierte eine Customer Journey, um die User Experience (UX) abzubilden.',
+        'Ich erstellte Wireframes für Webseiten mit dem Junior Visual Designer und stimmte mich mit dem Entwicklungsteam für die Übergabe der Features ab.',
+        'Ich entwarf die Tabelle für die internen User Acceptance Tests (UAT).',
       ],
       outcomes: [
         'Wireframes anhand des Feedbacks der Stakeholder überprüft und angepasst.',

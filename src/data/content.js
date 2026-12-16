@@ -184,13 +184,13 @@ export const projects = [
     problem:
       'The integration of advanced Machine Learning (ML) models to power robots is set to turn skilled welders into passive supervisors of automated processes. Automation promises to improve safety and productivity, but research has barely explored its impact on workers’ psychological needs.\nHow can the human-machine interface support welders’ sense of control and competence over the automated assembly and enable them to resolve failures at their root?',
     roleDetail: [
-      'Conducted the contextual inquiry and expert interview at the [LORTEK](https://www.lortek.es/en) R&D centre to understand the functioning of a multi-robot cell to weld custom components and ideate a HITL (human-in-the-loop) solution.',
-      'Distributed a scenario-based survey to smart manufacturing experts and welders (from the COROB consortium) to anticipate the user experience of the robotic cells’ operator.',
-      'Conducted scenario-based focus groups (with user personas and workflow as probes) to identify potential issues related to end-user adoption of the robots.',
-      'Analysed data via the lens of the METUX framework ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) and translated findings into interface design guidelines.',
+      'I conducted the contextual inquiry and expert interview at the [LORTEK](https://www.lortek.es/en) R&D centre to understand the functioning of a multi-robot cell to weld custom components and ideate a HITL (human-in-the-loop) solution.',
+      'I distributed a scenario-based survey to smart manufacturing experts and welders (from the COROB consortium) to anticipate the user experience of the robotic cells’ operator.',
+      'I conducted scenario-based focus groups (with user personas and workflow as probes) to identify potential issues related to end-user adoption of the robots.',
+      'I analysed data via the lens of the METUX framework ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) and translated findings into interface design guidelines.',
     ],
     outcomes: [
-      'Mapped the friction points of moving from manual to robotic welding.',
+      'I mapped the friction points of moving from manual to robotic welding.',
       '5 design implications (e.g., progressive onboarding, approval checkpoints over AI-based decisions, alerts with guided error resolution).',
       'Low-code interface module to train ML models for defect detection (concept).',
     ],
@@ -205,7 +205,7 @@ export const projects = [
       },
       {
         label: 'Method',
-        text: 'Design case study ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) using qualitative and quantitative research methods. The collected data were analysed inductively and deductively through the lens of the METUX framework ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) to speculate on how the adoption of the robots will affect operators’ sense of autonomy and competence.',
+        text: 'Design case study ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) using qualitative and quantitative research methods. I analysed the collected data inductively and deductively through the lens of the METUX framework ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) to speculate on how the adoption of the robots will affect operators’ sense of autonomy and competence.',
       },
     ],
     process: [
@@ -217,7 +217,7 @@ export const projects = [
         short: 'I reviewed scientific publications and the technical documentation of the COROB consortium.',
         paragraphs: [
           'I reviewed the COROB project documentation to map the functionalities and constraints of the two cells at their projected Technology Readiness Level (TRL). The goal was to frame the role of welders as future early adopters of the technology and identify which skills are necessary to configure, monitor and inspect the final quality of the automated processes and which features the interface should integrate to facilitate process control.',
-          'To maximize safety and efficiency, humans and robots share the workspace and goal but act sequentially: the scheduling falls under sequential collaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). A review of recent relevant publications revealed a lack of studies that consider **human factors** and the **psychological dimensions of user experience (UX)** when developing HMIs and designing the architecture of human-in-the-loop systems.',
+          'To maximize safety and efficiency, humans and robots share the workspace and goal but act sequentially: the scheduling falls under sequential collaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). My review of recent relevant publications revealed a lack of studies that consider **human factors** and the **psychological dimensions of user experience (UX)** when developing HMIs and designing the architecture of human-in-the-loop systems.',
         ],
       },
       {
@@ -227,7 +227,7 @@ export const projects = [
         imageMaxWidth: 380,
         paragraphs: [
           'At the [LORTEK R&D centre](https://www.lortek.es/en) (main project partner), I shadowed the personnel in the arc welding cells and in the laboratory for destructive testing, observing how the physical environment shapes production and their interaction with digital tools. The goal was to understand what the transition from manual to automated manufacturing processes entailed and to ground the design of a data-rich interface for the multi-robot cells in field research. I conducted a semi-structured interview with a former manual welder now working as a robotic welding technician, with the mediation of a junior research engineer who helped with translation from English to Spanish/Euskera (and back) when needed.',
-          'Open coding surfaced themes such as the shift from tacit craft to data-driven inquiry, gains in safety and productivity versus loss of craftsmanship, the barrier of time-consuming set-up and rigid assembly execution, and upskilling via mentorship of automation experts.',
+          'Through open coding, I identified themes such as the shift from tacit craft to data-driven inquiry, gains in safety and productivity versus loss of craftsmanship, the barrier of time-consuming set-up and rigid assembly execution, and upskilling via mentorship of automation experts.',
         ],
       },
       {
@@ -288,7 +288,7 @@ export const projects = [
         nda: 'privacy',
         short: 'I ran design fiction workshops with domain experts to reflect critically on the future adoption of the robots in new environments and elicit user needs and pain points.',
         paragraphs: [
-          'Attempts to physically visit local welding companies and schools were not successful, so we organized **two online, scenario-based focus groups**:\n- **COROB stakeholders** (30 min): a senior automation engineer, two researchers in digitalisation and robotic control, an IIoT data architect and a software engineer with expertise in anthropology.\n- **External experts** (75 min), recruited via my professional network: a digital transformation consultant in metalworking and former welder, a UX/UI consultant with a PhD in HRI, and a senior HRI scientist.',
+          'Attempts to physically visit local welding companies and schools were not successful, so I organized **two online, scenario-based focus groups**:\n- **COROB stakeholders** (30 min): a senior automation engineer, two researchers in digitalisation and robotic control, an IIoT data architect and a software engineer with expertise in anthropology.\n- **External experts** (75 min), recruited via my professional network: a digital transformation consultant in metalworking and former welder, a UX/UI consultant with a PhD in HRI, and a senior HRI scientist.',
           'Participants walked through workflow probes of each cell and four fictional personas, from a senior welder with 30 years of experience to a junior robotics engineer, and discussed where operators would feel in or out of control.',
         ],
       },
@@ -300,8 +300,8 @@ export const projects = [
         link: { label: 'See the conference poster', url: 'documents/poster-nordichi26.pdf' },
         short: 'I analysed the data collected in each phase to speculate on how the initial adoption of the robots in a task-oriented interaction affects users’ perceived autonomy and competence (via the METUX matrix).',
         paragraphs: [
-          'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness through the **METUX framework** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describes if and how a technology – and its design – satisfies or frustrates three basic psychological needs: **autonomy**, i.e., experiencing agency and self-endorsement, and feeling in control of one’s actions; **competence**, i.e., feeling capable, effective and able to grow; and **relatedness**, i.e., feeling socially connected and that one belongs. Of its six spheres of technology experience, I focused on three: **adoption**, **interface** and **task**. Three themes stood out:\n- Onboarding and setup are major adoption barriers.\n- Tacit welding expertise and robotics skills are complementary, not interchangeable.\n- Operators want transparency and final authority over AI-based decisions (predictions).',
-          'These field-grounded findings became 5 design implications:\n1. Provide onboarding for new operators (tutorial and LLM-powered chatbot).\n2. Enable and guide operators to configure the assembly, in particular in case of new custom batches.\n3. Display essential process parameters and explicit error messages with likely causes & resolution steps (via wizard) based on activity log of expert operators.\n4. Clearly display affordances to override robots’ activity & checkpoints that require operator input over critical decisions.\n5. Involve operators in the training of the ML algorithms via low-code solutions for defect detection and classification.',
+          'I triangulated the findings across the three sources and mapped them onto autonomy, competence and relatedness through the **METUX framework** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describes if and how a technology – and its design – satisfies or frustrates three basic psychological needs: **autonomy**, i.e., experiencing agency and self-endorsement, and feeling in control of one’s actions; **competence**, i.e., feeling capable, effective and able to grow; and **relatedness**, i.e., feeling socially connected and that one belongs. Of its six spheres of technology experience, I focused on three: **adoption**, **interface** and **task**. Three themes stood out:\n- Onboarding and setup are major adoption barriers.\n- Tacit welding expertise and robotics skills are complementary, not interchangeable.\n- Operators want transparency and final authority over AI-based decisions (predictions).',
+          'I translated these field-grounded findings into 5 design implications:\n1. Provide onboarding for new operators (tutorial and LLM-powered chatbot).\n2. Enable and guide operators to configure the assembly, in particular in case of new custom batches.\n3. Display essential process parameters and explicit error messages with likely causes & resolution steps (via wizard) based on activity log of expert operators.\n4. Clearly display affordances to override robots’ activity & checkpoints that require operator input over critical decisions.\n5. Involve operators in the training of the ML algorithms via low-code solutions for defect detection and classification.',
         ],
       },
       {
@@ -312,7 +312,7 @@ export const projects = [
         images: ['images/corob-qa-main.png', 'images/corob-qa-dataset.png', 'images/corob-qa-performance.png'],
         paragraphs: [
           'In parallel with the user research that framed the anticipated user experience (UX), we worked on the **mock-up of the web-based interface**. Credits to [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), who contributed to developing the design system as part of her Final Master Project at TU/e Industrial Design.',
-          'As a team member, I focused on the design of the **Quality Inspection module**. The feature works as a low-code tool that lets welding experts train ML models for defect detection. It builds on the Active Learning solution that COROB partners developed. Users annotate data captured during the process, validating detected defects and adding new ones, so their expertise stays central.',
+          'As a team member, I focused on the design of the **Quality Inspection module**. The feature works as a low-code tool that lets welding experts train ML models for defect detection. It builds on the Active Learning solution that COROB partners developed. Welders annotate data captured during the process, validating detected defects and adding new ones, so their expertise stays central.',
         ],
         after: [
           'I iterated the mock-up from V1.0 to V2.2 in heuristic evaluations with COROB partners, ensuring it adhered to the Frijns and Schmidbauer guidelines ([Frijns & Schmidbauer, 2021](https://link.springer.com/content/pdf/10.1007/978-3-030-85613-7_28.pdf)). The public deliverable [D3.3 “Human-centred UX Design and Evaluation”](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf) documents the concept and screens. The mock-up served as a reference for the actual digital platform, developed by the [COROB consortium beneficiaries](https://corob-project.eu/beneficiaries/) as part of the CAN-IA solution. The videos below show a preview of the implemented platform.',
@@ -322,10 +322,10 @@ export const projects = [
     // Indexes of next steps already under way (shown with a check)
     nextStepsInProgress: [0],
     nextSteps: [
-      'Work on a functional prototype of the interface (using modern front-end development frameworks) that connects to the digital twin of the multi-robot cells via IIoT industrial networking protocols. Integrate new literature on the application of ML in the automation of custom arc metal welding into the prototype design, and explore explainable AI solutions to increase user understanding of AI predictions.',
-      'Test it in a Wizard-of-Oz lab study with target user groups.',
-      'Compare two configurations that differ in the type of assistance offered to the user.',
-      'Assess UX with validated scales to measure the quality of Human-Robot Collaboration and Human-AI interaction.',
+      'I am working on a functional prototype of the interface (using modern front-end development frameworks) that connects to the digital twin of the multi-robot cells via IIoT industrial networking protocols. I will integrate new literature on the application of ML in the automation of custom arc metal welding into the prototype design and explore explainable AI solutions to increase user understanding of AI predictions.',
+      'I will test it in a Wizard-of-Oz lab study with target user groups.',
+      'I will compare two configurations that differ in the type of assistance offered to the user.',
+      'I will assess UX with validated scales to measure the quality of Human-Robot Collaboration and Human-AI interaction.',
     ],
   },
   {
@@ -350,10 +350,10 @@ export const projects = [
     problem:
       'Inspecting the quality and polishing the surface of ceramic washbasins to correct defects is a physically straining manual task that requires tacit knowledge developed over years of practice. Austrian SMEs wanted to semi-automate it with a robot while keeping expert operators in the loop.\nIn which way can workers and robots collaboratively execute the manual task in a safe and efficient way that feels natural?',
     roleDetail: [
-      'Took part in the contextual inquiry with end users.',
-      'Helped model the new human–robot task scenario.',
-      'Drew the digital sketches of the four interaction concepts.',
-      'Contributed to the VR user study and data analysis.',
+      'I took part in the contextual inquiry with end users.',
+      'I helped model the new human–robot task scenario.',
+      'I drew the digital sketches of the four interaction concepts.',
+      'I contributed to the VR user study and data analysis.',
     ],
     outcomes: [
       'A task allocation model based on the original practice and compatible with the operating environment of workers on the shop floor.',
@@ -375,18 +375,18 @@ export const projects = [
     process: [
       {
         title: 'Contextual inquiry',
-        short: 'Shadowed and interviewed craftsmen at work at [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/).',
+        short: 'I shadowed and interviewed craftsmen at work at [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/).',
         stack: true,
         imagesUnderText: 1,
         images: ['images/inquiry.gif', 'images/ait-factory-visit.jpg'],
         imageAlts: ['A worker polishing a washbasin by hand', 'A worker showing the sanding tool next to a washbasin, face pixelated'],
         paragraphs: [
-          'To understand the concrete and situated manual practices of workers responsible for the quality control and refinement of ceramic washbasins, we visited the [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/) factory. We shadowed and interviewed the workers to identify best practices and inherent difficulties involved in the manual task, and observed how the physical environment shapes their work. The shop floor is noisy and dirty, so we chose visual feedback over auditory feedback for the interface.',
+          'To understand the concrete and situated manual practices of workers responsible for the quality control and refinement of ceramic washbasins, I visited the [Lottmann Fensterbänke](https://www.helopal.com/unternehmen/) factory. I shadowed and interviewed the workers to identify best practices and inherent difficulties involved in the manual task, and observed how the physical environment shapes their work. The shop floor is noisy and dirty, so I chose visual feedback over auditory feedback for the interface.',
         ],
       },
       {
         title: 'Task model',
-        short: 'Modelled a fenceless human-robot collaboration scenario.',
+        short: 'I modelled a fenceless human-robot collaboration scenario.',
         pairNext: true,
         image: 'images/task-model.png',
         nda: true,
@@ -397,19 +397,19 @@ export const projects = [
       },
       {
         title: 'Iterative prototyping',
-        short: 'Sketched 4 projection-based interaction variants.',
+        short: 'I sketched 4 projection-based interaction variants.',
         image: 'images/digital-sketch.png',
         imageAlt: 'Sketches of the steps in C1, from inspecting the workpiece to the end of the polishing process',
         imageCaption: 'Preview of C1 (illustrative).',
         paragraphs: [
           'Starting from the task allocation model, I ideated a projection-based interface to mediate the task execution. The human agent (HA) (i.e., the worker) and the robot agent (RA) (i.e., the cobot) collaborate seamlessly still sequentially: 1. The worker marks surface defects with a pen, drawing the perimeter of the area to polish and the trajectory to follow. 2. The robotic system scans the basin and displays the markings it detected via blue rectangles that users can delete. 3. The worker sets/adjusts parameters such as pressure and trajectory and initiates the automated polishing.',
-          'To design across the digital-physical spectrum, we proposed two mediums differing in terms of resolution and portability: directly on the workpiece vs. on a touchscreen (i.e., as a portable graphical user interface – GUI), across four configurations:\n- **C1:** mark and edit on the workpiece.\n- **C2:** mark on the workpiece, edit on the touchscreen.\n- **C3:** mark on the touchscreen, edit on the workpiece.\n- **C4:** mark and edit on the touchscreen.',
+          'To design across the digital-physical spectrum, I proposed two mediums differing in terms of resolution and portability: directly on the workpiece vs. on a touchscreen (i.e., as a portable graphical user interface – GUI), across four configurations:\n- **C1:** mark and edit on the workpiece.\n- **C2:** mark on the workpiece, edit on the touchscreen.\n- **C3:** mark on the touchscreen, edit on the workpiece.\n- **C4:** mark and edit on the touchscreen.',
           'I sketched the configurations digitally with Procreate. Through regular design critiques, I iteratively reviewed and improved the sketched configurations until expert engineers in human-centered computing validated them.',
         ],
       },
       {
         title: 'User testing',
-        short: 'Developed a VR simulation at the [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) and tested it with 28 participants.',
+        short: 'I developed a VR simulation at the [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) and tested it with 28 participants.',
         imageCaptions: ['Illustrative screenshot of condition C3.', 'Illustrative screenshot of condition C4.', ''],
         stack: true,
         images: ['images/vr-simulation.jpg', 'images/ait-vr-scan.jpg', 'images/ait-vr-testing.jpg'],
@@ -425,7 +425,7 @@ export const projects = [
       },
       {
         title: 'Results',
-        short: 'Triangulated data to identify the optimal interface configuration in terms of user experience (UX).',
+        short: 'I triangulated data to identify the optimal interface configuration in terms of user experience (UX).',
         stack: true,
         chart: {
           title: 'Pre-survey results, mean scores',
@@ -531,27 +531,27 @@ export const projects = [
           ],
         },
         paragraphs: [
-          'To compare the conditions and advocate for the end users’ wellbeing, we combined quantitative data (task performance in the VR simulation and post-task survey scores) with qualitative insights (thematic analysis of interview transcripts and observation notes).',
+          'To compare the conditions and advocate for the end users’ wellbeing, I combined quantitative data (task performance in the VR simulation and post-task survey scores) with qualitative insights (thematic analysis of interview transcripts and observation notes).',
           '**Sample characteristics:** 71% of participants identified as male and 29% as female (N = 28), with a mean age of 39 years (SD = 13). The sample was generally favourable towards technology. Of the laboratory participants (N = 23), 82.6% had used VR before and mostly appreciated its immersion and realism, though many found it tiring to wear the headset for a long time.',
           '**Task performance:** participants were significantly quicker and more productive when working only via the monitor (C4), but its poor resolution hindered careful defect detection. C1 was the best compromise across completion time, delivered items and missed defects.',
           '**Subjective experience:** no configuration clearly stood out; each had pros and cons, with room for improvement. Overall user experience (UX) and pragmatic quality, the single workload dimensions and technology acceptance did not differ significantly. Significant differences emerged only for hedonic quality (UEQ-S, −3 to +3), higher in C4 (M = 1.07) than in C2 (M = 0.63), and for *trust in automation* (1–7), higher in C3 (M = 5.82) than in C2 (M = 5.32).',
           '**Interview analysis:** a thematic analysis of the interview transcripts and observation notes surfaced these themes:\n- Defects looked blurry on the monitor, so participants checked the washbasin itself before marking.\n- Switching between workpiece and monitor was tiring and confusing, so participants preferred to work at a single station.\n- Participants still valued the monitor for its overview of the whole workpiece, but would not trust it alone.\n- Preferences depended on personal characteristics, such as height and eyesight, which calls for a customizable set-up.\n- The UI felt intuitive and self-explanatory, but its keys were too small and close together to select precisely with the pen.\n- Laboratory participants found setting the polishing parameters tedious, while the factory workers suggested more options for precise refining.',
-          'Four design guidelines emerged for the next version:\n- Avoid movement and distributed interaction.\n- Stick to a customizable interface.\n- Use a mobile monitor with zoom and adjustable brightness, for an overview of the area to polish and remote control of the robot.\n- Use the washbasin as the reference to mark defects, and check it later by touch.',
+          'I formulated four design guidelines for the next version:\n- Avoid movement and distributed interaction.\n- Stick to a customizable interface.\n- Use a mobile monitor with zoom and adjustable brightness, for an overview of the area to polish and remote control of the robot.\n- Use the washbasin as the reference to mark defects, and check it later by touch.',
           'Participants got used to VR quickly and understood the state of the system and their next task. On the downside, 11 of 28 disliked the monitor conditions because of the poor resolution, switching between workpiece and monitor was tiring, and the headset felt heavy.',
-          'From this feedback we derived four recommendations for VR user studies in HRI:\n- Make the robot’s intentions transparent.\n- Provide a well-controlled test environment.\n- Keep ergonomics and exhaustion in mind.\n- Make elements easy to distinguish and realistic to look at.',
+          'From this feedback, I derived four recommendations for VR user studies in HRI:\n- Make the robot’s intentions transparent.\n- Provide a well-controlled test environment.\n- Keep ergonomics and exhaustion in mind.\n- Make elements easy to distinguish and realistic to look at.',
           'Limitations include the focus on the task rather than on contextual factors, the influence of researcher presence and reward, side effects of VR, and language barriers.',
         ],
       },
     ],
     results: [
-      'Published paper at the [6th International Workshop on Virtual, Augmented, and Mixed-Reality for Human-Robot Interactions](https://publications.ait.ac.at/en/publications/unlocking-the-potential-of-virtual-reality-in-human-robot-interac/) (HRI 2023).',
+      'I co-authored a paper published at the [6th International Workshop on Virtual, Augmented, and Mixed-Reality for Human-Robot Interactions](https://publications.ait.ac.at/en/publications/unlocking-the-potential-of-virtual-reality-in-human-robot-interac/) (HRI 2023).',
       'Concept further developed by AIT Center for Technology Experience researchers and used as a basis for [additional publications](https://dl.acm.org/doi/epdf/10.1145/3594739.3610719).',
       'Implemented by the industry partner [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/).',
     ],
     learnings: [
-      'Sharpened my digital design and sketching skills.',
-      'Used multiple research tools and analysis methods to reach triangulation.',
-      'Improved reporting and presenting in both English and German.',
+      'I sharpened my digital design and sketching skills.',
+      'I used multiple research tools and analysis methods to reach triangulation.',
+      'I improved my reporting and presenting in both English and German.',
       'Teamwork in a multicultural, interdisciplinary environment.',
     ],
   },
@@ -570,10 +570,10 @@ export const projects = [
     problem:
       'The Consortium for Technological Innovation of the [Union of Italian Chambers of Commerce](https://www.unioncamere.gov.it/) commissioned a redesign of two web platforms around their users, with Agile delivery.',
     roleDetail: [
-      'Developed personas via desk research.',
-      'Outlined a customer journey to map the user experience (UX).',
-      'Created webpage wireframes with the junior visual designer and coordinated with the dev team for the handover of features.',
-      'Drafted the internal User Acceptance Testing (UAT) spreadsheet.',
+      'I developed personas via desk research.',
+      'I outlined a customer journey to map the user experience (UX).',
+      'I created webpage wireframes with the junior visual designer and coordinated with the dev team for the handover of features.',
+      'I drafted the internal User Acceptance Testing (UAT) spreadsheet.',
     ],
     outcomes: [
       'Wireframes reviewed and adjusted with stakeholder feedback.',
