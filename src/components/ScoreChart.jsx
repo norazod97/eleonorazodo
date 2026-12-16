@@ -30,6 +30,12 @@ function Rows({ items, max, lang, compact }) {
               {it.sd != null && (
                 <Box component="span" sx={{ color: 'text.secondary' }}> · SD {num(it.sd)}{it.md != null ? ` · Md ${it.md}` : ''}</Box>
               )}
+              {it.desc && (
+                // What the item asks, set in italics like other scale items on the site
+                <Box component="span" sx={{ display: 'block', color: 'text.secondary', fontStyle: 'italic', fontWeight: 400, fontSize: '0.8125rem', lineHeight: 1.45, mt: 0.25 }}>
+                  {it.desc}
+                </Box>
+              )}
             </Typography>
             <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.25, minWidth: 0 }}>
               <Box aria-hidden sx={{ flex: `0 0 ${(it.value / max) * (compact ? 80 : 75)}%`, height: compact ? 14 : 20, borderRadius: '4px', bgcolor: lv.bar }} />
