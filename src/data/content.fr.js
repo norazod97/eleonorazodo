@@ -120,7 +120,7 @@ export default {
         {
           title: 'Revue de la littérature scientifique et de la documentation des procédés',
           imageCaption: 'Cartographie des dispositifs edge pour en déduire la répartition des tâches et le workflow utilisateur.',
-          short: 'Cartographie de la répartition des tâches entre l’opérateur et le système robotique, en tenant compte de leurs compétences et limites respectives au regard des procédés à automatiser (GMAW et WAAM).',
+          short: 'Cartographie de la répartition des tâches entre l’opérateur et les cellules robotiques, en tenant compte de leurs compétences et limites respectives au regard du procédé à automatiser (GMAW et WAAM).',
           paragraphs: [
             'J’ai étudié la documentation du projet COROB pour cartographier les fonctionnalités et les contraintes des deux cellules à leur niveau de maturité technologique (TRL) visé. L’objectif était de cerner le rôle des soudeurs en tant que futurs early adopters de la technologie et d’identifier les compétences nécessaires pour configurer, surveiller et contrôler la qualité finale des procédés automatisés, ainsi que les fonctionnalités que l’interface devrait intégrer pour faciliter le contrôle des procédés.',
             'Pour maximiser la sécurité et l’efficacité, humains et robots partagent l’espace de travail et l’objectif mais agissent de manière séquentielle : l’ordonnancement relève de la collaboration séquentielle ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Une revue de publications récentes pertinentes a révélé un manque d’études prenant en compte les **facteurs humains** et les **dimensions psychologiques de l’expérience utilisateur (UX)** lors du développement des IHM et de la conception de l’architecture de systèmes human-in-the-loop.',
@@ -128,7 +128,7 @@ export default {
         },
         {
           title: 'Enquête contextuelle',
-          short: 'Visite du [centre R&D de LORTEK](https://www.lortek.es/en) : shadowing du personnel dans les cellules de soudage à l’arc et le laboratoire d’essais destructifs, et entretien avec un ancien soudeur manuel.',
+          short: 'Visite du [centre R&D de LORTEK](https://www.lortek.es/en) : shadowing du personnel dans les cellules de soudage à l’arc et le laboratoire d’essais destructifs.',
           paragraphs: [
             'Au [centre de R&D de LORTEK](https://www.lortek.es/en), le principal partenaire du projet, j’ai suivi le personnel (shadowing) dans les cellules de soudage à l’arc et le laboratoire d’essais destructifs, en observant comment l’environnement physique façonne la production et son interaction avec les outils numériques. L’objectif était de comprendre ce qu’impliquait le passage de procédés de fabrication manuels à automatisés et d’ancrer dans la recherche de terrain la conception d’une interface riche en données pour les cellules multi-robots. J’ai mené un entretien semi-directif avec un ancien soudeur manuel devenu technicien en soudage robotisé, avec la médiation d’un ingénieur de recherche junior qui a aidé à traduire de l’anglais vers l’espagnol/le basque (et inversement) si nécessaire.',
             'Le codage ouvert a fait émerger des thèmes comme le passage d’un savoir-faire tacite à une démarche fondée sur les données, le gain de sécurité et de productivité face à la perte du savoir-faire artisanal, l’obstacle d’une mise en place chronophage et d’une exécution rigide de l’assemblage, et la montée en compétences par le mentorat d’experts en automatisation.',
@@ -187,7 +187,7 @@ export default {
         },
         {
           title: 'Focus groups',
-          short: 'Deux focus groups en ligne avec 8 experts, avec des personas utilisateurs et des scénarios d’usage.',
+          short: 'Ateliers de design fiction avec des experts du domaine pour réfléchir de manière critique à la future adoption des robots et du système HITL associé.',
           paragraphs: [
             'Les tentatives de visiter sur place des entreprises de soudage et des écoles locales n’ont pas abouti ; nous avons donc organisé **deux focus groups en ligne fondés sur des scénarios** :\n- **Parties prenantes de COROB** (30 min) : un ingénieur senior en automatisation, deux chercheurs en digitalisation et commande robotique, un architecte de données IIoT et un ingénieur logiciel spécialisé en anthropologie.\n- **Experts externes** (75 min), recrutés via mon réseau professionnel : un consultant en transformation numérique dans la métallurgie et ancien soudeur, un consultant UX/UI titulaire d’un doctorat en HRI et un chercheur senior en HRI.',
             'Les participants ont parcouru des sondes de flux de travail de chaque cellule et quatre personas fictifs, d’un soudeur senior avec 30 ans d’expérience à un jeune ingénieur en robotique, et ont discuté des moments où les opérateurs se sentiraient maîtres ou dépossédés du contrôle.',

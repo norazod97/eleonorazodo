@@ -119,7 +119,7 @@ export default {
         {
           title: 'Review van de wetenschappelijke literatuur en van de procesdocumentatie',
           imageCaption: 'In kaart brengen van de edge-apparaten om de taakverdeling en de gebruikersworkflow af te leiden.',
-          short: 'De taakverdeling tussen de operator en het robotsysteem in kaart gebracht, rekening houdend met hun respectieve vaardigheden en beperkingen ten opzichte van de te automatiseren processen (GMAW en WAAM).',
+          short: 'De taakverdeling tussen de operator en de robotcellen in kaart gebracht, rekening houdend met hun respectieve vaardigheden en beperkingen ten opzichte van het te automatiseren proces (GMAW en WAAM).',
           paragraphs: [
             'Ik bestudeerde de projectdocumentatie van COROB om de functies en beperkingen van de twee cellen in kaart te brengen op hun beoogde Technology Readiness Level (TRL). Het doel was de rol van lassers als toekomstige early adopters van de technologie te schetsen en vast te stellen welke vaardigheden nodig zijn om de geautomatiseerde processen te configureren, te bewaken en de eindkwaliteit te inspecteren, en welke functies de interface moet bevatten om de procesbesturing te vergemakkelijken.',
             'Om veiligheid en efficiëntie te maximaliseren, delen mens en robot werkruimte en doel, maar handelen na elkaar: de taakplanning valt onder sequentiële samenwerking ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Een review van recente relevante publicaties liet zien dat er weinig studies zijn die bij de ontwikkeling van HMI’s en het ontwerp van de architectuur van human-in-the-loop-systemen rekening houden met **human factors** en de **psychologische dimensies van gebruikerservaring (UX)**.',
@@ -127,7 +127,7 @@ export default {
         },
         {
           title: 'Contextueel onderzoek',
-          short: 'Bezoek aan het [R&D-centrum van LORTEK](https://www.lortek.es/en): personeel geschaduwd in de booglascellen en het laboratorium voor destructief onderzoek, en interview met een voormalig handmatig lasser.',
+          short: 'Bezoek aan het [R&D-centrum van LORTEK](https://www.lortek.es/en): personeel geschaduwd in de booglascellen en het laboratorium voor destructief onderzoek.',
           paragraphs: [
             'In het [R&D-centrum van LORTEK](https://www.lortek.es/en), de belangrijkste projectpartner, schaduwde ik het personeel in de booglascellen en het laboratorium voor destructief onderzoek en observeerde ik hoe de fysieke omgeving de productie en hun interactie met digitale tools vormgeeft. Het doel was om te begrijpen wat de overgang van handmatige naar geautomatiseerde productieprocessen met zich meebracht en om het ontwerp van een datarijke interface voor de multirobotcellen te verankeren in veldonderzoek. Ik hield een semigestructureerd interview met een voormalig handmatig lasser die nu als technicus robotlassen werkt, bemiddeld door een junior research engineer die waar nodig hielp vertalen tussen Engels en Spaans/Baskisch.',
             'Open codering bracht thema’s aan het licht zoals de verschuiving van impliciet vakmanschap naar datagedreven onderzoek, meer veiligheid en productiviteit tegenover verlies van vakmanschap, de drempel van een tijdrovende voorbereiding en een starre uitvoering van de assemblage, en bijscholing via mentorschap door automatiseringsexperts.',
@@ -186,7 +186,7 @@ export default {
         },
         {
           title: 'Focusgroepen',
-          short: 'Twee online focusgroepen met 8 experts, met user persona’s en gebruiksscenario’s.',
+          short: 'Design-fictionworkshops met experts uit de sector om kritisch na te denken over de toekomstige adoptie van de robots en het bijbehorende HITL-systeem.',
           paragraphs: [
             'Pogingen om lokale lasbedrijven en lasopleidingen fysiek te bezoeken waren niet succesvol, dus organiseerden we **twee online, scenariogebaseerde focusgroepen**:\n- **COROB-stakeholders** (30 min): een senior automatiseringsingenieur, twee onderzoekers in digitalisering en robotbesturing, een IIoT-data-architect en een software-engineer met expertise in antropologie.\n- **Externe experts** (75 min), geworven via mijn professionele netwerk: een consultant digitale transformatie in de metaalsector en voormalig lasser, een UX/UI-consultant met een promotie in HRI en een senior HRI-wetenschapper.',
             'Deelnemers doorliepen workflowprobes van elke cel en vier fictieve persona’s, van een senior lasser met 30 jaar ervaring tot een junior robotica-ingenieur, en bespraken wanneer operators zich wel of niet in controle zouden voelen.',

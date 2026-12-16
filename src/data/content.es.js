@@ -119,7 +119,7 @@ export default {
         {
           title: 'Revisión de la literatura académica y de la documentación del proceso',
           imageCaption: 'Mapa de los dispositivos edge para derivar el reparto de tareas y el flujo de trabajo del usuario.',
-          short: 'Mapa del reparto de tareas entre el operario y el sistema robótico, teniendo en cuenta sus respectivas capacidades y limitaciones en relación con los procesos a automatizar (GMAW y WAAM).',
+          short: 'Mapa del reparto de tareas entre el operario y las células robóticas, teniendo en cuenta sus respectivas capacidades y limitaciones en relación con el proceso a automatizar (GMAW y WAAM).',
           paragraphs: [
             'Revisé la documentación del proyecto COROB para mapear las funciones y limitaciones de las dos células en su nivel de madurez tecnológica (TRL) previsto. El objetivo era definir el papel de los soldadores como futuros usuarios pioneros de la tecnología e identificar qué competencias son necesarias para configurar, supervisar e inspeccionar la calidad final de los procesos automatizados, y qué funciones debería integrar la interfaz para facilitar el control del proceso.',
             'Para maximizar la seguridad y la eficiencia, humanos y robots comparten espacio de trabajo y objetivo, pero actúan de forma secuencial: la programación de tareas corresponde a una colaboración secuencial ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisión de publicaciones recientes relevantes reveló la falta de estudios que tengan en cuenta los **factores humanos** y las **dimensiones psicológicas de la experiencia de usuario (UX)** al desarrollar HMI y diseñar la arquitectura de sistemas human-in-the-loop.',
@@ -127,7 +127,7 @@ export default {
         },
         {
           title: 'Investigación contextual',
-          short: 'Visita al [centro de I+D de LORTEK](https://www.lortek.es/en): shadowing del personal en las células de soldadura por arco y el laboratorio de ensayos destructivos, y entrevista a un antiguo soldador manual.',
+          short: 'Visita al [centro de I+D de LORTEK](https://www.lortek.es/en): shadowing del personal en las células de soldadura por arco y el laboratorio de ensayos destructivos.',
           paragraphs: [
             'En el [centro de I+D de LORTEK](https://www.lortek.es/en), el principal socio del proyecto, acompañé al personal (shadowing) en las células de soldadura por arco y en el laboratorio de ensayos destructivos, observando cómo el entorno físico condiciona la producción y su interacción con las herramientas digitales. El objetivo era comprender lo que suponía la transición de procesos de fabricación manuales a automatizados y fundamentar en la investigación de campo el diseño de una interfaz rica en datos para las celdas multirrobot. Realicé una entrevista semiestructurada a un antiguo soldador manual que hoy trabaja como técnico de soldadura robotizada, con la mediación de un ingeniero de investigación júnior que ayudó a traducir del inglés al español/euskera (y viceversa) cuando hizo falta.',
             'La codificación abierta reveló temas como el paso del oficio tácito a una indagación basada en datos, la ganancia en seguridad y productividad frente a la pérdida del oficio artesanal, la barrera de una preparación que requiere mucho tiempo y de una ejecución rígida del montaje, y la mejora de competencias mediante la mentoría de expertos en automatización.',
@@ -186,7 +186,7 @@ export default {
         },
         {
           title: 'Grupos focales',
-          short: 'Dos grupos focales online con 8 expertos, con user personas y escenarios de uso.',
+          short: 'Talleres de design fiction con expertos del sector para reflexionar de forma crítica sobre la futura adopción de los robots y del sistema HITL correspondiente.',
           paragraphs: [
             'Los intentos de visitar en persona empresas de soldadura y escuelas locales no tuvieron éxito, así que organizamos **dos grupos focales online basados en escenarios**:\n- **Participantes de COROB** (30 min): un ingeniero sénior de automatización, dos investigadores en digitalización y control robótico, un arquitecto de datos IIoT y un ingeniero de software con experiencia en antropología.\n- **Expertos externos** (75 min), reclutados a través de mi red profesional: un consultor de transformación digital en el sector del metal y antiguo soldador, un consultor UX/UI con doctorado en HRI y un científico sénior en HRI.',
             'Los participantes recorrieron sondas del flujo de trabajo de cada célula y cuatro personas ficticias, desde un soldador sénior con 30 años de experiencia hasta un joven ingeniero de robótica, y debatieron en qué momentos los operarios sentirían o no que tienen el control.',

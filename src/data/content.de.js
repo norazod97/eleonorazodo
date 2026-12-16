@@ -119,7 +119,7 @@ export default {
         {
           title: 'Sichtung der Fachliteratur und der Prozessdokumentation',
           imageCaption: 'Zuordnung der Edge-Geräte, um daraus Aufgabenverteilung und Nutzer-Workflow abzuleiten.',
-          short: 'Die Aufgabenverteilung zwischen Bediener und Robotersystem erfasst, unter Berücksichtigung ihrer jeweiligen Fähigkeiten und Grenzen in Bezug auf die zu automatisierenden Prozesse (GMAW und WAAM).',
+          short: 'Die Aufgabenverteilung zwischen Bediener und Roboterzellen erfasst, unter Berücksichtigung ihrer jeweiligen Fähigkeiten und Grenzen in Bezug auf den zu automatisierenden Prozess (GMAW und WAAM).',
           paragraphs: [
             'Ich habe die Projektdokumentation von COROB ausgewertet, um Funktionen und Einschränkungen der beiden Zellen auf ihrem angestrebten Technologie-Reifegrad (TRL) zu erfassen. Ziel war es, die Rolle von Schweißern als künftige Early Adopter der Technologie zu umreißen und herauszufinden, welche Fähigkeiten nötig sind, um die automatisierten Prozesse zu konfigurieren, zu überwachen und ihre Endqualität zu prüfen, und welche Funktionen die Benutzeroberfläche integrieren sollte, um die Prozesssteuerung zu erleichtern.',
             'Um Sicherheit und Effizienz zu maximieren, teilen Mensch und Roboter Arbeitsraum und Ziel, handeln aber nacheinander: Die Ablaufplanung entspricht einer sequenziellen Kollaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Eine Sichtung aktueller einschlägiger Publikationen zeigte, dass es kaum Studien gibt, die bei der Entwicklung von HMIs und beim Entwurf der Architektur von Human-in-the-Loop-Systemen **Human Factors** und die **psychologischen Dimensionen der User Experience (UX)** berücksichtigen.',
@@ -127,7 +127,7 @@ export default {
         },
         {
           title: 'Contextual Inquiry',
-          short: 'Besuch des [F&E-Zentrums von LORTEK](https://www.lortek.es/en): Shadowing des Personals in den Lichtbogenschweißzellen und im Labor für zerstörende Prüfung sowie Interview mit einem ehemaligen Handschweißer.',
+          short: 'Besuch des [F&E-Zentrums von LORTEK](https://www.lortek.es/en): Shadowing des Personals in den Lichtbogenschweißzellen und im Labor für zerstörende Prüfung.',
           paragraphs: [
             'Im [F&E-Zentrum von LORTEK](https://www.lortek.es/en), dem Hauptprojektpartner, habe ich das Personal in den Lichtbogenschweißzellen und im Labor für zerstörende Prüfung bei der Arbeit begleitet (Shadowing) und beobachtet, wie die physische Umgebung die Produktion und den Umgang mit digitalen Werkzeugen prägt. Ziel war es zu verstehen, was der Übergang von manuellen zu automatisierten Fertigungsprozessen mit sich bringt, und die Gestaltung einer datenreichen Benutzeroberfläche für die Multi-Roboter-Zellen in der Feldforschung zu verankern. Ich habe ein halbstrukturiertes Interview mit einem ehemaligen Handschweißer geführt, der heute als Techniker für Roboterschweißen arbeitet; ein Junior-Forschungsingenieur half bei Bedarf beim Übersetzen zwischen Englisch und Spanisch/Euskera.',
             'Offenes Kodieren brachte Themen hervor wie den Wandel von implizitem Handwerkswissen zu datengestütztem Vorgehen, mehr Sicherheit und Produktivität gegenüber dem Verlust von Handwerkskunst, die Hürde zeitaufwendiger Einrichtung und starrer Montageausführung sowie Weiterqualifizierung durch Mentoring von Automatisierungsfachleuten.',
@@ -186,7 +186,7 @@ export default {
         },
         {
           title: 'Fokusgruppen',
-          short: 'Zwei Online-Fokusgruppen mit 8 Fachleuten, mit User Personas und Nutzungsszenarien.',
+          short: 'Design-Fiction-Workshops mit Fachleuten aus der Branche, um kritisch über die künftige Einführung der Roboter und des zugehörigen HITL-Systems nachzudenken.',
           paragraphs: [
             'Versuche, örtliche Schweißbetriebe und Schweißschulen persönlich zu besuchen, waren nicht erfolgreich, daher haben wir **zwei szenariobasierte Online-Fokusgruppen** organisiert:\n- **COROB-Stakeholder** (30 Min.): ein leitender Automatisierungsingenieur, zwei Forschende in Digitalisierung und Robotersteuerung, ein IIoT-Datenarchitekt und ein Softwareingenieur mit Expertise in Anthropologie.\n- **Externe Fachleute** (75 Min.), rekrutiert über mein berufliches Netzwerk: ein Berater für digitale Transformation in der Metallbearbeitung und ehemaliger Schweißer, ein UX/UI-Berater mit Promotion in HRI und ein leitender HRI-Wissenschaftler.',
             'Die Teilnehmenden gingen Workflow-Probes beider Zellen und vier fiktive Personas durch, vom erfahrenen Schweißer mit 30 Jahren Berufspraxis bis zum jungen Robotikingenieur, und diskutierten, wo sich Bediener in Kontrolle fühlen würden und wo nicht.',

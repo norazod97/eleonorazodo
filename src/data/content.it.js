@@ -127,7 +127,7 @@ export default {
         },
         {
           title: 'Contextual inquiry',
-          short: 'Visita al [centro R&S di LORTEK](https://www.lortek.es/en): shadowing del personale nelle celle di saldatura ad arco e nel laboratorio per prove sui materiali, e intervista ad operatori di robot per saldatura.',
+          short: 'Visita al [centro R&S di LORTEK](https://www.lortek.es/en): shadowing del personale nelle celle di saldatura ad arco e nel laboratorio per prove sui materiali.',
           paragraphs: [
             'Nel [centro di R&S di LORTEK](https://www.lortek.es/en), il principale partner del progetto, ho affiancato il personale (shadowing) nelle celle di saldatura ad arco e nel laboratorio per prove sui materiali, osservando come l’ambiente fisico plasma la produzione e l’interazione con gli strumenti digitali. L’obiettivo era capire cosa comportasse la transizione da processi di produzione manuali ad automatizzati e fondare sulla ricerca sul campo la progettazione di un’interfaccia ricca di dati per le celle multi-robot. Ho condotto un’intervista semi-strutturata a un ex saldatore manuale che oggi lavora come tecnico di saldatura robotizzata, con la mediazione di un giovane ingegnere ricercatore che ha aiutato a tradurre dall’inglese allo spagnolo/euskera (e viceversa) quando necessario.',
             'La codifica aperta ha fatto emergere temi come il passaggio dal sapere artigiano tacito a un’indagine basata sui dati, il guadagno in sicurezza e produttività contro la perdita della maestria artigianale, l’ostacolo di una preparazione dispendiosa in termini di tempo e di un’esecuzione rigida dell’assemblaggio, e la crescita delle competenze grazie al mentoring di esperti di automazione.',
@@ -186,7 +186,7 @@ export default {
         },
         {
           title: 'Focus group',
-          short: 'Due focus group online con 8 esperti, con user personas e scenari d’uso.',
+          short: 'Design fiction workshop con esperti del settore per riflettere in modo critico sulla futura adozione dei robot e del relativo HITL system.',
           paragraphs: [
             'I tentativi di visitare di persona aziende di saldatura e scuole locali non hanno avuto successo, quindi abbiamo organizzato **due focus group online basati su scenari**:\n- **Stakeholder di COROB** (30 min): un ingegnere senior dell’automazione, due ricercatori in digitalizzazione e controllo robotico, un architetto dei dati IIoT e un ingegnere del software con competenze in antropologia.\n- **Esperti esterni** (75 min), reclutati tramite la mia rete professionale: un consulente per la trasformazione digitale nel settore metalmeccanico ed ex saldatore, un consulente UX/UI con dottorato in HRI e un ricercatore senior in HRI.',
             'I partecipanti hanno ripercorso i workflow probe di ciascuna cella e quattro personas immaginarie, da un saldatore senior con 30 anni di esperienza a un giovane ingegnere robotico, discutendo di quando gli operatori si sentirebbero o meno al comando.',
