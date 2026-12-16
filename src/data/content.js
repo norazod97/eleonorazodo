@@ -318,7 +318,7 @@ export const projects = [
         short: 'I created a mock-up of the COROB digital platform (HMI).',
         stack: true,
         imagesRight: true,
-        images: ['images/corob-qa-main.png', 'images/corob-qa-dataset.png', 'images/corob-qa-performance.png'],
+        images: ['images/corob-qa-main.png', 'images/corob-qa-dataset.png'],
         paragraphs: [
           'In parallel with the user research that framed the anticipated user experience (UX), we worked on the **mock-up of the web-based interface**. Credits to [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), who contributed to developing the design system as part of her Final Master Project at TU/e Industrial Design.',
           'As a team member, I focused on the design of the **Quality Inspection module**. The feature works as a low-code tool that lets welding experts train ML models for defect detection. It builds on the Active Learning solution that COROB partners developed. Welders annotate data captured during the process, validating detected defects and adding new ones, so their expertise stays central.',
