@@ -15,7 +15,7 @@ export default {
       items: [
         'Capacità di apprendimento e onestà intellettuale, con un approccio curioso e riflessivo.',
         'Pensiero laterale per risolvere i problemi in modo creativo.',
-        'Esperienza in team eterogenei (in termini di età, competenze, nazionalità e percorsi di vita), con un atteggiamento sensibile, collaborativo e aperto.',
+        'Esperienza in team eterogenei (in termini di età, competenze, nazionalità e percorsi di vita), con un approccio sensibile, collaborativo e aperto.',
       ],
     },
   },
@@ -85,7 +85,7 @@ export default {
 
   projects: [
     {
-      title: 'Potenziare l’autonomia e la competenza dei saldatori di fronte all’automazione',
+      title: 'Potenziare l’autonomia e la competenza degli operatori di celle robotiche avanzate',
       subtitle: 'Progettare interfacce umano-macchina per controllare celle multi-robot per la saldatura ad arco su misura',
       tags: ['Collaborazione umano-robot', 'Manifattura centrata sulla persona', 'Design di HMI', 'Ricerca qualitativa sugli utenti'],
       location: 'Eindhoven, Paesi Bassi',
