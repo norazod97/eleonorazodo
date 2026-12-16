@@ -91,7 +91,7 @@ export default {
       tags: ['Collaboration humain-robot', 'Fabrication centrée sur l’humain', 'Design d’IHM', 'Recherche utilisateur qualitative'],
       location: 'Eindhoven, Pays-Bas',
       summary:
-        'Une étude de cas de conception à méthodes mixtes sur la façon dont des cellules de soudage multi-robots pilotées par l’IA vont transformer la pratique des soudeurs, et sur la manière dont la conception d’un système Human-in-the-Loop peut soutenir leur bien-être psychologique.',
+        'Une étude mêlant entretiens, questionnaire et expériences sur la façon dont des cellules de soudage multi-robots pilotées par l’IA vont transformer la pratique des soudeurs, et sur la manière dont la conception d’un système Human-in-the-Loop peut soutenir leur bien-être psychologique.',
       role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'Le projet COROB (Cooperative robotics powered by AI and data for flexible production cells) est financé par le programme ',

@@ -90,7 +90,7 @@ export default {
       tags: ['Mens-robotsamenwerking', 'Mensgerichte productie', 'HMI-ontwerp', 'Kwalitatief gebruikersonderzoek'],
       location: 'Eindhoven, Nederland',
       summary:
-        'Een ontwerpgerichte casestudy met gemengde methoden over hoe AI-gestuurde lascellen met meerdere robots de praktijk van lassers zullen veranderen, en hoe het ontwerp van een Human-in-the-Loop-systeem hun psychologisch welzijn kan ondersteunen.',
+        'Een studie met interviews, een enquête en experimenten over hoe AI-gestuurde lascellen met meerdere robots de praktijk van lassers zullen veranderen, en hoe het ontwerp van een Human-in-the-Loop-systeem hun psychologisch welzijn kan ondersteunen.',
       role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'Het project COROB (Cooperative robotics powered by AI and data for flexible production cells) wordt gefinancierd door het ',

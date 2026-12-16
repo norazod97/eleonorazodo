@@ -90,7 +90,7 @@ export default {
       tags: ['Mensch-Roboter-Kollaboration', 'Menschzentrierte Fertigung', 'HMI-Design', 'Qualitative Nutzerforschung'],
       location: 'Eindhoven, Niederlande',
       summary:
-        'Eine Design-Fallstudie mit gemischten Methoden darüber, wie KI-gestützte Mehrroboter-Schweißzellen die Arbeitspraxis von Schweißern verändern werden und wie die Gestaltung eines Human-in-the-Loop-Systems ihr psychisches Wohlbefinden fördern kann.',
+        'Eine Studie mit Interviews, einer Umfrage und Experimenten darüber, wie KI-gestützte Mehrroboter-Schweißzellen die Arbeitspraxis von Schweißern verändern werden und wie die Gestaltung eines Human-in-the-Loop-Systems ihr psychisches Wohlbefinden fördern kann.',
       role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'Das Projekt COROB (Cooperative robotics powered by AI and data for flexible production cells) wird im Rahmen des EU-Programms ',
