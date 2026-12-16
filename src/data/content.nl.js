@@ -251,7 +251,7 @@ export default {
         'Analyse van de bevindingen om de optimale interfaceconfiguratie te bepalen en de verdere ontwikkeling ervan te sturen.',
       ],
       background: [
-        { label: 'Context', text: 'Vlaggenschipproject over de automatisering van maatwerkproductieprocessen, in samenwerking met Oostenrijkse mkb-bedrijven.' },
+        { label: 'Context', text: 'Vlaggenschipproject over de automatisering van maatwerkproductieprocessen, in samenwerking met Oostenrijkse mkb-bedrijven ([Lottmann Fensterbänke](https://www.helopal.com/unternehmen/) en [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/)).' },
         { label: 'Projectscope', text: 'Ontwikkeling van een oplossing voor mens-robotsamenwerking voor de semi-automatisering van productieprocessen, met een gebruikersgerichte aanpak die rekening houdt met contextuele factoren.' },
         { label: 'Methode', text: 'Gebruikersonderzoek met gemengde methoden, mensgericht ontwerp.' },
       ],

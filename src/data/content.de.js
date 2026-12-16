@@ -251,7 +251,7 @@ export default {
         'Analyse der Ergebnisse, um die optimale Interface-Konfiguration zu ermitteln und ihre weitere Entwicklung zu leiten.',
       ],
       background: [
-        { label: 'Kontext', text: 'Leuchtturmprojekt zur Automatisierung kundenspezifischer Fertigungsprozesse, in Kooperation mit österreichischen KMU.' },
+        { label: 'Kontext', text: 'Leuchtturmprojekt zur Automatisierung kundenspezifischer Fertigungsprozesse, in Kooperation mit österreichischen KMU ([Lottmann Fensterbänke](https://www.helopal.com/unternehmen/) und [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/)).' },
         { label: 'Projektumfang', text: 'Entwicklung einer Lösung für die Mensch-Roboter-Kollaboration zur Teilautomatisierung von Fertigungsprozessen, mit einem nutzerzentrierten Ansatz, der Kontextfaktoren berücksichtigt.' },
         { label: 'Methode', text: 'Nutzerforschung mit gemischten Methoden, menschzentrierte Gestaltung.' },
       ],

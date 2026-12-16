@@ -251,7 +251,7 @@ export default {
         'Analisi dei risultati per individuare la configurazione d’interfaccia ottimale e orientarne lo sviluppo futuro.',
       ],
       background: [
-        { label: 'Contesto', text: 'Progetto faro sull’automazione di processi di produzione su misura, in collaborazione con PMI austriache.' },
+        { label: 'Contesto', text: 'Progetto faro sull’automazione di processi di produzione su misura, in collaborazione con PMI austriache ([Lottmann Fensterbänke](https://www.helopal.com/unternehmen/) e [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/)).' },
         { label: 'Ambito del progetto', text: 'Sviluppo di una soluzione di collaborazione uomo-robot per la semi-automazione di processi produttivi, con un approccio centrato sull’utente che tiene conto dei fattori contestuali.' },
         { label: 'Metodo', text: 'Ricerca sugli utenti a metodi misti, design centrato sulla persona.' },
       ],

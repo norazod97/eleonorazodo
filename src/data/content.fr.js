@@ -252,7 +252,7 @@ export default {
         'Analyse des résultats pour identifier la configuration d’interface optimale et orienter son développement futur.',
       ],
       background: [
-        { label: 'Contexte', text: 'Projet phare sur l’automatisation de processus de fabrication sur mesure, en coopération avec des PME autrichiennes.' },
+        { label: 'Contexte', text: 'Projet phare sur l’automatisation de processus de fabrication sur mesure, en coopération avec des PME autrichiennes ([Lottmann Fensterbänke](https://www.helopal.com/unternehmen/) et [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/)).' },
         { label: 'Périmètre du projet', text: 'Développement d’une solution de collaboration humain-robot pour la semi-automatisation de processus de fabrication, avec une approche centrée sur l’utilisateur qui tient compte des facteurs contextuels.' },
         { label: 'Méthode', text: 'Recherche utilisateur à méthodes mixtes, conception centrée sur l’humain.' },
       ],

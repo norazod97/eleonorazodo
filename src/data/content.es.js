@@ -251,7 +251,7 @@ export default {
         'Análisis de los hallazgos para identificar la configuración de interfaz óptima y orientar su desarrollo futuro.',
       ],
       background: [
-        { label: 'Contexto', text: 'Proyecto insignia sobre la automatización de procesos de fabricación a medida, en cooperación con pymes austriacas.' },
+        { label: 'Contexto', text: 'Proyecto insignia sobre la automatización de procesos de fabricación a medida, en cooperación con pymes austriacas ([Lottmann Fensterbänke](https://www.helopal.com/unternehmen/) y [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/)).' },
         { label: 'Alcance del proyecto', text: 'Desarrollo de una solución de colaboración humano-robot para la semiautomatización de procesos de fabricación, con un enfoque centrado en el usuario que tiene en cuenta los factores contextuales.' },
         { label: 'Método', text: 'Investigación de usuarios con métodos mixtos, diseño centrado en las personas.' },
       ],

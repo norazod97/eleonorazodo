@@ -374,7 +374,7 @@ export const projects = [
     background: [
       {
         label: 'Context',
-        text: 'Lighthouse Project on automation of custom manufacturing processes, in cooperation with Austrian SMEs.',
+        text: 'Lighthouse Project on automation of custom manufacturing processes, in cooperation with Austrian SMEs ([Lottmann Fensterbänke](https://www.helopal.com/unternehmen/) and [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/)).',
       },
       {
         label: 'Project scope',
