@@ -119,7 +119,7 @@ export default {
         {
           title: 'Kennisbasis',
           imageCaption: 'In kaart brengen van de edge-apparaten om de taakverdeling en de gebruikersworkflow af te leiden.',
-          short: 'Review van wetenschappelijke publicaties en technische documentatie van het COROB-consortium.',
+          short: 'Ik bestudeerde wetenschappelijke publicaties en de technische documentatie van het COROB-consortium.',
           paragraphs: [
             'Ik bestudeerde de projectdocumentatie van COROB om de functies en beperkingen van de twee cellen in kaart te brengen op hun beoogde Technology Readiness Level (TRL). Het doel was de rol van lassers als toekomstige early adopters van de technologie te schetsen en vast te stellen welke vaardigheden nodig zijn om de geautomatiseerde processen te configureren, te bewaken en de eindkwaliteit te inspecteren, en welke functies de interface moet bevatten om de procesbesturing te vergemakkelijken.',
             'Om veiligheid en efficiëntie te maximaliseren, delen mens en robot werkruimte en doel, maar handelen na elkaar: de taakplanning valt onder sequentiële samenwerking ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Een review van recente relevante publicaties liet zien dat er weinig studies zijn die bij de ontwikkeling van HMI’s en het ontwerp van de architectuur van human-in-the-loop-systemen rekening houden met **human factors** en de **psychologische dimensies van gebruikerservaring (UX)**.',
@@ -127,7 +127,7 @@ export default {
         },
         {
           title: 'Contextueel onderzoek',
-          short: 'Bezoek aan het [R&D-centrum van LORTEK](https://www.lortek.es/en): medewerkers geschaduwd die aan de ontwikkeling van de booglascellen werken.',
+          short: 'Ik bezocht het [R&D-centrum van LORTEK](https://www.lortek.es/en) om medewerkers te schaduwen die aan de ontwikkeling van de booglascellen werken.',
           paragraphs: [
             'In het [R&D-centrum van LORTEK](https://www.lortek.es/en), de belangrijkste projectpartner, schaduwde ik het personeel in de booglascellen en het laboratorium voor destructief onderzoek en observeerde ik hoe de fysieke omgeving de productie en hun interactie met digitale tools vormgeeft. Het doel was om te begrijpen wat de overgang van handmatige naar geautomatiseerde productieprocessen met zich meebracht en om het ontwerp van een datarijke interface voor de multirobotcellen te verankeren in veldonderzoek. Ik hield een semigestructureerd interview met een voormalig handmatig lasser die nu als technicus robotlassen werkt, bemiddeld door een junior research engineer die waar nodig hielp vertalen tussen Engels en Spaans/Baskisch.',
             'Open codering bracht thema’s aan het licht zoals de verschuiving van impliciet vakmanschap naar datagedreven onderzoek, meer veiligheid en productiviteit tegenover verlies van vakmanschap, de drempel van een tijdrovende voorbereiding en een starre uitvoering van de assemblage, en bijscholing via mentorschap door automatiseringsexperts.',
@@ -135,7 +135,7 @@ export default {
         },
         {
           title: 'Enquête',
-          short: 'Enquête onder 12 experts in industriële automatisering en lassen, geworven via het [COROB-consortium](https://corob-project.eu/meet-the-consortium/), om de acceptatie en UX van de technologie te onderzoeken en feedback te verzamelen over taakverdeling en interactiemodaliteiten.',
+          short: 'Ik hield een enquête onder 12 experts in industriële automatisering en lassen, geworven via het [COROB-consortium](https://corob-project.eu/meet-the-consortium/), om de acceptatie en UX van de technologie te onderzoeken en feedback te verzamelen over taakverdeling en interactiemodaliteiten.',
           chart: {
             title: 'Enquêteresultaten',
             subtitle: 'Gemiddelden op 7. N = 12, gemeten op een 5-punts Likertschaal en lineair herschaald naar een 7-puntsschaal, het oorspronkelijke formaat van TAM-R en HUROX. Hogere scores wijzen op een positievere houding tegenover de technologie.',
@@ -186,7 +186,7 @@ export default {
         },
         {
           title: 'Focusgroepen',
-          short: 'Design-fictionworkshops met experts uit de sector om kritisch na te denken over de toekomstige adoptie van de robots in nieuwe omgevingen en behoeften en pijnpunten van gebruikers te achterhalen.',
+          short: 'Ik leidde design-fictionworkshops met experts uit de sector om kritisch na te denken over de toekomstige adoptie van de robots in nieuwe omgevingen en behoeften en pijnpunten van gebruikers te achterhalen.',
           paragraphs: [
             'Pogingen om lokale lasbedrijven en lasopleidingen fysiek te bezoeken waren niet succesvol, dus organiseerden we **twee online, scenariogebaseerde focusgroepen**:\n- **COROB-stakeholders** (30 min): een senior automatiseringsingenieur, twee onderzoekers in digitalisering en robotbesturing, een IIoT-data-architect en een software-engineer met expertise in antropologie.\n- **Externe experts** (75 min), geworven via mijn professionele netwerk: een consultant digitale transformatie in de metaalsector en voormalig lasser, een UX/UI-consultant met een promotie in HRI en een senior HRI-wetenschapper.',
             'Deelnemers doorliepen workflowprobes van elke cel en vier fictieve persona’s, van een senior lasser met 30 jaar ervaring tot een junior robotica-ingenieur, en bespraken wanneer operators zich wel of niet in controle zouden voelen.',
@@ -195,7 +195,7 @@ export default {
         {
           title: 'Data-analyse en synthese met het METUX-raamwerk',
           link: { label: 'Bekijk de congresposter' },
-          short: 'Analyse van de data uit elke fase om te verkennen hoe de eerste invoering van de robots in een taakgerichte interactie de ervaren autonomie en competentie van gebruikers beïnvloedt (via de METUX-matrix).',
+          short: 'Ik analyseerde de data uit elke fase om te verkennen hoe de eerste invoering van de robots in een taakgerichte interactie de ervaren autonomie en competentie van gebruikers beïnvloedt (via de METUX-matrix).',
           paragraphs: [
             'De bevindingen uit de drie bronnen werden getrianguleerd en via het **METUX-raamwerk** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) gekoppeld aan autonomie, competentie en verbondenheid. METUX beschrijft of en hoe een technologie – en het ontwerp ervan – drie psychologische basisbehoeften vervult of frustreert: **autonomie**, d.w.z. regie ervaren, achter je eigen handelen staan (self-endorsement) en er controle over hebben; **competentie**, d.w.z. je bekwaam en effectief voelen en kunnen groeien; en **verbondenheid**, d.w.z. je sociaal verbonden voelen en erbij horen. Van de zes sferen van technologie-ervaring richtte ik me op drie: **adoptie**, **interface** en **taak**. Drie thema’s sprongen eruit:\n- Onboarding en voorbereiding zijn grote drempels voor adoptie.\n- Impliciete lasexpertise en roboticavaardigheden vullen elkaar aan en zijn niet uitwisselbaar.\n- Operators willen transparantie en het laatste woord over AI-gebaseerde beslissingen (voorspellingen).',
             'Deze in veldonderzoek verankerde bevindingen leverden 5 ontwerpimplicaties op:\n1. Bied onboarding voor nieuwe operators (tutorial en LLM-gestuurde chatbot).\n2. Stel operators in staat de assemblage te configureren en begeleid hen daarbij, met name bij nieuwe series op maat.\n3. Toon essentiële procesparameters en expliciete foutmeldingen met waarschijnlijke oorzaken en oplossingsstappen (via een wizard), op basis van het activiteitenlogboek van ervaren operators.\n4. Toon duidelijk de mogelijkheden om de activiteit van de robots over te nemen en de controlepunten die bij kritieke beslissingen input van de operator vereisen.\n5. Betrek operators bij het trainen van de ML-algoritmen via low-code-oplossingen voor defectdetectie en -classificatie.',
@@ -203,7 +203,7 @@ export default {
         },
         {
           title: 'Interfaceconcept',
-          short: 'Mock-up van het digitale COROB-platform (HMI).',
+          short: 'Ik maakte een mock-up van het digitale COROB-platform (HMI).',
           paragraphs: [
             'Parallel aan het gebruikersonderzoek dat de verwachte gebruikerservaring (UX) in kaart bracht, werkten we aan de **mock-up van de webgebaseerde interface**. Credits aan [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), die heeft bijgedragen aan de ontwikkeling van het designsysteem als onderdeel van haar Final Master Project bij Industrial Design aan de TU/e.',
             'Als teamlid richtte ik me op het ontwerp van de **kwaliteitsinspectiemodule**. De functie dient als low-codetool waarmee lasexperts ML-modellen voor defectdetectie kunnen trainen. Ze bouwt voort op de Active Learning-oplossing die COROB-partners hebben ontwikkeld. Gebruikers annoteren tijdens het proces vastgelegde data, valideren gedetecteerde defecten en voegen nieuwe toe, zodat hun expertise centraal blijft.',

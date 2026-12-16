@@ -214,7 +214,7 @@ export const projects = [
         image: 'images/corob-workflow.jpg',
         imageCaption: 'Mapping of edge devices to derive task allocation and user workflow.',
         nda: true,
-        short: 'Review of scientific publications and technical documentation of the COROB consortium.',
+        short: 'I reviewed scientific publications and the technical documentation of the COROB consortium.',
         paragraphs: [
           'I reviewed the COROB project documentation to map the functionalities and constraints of the two cells at their projected Technology Readiness Level (TRL). The goal was to frame the role of welders as future early adopters of the technology and identify which skills are necessary to configure, monitor and inspect the final quality of the automated processes and which features the interface should integrate to facilitate process control.',
           'To maximize safety and efficiency, humans and robots share the workspace and goal but act sequentially: the scheduling falls under sequential collaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). A review of recent relevant publications revealed a lack of studies that consider **human factors** and the **psychological dimensions of user experience (UX)** when developing HMIs and designing the architecture of human-in-the-loop systems.',
@@ -222,7 +222,7 @@ export const projects = [
       },
       {
         title: 'Contextual inquiry',
-        short: 'Visited the [LORTEK R&D center](https://www.lortek.es/en) to shadow staff working on the development of the arc welding cells.',
+        short: 'I visited the [LORTEK R&D center](https://www.lortek.es/en) to shadow staff working on the development of the arc welding cells.',
         image: 'images/corob-cell.jpg',
         imageMaxWidth: 380,
         paragraphs: [
@@ -232,7 +232,7 @@ export const projects = [
       },
       {
         title: 'Survey',
-        short: 'Surveyed 12 industrial automation and welding experts, recruited via the [COROB consortium](https://corob-project.eu/meet-the-consortium/), to investigate the technology’s acceptance and UX and gather feedback on task allocation and interaction modalities.',
+        short: 'I surveyed 12 industrial automation and welding experts, recruited via the [COROB consortium](https://corob-project.eu/meet-the-consortium/), to investigate the technology’s acceptance and UX and gather feedback on task allocation and interaction modalities.',
         chart: {
           title: 'Survey results',
           subtitle: 'Mean scores out of 7. N = 12, measured on a 5-point Likert scale and linearly rescaled to a 7-point scale, the original format of TAM-R and HUROX. Higher scores indicate a more favourable attitude towards the technology.',
@@ -286,7 +286,7 @@ export const projects = [
         title: 'Focus groups',
         image: 'images/corob-focus-group.jpg',
         nda: 'privacy',
-        short: 'Design fiction workshops with domain experts to reflect critically on the future adoption of the robots in new environments and elicit user needs and pain points.',
+        short: 'I ran design fiction workshops with domain experts to reflect critically on the future adoption of the robots in new environments and elicit user needs and pain points.',
         paragraphs: [
           'Attempts to physically visit local welding companies and schools were not successful, so we organized **two online, scenario-based focus groups**:\n- **COROB stakeholders** (30 min): a senior automation engineer, two researchers in digitalisation and robotic control, an IIoT data architect and a software engineer with expertise in anthropology.\n- **External experts** (75 min), recruited via my professional network: a digital transformation consultant in metalworking and former welder, a UX/UI consultant with a PhD in HRI, and a senior HRI scientist.',
           'Participants walked through workflow probes of each cell and four fictional personas, from a senior welder with 30 years of experience to a junior robotics engineer, and discussed where operators would feel in or out of control.',
@@ -298,7 +298,7 @@ export const projects = [
         imageMaxWidth: 300,
         imageAlt: 'Eleonora Zodo next to her poster at NordiCHI ’26',
         link: { label: 'See the conference poster', url: 'documents/poster-nordichi26.pdf' },
-        short: 'Analysed the data collected in each phase to speculate on how the initial adoption of the robots in a task-oriented interaction affects users’ perceived autonomy and competence (via the METUX matrix).',
+        short: 'I analysed the data collected in each phase to speculate on how the initial adoption of the robots in a task-oriented interaction affects users’ perceived autonomy and competence (via the METUX matrix).',
         paragraphs: [
           'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness through the **METUX framework** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describes if and how a technology – and its design – satisfies or frustrates three basic psychological needs: **autonomy**, i.e., experiencing agency and self-endorsement, and feeling in control of one’s actions; **competence**, i.e., feeling capable, effective and able to grow; and **relatedness**, i.e., feeling socially connected and that one belongs. Of its six spheres of technology experience, I focused on three: **adoption**, **interface** and **task**. Three themes stood out:\n- Onboarding and setup are major adoption barriers.\n- Tacit welding expertise and robotics skills are complementary, not interchangeable.\n- Operators want transparency and final authority over AI-based decisions (predictions).',
           'These field-grounded findings became 5 design implications:\n1. Provide onboarding for new operators (tutorial and LLM-powered chatbot).\n2. Enable and guide operators to configure the assembly, in particular in case of new custom batches.\n3. Display essential process parameters and explicit error messages with likely causes & resolution steps (via wizard) based on activity log of expert operators.\n4. Clearly display affordances to override robots’ activity & checkpoints that require operator input over critical decisions.\n5. Involve operators in the training of the ML algorithms via low-code solutions for defect detection and classification.',
@@ -306,7 +306,7 @@ export const projects = [
       },
       {
         title: 'Interface concept',
-        short: 'Mock-up of the COROB digital platform (HMI).',
+        short: 'I created a mock-up of the COROB digital platform (HMI).',
         stack: true,
         imagesRight: true,
         images: ['images/corob-qa-main.png', 'images/corob-qa-dataset.png', 'images/corob-qa-performance.png'],

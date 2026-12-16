@@ -119,7 +119,7 @@ export default {
         {
           title: 'Wissensbasis',
           imageCaption: 'Zuordnung der Edge-Geräte, um daraus Aufgabenverteilung und Nutzer-Workflow abzuleiten.',
-          short: 'Sichtung wissenschaftlicher Publikationen und der technischen Dokumentation des COROB-Konsortiums.',
+          short: 'Ich sichtete wissenschaftliche Publikationen und die technische Dokumentation des COROB-Konsortiums.',
           paragraphs: [
             'Ich habe die Projektdokumentation von COROB ausgewertet, um Funktionen und Einschränkungen der beiden Zellen auf ihrem angestrebten Technologie-Reifegrad (TRL) zu erfassen. Ziel war es, die Rolle von Schweißern als künftige Early Adopter der Technologie zu umreißen und herauszufinden, welche Fähigkeiten nötig sind, um die automatisierten Prozesse zu konfigurieren, zu überwachen und ihre Endqualität zu prüfen, und welche Funktionen die Benutzeroberfläche integrieren sollte, um die Prozesssteuerung zu erleichtern.',
             'Um Sicherheit und Effizienz zu maximieren, teilen Mensch und Roboter Arbeitsraum und Ziel, handeln aber nacheinander: Die Ablaufplanung entspricht einer sequenziellen Kollaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Eine Sichtung aktueller einschlägiger Publikationen zeigte, dass es kaum Studien gibt, die bei der Entwicklung von HMIs und beim Entwurf der Architektur von Human-in-the-Loop-Systemen **Human Factors** und die **psychologischen Dimensionen der User Experience (UX)** berücksichtigen.',
@@ -127,7 +127,7 @@ export default {
         },
         {
           title: 'Contextual Inquiry',
-          short: 'Besuch des [F&E-Zentrums von LORTEK](https://www.lortek.es/en): Shadowing der Mitarbeitenden, die die Lichtbogenschweißzellen entwickeln.',
+          short: 'Ich besuchte das [F&E-Zentrum von LORTEK](https://www.lortek.es/en), um Mitarbeitende bei der Entwicklung der Lichtbogenschweißzellen zu begleiten (Shadowing).',
           paragraphs: [
             'Im [F&E-Zentrum von LORTEK](https://www.lortek.es/en), dem Hauptprojektpartner, habe ich das Personal in den Lichtbogenschweißzellen und im Labor für zerstörende Prüfung bei der Arbeit begleitet (Shadowing) und beobachtet, wie die physische Umgebung die Produktion und den Umgang mit digitalen Werkzeugen prägt. Ziel war es zu verstehen, was der Übergang von manuellen zu automatisierten Fertigungsprozessen mit sich bringt, und die Gestaltung einer datenreichen Benutzeroberfläche für die Multi-Roboter-Zellen in der Feldforschung zu verankern. Ich habe ein halbstrukturiertes Interview mit einem ehemaligen Handschweißer geführt, der heute als Techniker für Roboterschweißen arbeitet; ein Junior-Forschungsingenieur half bei Bedarf beim Übersetzen zwischen Englisch und Spanisch/Euskera.',
             'Offenes Kodieren brachte Themen hervor wie den Wandel von implizitem Handwerkswissen zu datengestütztem Vorgehen, mehr Sicherheit und Produktivität gegenüber dem Verlust von Handwerkskunst, die Hürde zeitaufwendiger Einrichtung und starrer Montageausführung sowie Weiterqualifizierung durch Mentoring von Automatisierungsfachleuten.',
@@ -135,7 +135,7 @@ export default {
         },
         {
           title: 'Umfrage',
-          short: 'Befragung von 12 Fachleuten für Industrieautomatisierung und Schweißen, rekrutiert über das [COROB-Konsortium](https://corob-project.eu/meet-the-consortium/), um Akzeptanz und UX der Technologie zu untersuchen und Feedback zu Aufgabenverteilung und Interaktionsmodalitäten einzuholen.',
+          short: 'Ich befragte 12 Fachleute für Industrieautomatisierung und Schweißen, rekrutiert über das [COROB-Konsortium](https://corob-project.eu/meet-the-consortium/), um Akzeptanz und UX der Technologie zu untersuchen und Feedback zu Aufgabenverteilung und Interaktionsmodalitäten einzuholen.',
           chart: {
             title: 'Umfrageergebnisse',
             subtitle: 'Mittelwerte von 7. N = 12, erhoben auf einer 5-stufigen Likert-Skala und linear auf eine 7-stufige Skala umgerechnet, das ursprüngliche Format von TAM-R und HUROX. Höhere Werte zeigen eine positivere Einstellung gegenüber der Technologie.',
@@ -186,7 +186,7 @@ export default {
         },
         {
           title: 'Fokusgruppen',
-          short: 'Design-Fiction-Workshops mit Fachleuten aus der Branche, um kritisch über die künftige Einführung der Roboter in neuen Umgebungen nachzudenken und Bedürfnisse und Pain Points der Nutzer zu erheben.',
+          short: 'Ich leitete Design-Fiction-Workshops mit Fachleuten aus der Branche, um kritisch über die künftige Einführung der Roboter in neuen Umgebungen nachzudenken und Bedürfnisse und Pain Points der Nutzer zu erheben.',
           paragraphs: [
             'Versuche, örtliche Schweißbetriebe und Schweißschulen persönlich zu besuchen, waren nicht erfolgreich, daher haben wir **zwei szenariobasierte Online-Fokusgruppen** organisiert:\n- **COROB-Stakeholder** (30 Min.): ein leitender Automatisierungsingenieur, zwei Forschende in Digitalisierung und Robotersteuerung, ein IIoT-Datenarchitekt und ein Softwareingenieur mit Expertise in Anthropologie.\n- **Externe Fachleute** (75 Min.), rekrutiert über mein berufliches Netzwerk: ein Berater für digitale Transformation in der Metallbearbeitung und ehemaliger Schweißer, ein UX/UI-Berater mit Promotion in HRI und ein leitender HRI-Wissenschaftler.',
             'Die Teilnehmenden gingen Workflow-Probes beider Zellen und vier fiktive Personas durch, vom erfahrenen Schweißer mit 30 Jahren Berufspraxis bis zum jungen Robotikingenieur, und diskutierten, wo sich Bediener in Kontrolle fühlen würden und wo nicht.',
@@ -195,7 +195,7 @@ export default {
         {
           title: 'Datenanalyse und Synthese mit dem METUX-Modell',
           link: { label: 'Zum Konferenzposter' },
-          short: 'Auswertung der in jeder Phase erhobenen Daten, um abzuschätzen, wie die anfängliche Einführung der Roboter in einer aufgabenorientierten Interaktion die wahrgenommene Autonomie und Kompetenz der Nutzer beeinflusst (mithilfe der METUX-Matrix).',
+          short: 'Ich wertete die in jeder Phase erhobenen Daten aus, um abzuschätzen, wie die anfängliche Einführung der Roboter in einer aufgabenorientierten Interaktion die wahrgenommene Autonomie und Kompetenz der Nutzer beeinflusst (mithilfe der METUX-Matrix).',
           paragraphs: [
             'Die Ergebnisse der drei Quellen wurden trianguliert und mithilfe des **METUX-Modells** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) auf Autonomie, Kompetenz und Verbundenheit bezogen. METUX beschreibt, ob und wie eine Technologie – und ihr Design – drei psychologische Grundbedürfnisse erfüllt oder frustriert: **Autonomie**, d. h. Handlungsfähigkeit und Selbstbestimmtheit (Self-Endorsement) erleben und das eigene Handeln unter Kontrolle haben; **Kompetenz**, d. h. sich fähig und wirksam fühlen und wachsen können; und **soziale Eingebundenheit**, d. h. sich verbunden und zugehörig fühlen. Von den sechs Sphären der Technologieerfahrung habe ich mich auf drei konzentriert: **Adoption**, **Interface** und **Aufgabe**. Drei Themen stachen hervor:\n- Onboarding und Einrichtung sind große Hürden für die Einführung.\n- Implizites Schweißwissen und Robotikkenntnisse ergänzen sich und sind nicht austauschbar.\n- Bediener wünschen sich Transparenz und das letzte Wort bei KI-basierten Entscheidungen (Vorhersagen).',
             'Aus diesen in der Feldforschung verankerten Ergebnissen entstanden 5 Gestaltungsimplikationen:\n1. Onboarding für neue Bedienpersonen bereitstellen (Tutorial und LLM-gestützter Chatbot).\n2. Bedienpersonen befähigen und anleiten, die Baugruppe zu konfigurieren, insbesondere bei neuen Sonderserien.\n3. Wesentliche Prozessparameter und explizite Fehlermeldungen mit wahrscheinlichen Ursachen und Lösungsschritten (per Wizard) anzeigen, basierend auf dem Aktivitätsprotokoll erfahrener Bedienpersonen.\n4. Möglichkeiten zum Eingreifen in die Roboteraktivität und Kontrollpunkte, die bei kritischen Entscheidungen eine Eingabe der Bedienperson erfordern, deutlich anzeigen.\n5. Bedienpersonen über Low-Code-Lösungen zur Fehlererkennung und -klassifizierung in das Training der ML-Algorithmen einbeziehen.',
@@ -203,7 +203,7 @@ export default {
         },
         {
           title: 'Schnittstellenkonzept',
-          short: 'Mock-up der digitalen COROB-Plattform (HMI).',
+          short: 'Ich erstellte ein Mock-up der digitalen COROB-Plattform (HMI).',
           paragraphs: [
             'Parallel zur Nutzerforschung, die die erwartete User Experience (UX) umriss, haben wir am **Mock-up der webbasierten Benutzeroberfläche** gearbeitet. Dank an [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), die das Designsystem im Rahmen ihres Final Master Project am Fachbereich Industrial Design der TU/e mitentwickelt hat.',
             'Als Teammitglied habe ich mich auf das Design des **Qualitätsprüfungsmoduls** konzentriert. Die Funktion dient als Low-Code-Werkzeug, mit dem Schweißexperten ML-Modelle zur Fehlererkennung trainieren können. Sie basiert auf der Active-Learning-Lösung, die COROB-Partner entwickelt haben. Nutzer annotieren während des Prozesses erfasste Daten, bestätigen erkannte Fehler und ergänzen neue, sodass ihre Expertise im Mittelpunkt bleibt.',

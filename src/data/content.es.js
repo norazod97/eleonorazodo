@@ -119,7 +119,7 @@ export default {
         {
           title: 'Base de conocimiento',
           imageCaption: 'Mapa de los dispositivos edge para derivar el reparto de tareas y el flujo de trabajo del usuario.',
-          short: 'Revisión de publicaciones científicas y de la documentación técnica del consorcio COROB.',
+          short: 'Revisé publicaciones científicas y la documentación técnica del consorcio COROB.',
           paragraphs: [
             'Revisé la documentación del proyecto COROB para mapear las funciones y limitaciones de las dos células en su nivel de madurez tecnológica (TRL) previsto. El objetivo era definir el papel de los soldadores como futuros usuarios pioneros de la tecnología e identificar qué competencias son necesarias para configurar, supervisar e inspeccionar la calidad final de los procesos automatizados, y qué funciones debería integrar la interfaz para facilitar el control del proceso.',
             'Para maximizar la seguridad y la eficiencia, humanos y robots comparten espacio de trabajo y objetivo, pero actúan de forma secuencial: la programación de tareas corresponde a una colaboración secuencial ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisión de publicaciones recientes relevantes reveló la falta de estudios que tengan en cuenta los **factores humanos** y las **dimensiones psicológicas de la experiencia de usuario (UX)** al desarrollar HMI y diseñar la arquitectura de sistemas human-in-the-loop.',
@@ -127,7 +127,7 @@ export default {
         },
         {
           title: 'Investigación contextual',
-          short: 'Visita al [centro de I+D de LORTEK](https://www.lortek.es/en): shadowing del personal que trabaja en el desarrollo de las células de soldadura por arco.',
+          short: 'Visité el [centro de I+D de LORTEK](https://www.lortek.es/en) para hacer shadowing del personal que trabaja en el desarrollo de las células de soldadura por arco.',
           paragraphs: [
             'En el [centro de I+D de LORTEK](https://www.lortek.es/en), el principal socio del proyecto, acompañé al personal (shadowing) en las células de soldadura por arco y en el laboratorio de ensayos destructivos, observando cómo el entorno físico condiciona la producción y su interacción con las herramientas digitales. El objetivo era comprender lo que suponía la transición de procesos de fabricación manuales a automatizados y fundamentar en la investigación de campo el diseño de una interfaz rica en datos para las celdas multirrobot. Realicé una entrevista semiestructurada a un antiguo soldador manual que hoy trabaja como técnico de soldadura robotizada, con la mediación de un ingeniero de investigación júnior que ayudó a traducir del inglés al español/euskera (y viceversa) cuando hizo falta.',
             'La codificación abierta reveló temas como el paso del oficio tácito a una indagación basada en datos, la ganancia en seguridad y productividad frente a la pérdida del oficio artesanal, la barrera de una preparación que requiere mucho tiempo y de una ejecución rígida del montaje, y la mejora de competencias mediante la mentoría de expertos en automatización.',
@@ -135,7 +135,7 @@ export default {
         },
         {
           title: 'Encuesta',
-          short: 'Encuesta a 12 expertos en automatización industrial y soldadura, reclutados a través del [consorcio COROB](https://corob-project.eu/meet-the-consortium/), para investigar la aceptación y la UX de la tecnología y recoger opiniones sobre el reparto de tareas y las modalidades de interacción.',
+          short: 'Encuesté a 12 expertos en automatización industrial y soldadura, reclutados a través del [consorcio COROB](https://corob-project.eu/meet-the-consortium/), para investigar la aceptación y la UX de la tecnología y recoger opiniones sobre el reparto de tareas y las modalidades de interacción.',
           chart: {
             title: 'Resultados de la encuesta',
             subtitle: 'Medias sobre 7. N = 12, medido en una escala Likert de 5 puntos y reescalado linealmente a una escala de 7 puntos, el formato original de TAM-R y HUROX. Las puntuaciones más altas indican una actitud más favorable hacia la tecnología.',
@@ -186,7 +186,7 @@ export default {
         },
         {
           title: 'Grupos focales',
-          short: 'Talleres de design fiction con expertos del sector para reflexionar de forma crítica sobre la futura adopción de los robots en nuevos entornos y recoger las necesidades y los puntos de dolor de los usuarios.',
+          short: 'Organicé talleres de design fiction con expertos del sector para reflexionar de forma crítica sobre la futura adopción de los robots en nuevos entornos y recoger las necesidades y los puntos de dolor de los usuarios.',
           paragraphs: [
             'Los intentos de visitar en persona empresas de soldadura y escuelas locales no tuvieron éxito, así que organizamos **dos grupos focales online basados en escenarios**:\n- **Participantes de COROB** (30 min): un ingeniero sénior de automatización, dos investigadores en digitalización y control robótico, un arquitecto de datos IIoT y un ingeniero de software con experiencia en antropología.\n- **Expertos externos** (75 min), reclutados a través de mi red profesional: un consultor de transformación digital en el sector del metal y antiguo soldador, un consultor UX/UI con doctorado en HRI y un científico sénior en HRI.',
             'Los participantes recorrieron sondas del flujo de trabajo de cada célula y cuatro personas ficticias, desde un soldador sénior con 30 años de experiencia hasta un joven ingeniero de robótica, y debatieron en qué momentos los operarios sentirían o no que tienen el control.',
@@ -195,7 +195,7 @@ export default {
         {
           title: 'Análisis de datos y síntesis con el marco METUX',
           link: { label: 'Ver el póster de congreso' },
-          short: 'Análisis de los datos recogidos en cada fase para anticipar cómo la adopción inicial de los robots en una interacción orientada a la tarea afecta a la autonomía y la competencia percibidas por los usuarios (mediante la matriz METUX).',
+          short: 'Analicé los datos recogidos en cada fase para anticipar cómo la adopción inicial de los robots en una interacción orientada a la tarea afecta a la autonomía y la competencia percibidas por los usuarios (mediante la matriz METUX).',
           paragraphs: [
             'Los hallazgos de las tres fuentes se triangularon y se relacionaron con la autonomía, la competencia y el vínculo mediante el **marco METUX** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describe si una tecnología – y su diseño – satisface o frustra, y cómo, tres necesidades psicológicas básicas: **autonomía**, es decir, sentir capacidad de acción y que uno respalda sus propios actos (autoaprobación), con control sobre ellos; **competencia**, es decir, sentirse capaz, eficaz y con posibilidad de crecer; y **vínculo**, es decir, sentirse conectado socialmente y parte de un grupo. De sus seis esferas de experiencia tecnológica, me centré en tres: **adopción**, **interfaz** y **tarea**. Destacaron tres temas:\n- La incorporación y la preparación son grandes barreras para la adopción.\n- La experiencia tácita en soldadura y las competencias en robótica son complementarias, no intercambiables.\n- Los operarios quieren transparencia y la última palabra en las decisiones basadas en IA (predicciones).',
             'De estos hallazgos, fundamentados en la investigación de campo, surgieron 5 implicaciones de diseño:\n1. Ofrecer incorporación a los nuevos operarios (tutorial y chatbot basado en LLM).\n2. Permitir a los operarios configurar el ensamblaje y guiarlos en ello, en particular en el caso de nuevos lotes personalizados.\n3. Mostrar los parámetros esenciales del proceso y mensajes de error explícitos con causas probables y pasos de resolución (mediante un asistente), basados en el registro de actividad de operarios expertos.\n4. Mostrar claramente las opciones para anular la actividad de los robots y los puntos de control que requieren la intervención del operario en las decisiones críticas.\n5. Involucrar a los operarios en el entrenamiento de los algoritmos de ML mediante soluciones low-code para la detección y clasificación de defectos.',
@@ -203,7 +203,7 @@ export default {
         },
         {
           title: 'Concepto de interfaz',
-          short: 'Mock-up de la plataforma digital de COROB (HMI).',
+          short: 'Creé un mock-up de la plataforma digital de COROB (HMI).',
           paragraphs: [
             'En paralelo a la investigación con usuarios que definió la experiencia de usuario (UX) prevista, trabajamos en el **mock-up de la interfaz web**. Créditos a [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), que contribuyó a desarrollar el sistema de diseño como parte de su Final Master Project en Industrial Design de la TU/e.',
             'Como miembro del equipo, me centré en el diseño del **módulo de inspección de calidad**. La función actúa como una herramienta low-code que permite a los expertos en soldadura entrenar modelos de ML para la detección de defectos. Se basa en la solución de Active Learning que desarrollaron socios de COROB. Los usuarios anotan los datos captados durante el proceso, validando los defectos detectados y añadiendo otros nuevos, de modo que su experiencia sigue siendo central.',

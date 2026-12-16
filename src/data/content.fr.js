@@ -120,7 +120,7 @@ export default {
         {
           title: 'Base de connaissances',
           imageCaption: 'Cartographie des dispositifs edge pour en déduire la répartition des tâches et le workflow utilisateur.',
-          short: 'Revue de publications scientifiques et de la documentation technique du consortium COROB.',
+          short: 'J’ai passé en revue des publications scientifiques et la documentation technique du consortium COROB.',
           paragraphs: [
             'J’ai étudié la documentation du projet COROB pour cartographier les fonctionnalités et les contraintes des deux cellules à leur niveau de maturité technologique (TRL) visé. L’objectif était de cerner le rôle des soudeurs en tant que futurs early adopters de la technologie et d’identifier les compétences nécessaires pour configurer, surveiller et contrôler la qualité finale des procédés automatisés, ainsi que les fonctionnalités que l’interface devrait intégrer pour faciliter le contrôle des procédés.',
             'Pour maximiser la sécurité et l’efficacité, humains et robots partagent l’espace de travail et l’objectif mais agissent de manière séquentielle : l’ordonnancement relève de la collaboration séquentielle ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Une revue de publications récentes pertinentes a révélé un manque d’études prenant en compte les **facteurs humains** et les **dimensions psychologiques de l’expérience utilisateur (UX)** lors du développement des IHM et de la conception de l’architecture de systèmes human-in-the-loop.',
@@ -128,7 +128,7 @@ export default {
         },
         {
           title: 'Enquête contextuelle',
-          short: 'Visite du [centre R&D de LORTEK](https://www.lortek.es/en) : shadowing du personnel qui travaille au développement des cellules de soudage à l’arc.',
+          short: 'J’ai visité le [centre R&D de LORTEK](https://www.lortek.es/en) pour faire du shadowing auprès du personnel qui travaille au développement des cellules de soudage à l’arc.',
           paragraphs: [
             'Au [centre de R&D de LORTEK](https://www.lortek.es/en), le principal partenaire du projet, j’ai suivi le personnel (shadowing) dans les cellules de soudage à l’arc et le laboratoire d’essais destructifs, en observant comment l’environnement physique façonne la production et son interaction avec les outils numériques. L’objectif était de comprendre ce qu’impliquait le passage de procédés de fabrication manuels à automatisés et d’ancrer dans la recherche de terrain la conception d’une interface riche en données pour les cellules multi-robots. J’ai mené un entretien semi-directif avec un ancien soudeur manuel devenu technicien en soudage robotisé, avec la médiation d’un ingénieur de recherche junior qui a aidé à traduire de l’anglais vers l’espagnol/le basque (et inversement) si nécessaire.',
             'Le codage ouvert a fait émerger des thèmes comme le passage d’un savoir-faire tacite à une démarche fondée sur les données, le gain de sécurité et de productivité face à la perte du savoir-faire artisanal, l’obstacle d’une mise en place chronophage et d’une exécution rigide de l’assemblage, et la montée en compétences par le mentorat d’experts en automatisation.',
@@ -136,7 +136,7 @@ export default {
         },
         {
           title: 'Questionnaire',
-          short: 'Questionnaire auprès de 12 experts en automatisation industrielle et en soudage, recrutés via le [consortium COROB](https://corob-project.eu/meet-the-consortium/), pour étudier l’acceptation et l’UX de la technologie et recueillir leur avis sur la répartition des tâches et les modalités d’interaction.',
+          short: 'J’ai mené un questionnaire auprès de 12 experts en automatisation industrielle et en soudage, recrutés via le [consortium COROB](https://corob-project.eu/meet-the-consortium/), pour étudier l’acceptation et l’UX de la technologie et recueillir leur avis sur la répartition des tâches et les modalités d’interaction.',
           chart: {
             title: 'Résultats du questionnaire',
             subtitle: 'Moyennes sur 7. N = 12, mesuré sur une échelle de Likert en 5 points et converti linéairement sur une échelle en 7 points, le format d’origine de TAM-R et HUROX. Les scores élevés indiquent une attitude plus favorable envers la technologie.',
@@ -187,7 +187,7 @@ export default {
         },
         {
           title: 'Focus groups',
-          short: 'Ateliers de design fiction avec des experts du domaine pour réfléchir de manière critique à la future adoption des robots dans de nouveaux environnements et recueillir les besoins et les points de friction des utilisateurs.',
+          short: 'J’ai animé des ateliers de design fiction avec des experts du domaine pour réfléchir de manière critique à la future adoption des robots dans de nouveaux environnements et recueillir les besoins et les points de friction des utilisateurs.',
           paragraphs: [
             'Les tentatives de visiter sur place des entreprises de soudage et des écoles locales n’ont pas abouti ; nous avons donc organisé **deux focus groups en ligne fondés sur des scénarios** :\n- **Parties prenantes de COROB** (30 min) : un ingénieur senior en automatisation, deux chercheurs en digitalisation et commande robotique, un architecte de données IIoT et un ingénieur logiciel spécialisé en anthropologie.\n- **Experts externes** (75 min), recrutés via mon réseau professionnel : un consultant en transformation numérique dans la métallurgie et ancien soudeur, un consultant UX/UI titulaire d’un doctorat en HRI et un chercheur senior en HRI.',
             'Les participants ont parcouru des sondes de flux de travail de chaque cellule et quatre personas fictifs, d’un soudeur senior avec 30 ans d’expérience à un jeune ingénieur en robotique, et ont discuté des moments où les opérateurs se sentiraient maîtres ou dépossédés du contrôle.',
@@ -196,7 +196,7 @@ export default {
         {
           title: 'Analyse des données et synthèse avec le cadre METUX',
           link: { label: 'Voir le poster de conférence' },
-          short: 'Analyse des données recueillies à chaque phase pour anticiper la façon dont l’adoption initiale des robots dans une interaction orientée tâche affecte l’autonomie et la compétence perçues par les utilisateurs (via la matrice METUX).',
+          short: 'J’ai analysé les données recueillies à chaque phase pour anticiper la façon dont l’adoption initiale des robots dans une interaction orientée tâche affecte l’autonomie et la compétence perçues par les utilisateurs (via la matrice METUX).',
           paragraphs: [
             'Les résultats ont été triangulés entre les trois sources et rapportés à l’autonomie, la compétence et l’appartenance à l’aide du **cadre METUX** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX décrit si et comment une technologie – et son design – satisfait ou frustre trois besoins psychologiques fondamentaux : l’**autonomie**, c’est-à-dire se sentir acteur, adhérer pleinement à ses propres actions (auto-approbation) et en garder la maîtrise ; la **compétence**, c’est-à-dire se sentir capable, efficace et en mesure de progresser ; et l’**appartenance sociale**, c’est-à-dire se sentir lié aux autres et intégré. Parmi ses six sphères d’expérience technologique, je me suis concentrée sur trois : l’**adoption**, l’**interface** et la **tâche**. Trois thèmes se sont dégagés :\n- L’intégration et la mise en place sont des freins majeurs à l’adoption.\n- L’expertise tacite du soudage et les compétences en robotique sont complémentaires, pas interchangeables.\n- Les opérateurs veulent de la transparence et le dernier mot sur les décisions basées sur l’IA (prédictions).',
             'Ces résultats, ancrés dans la recherche de terrain, ont donné lieu à 5 implications de conception :\n1. Proposer un accueil aux nouveaux opérateurs (tutoriel et chatbot basé sur un LLM).\n2. Permettre aux opérateurs de configurer l’assemblage et les guider, en particulier pour de nouveaux lots personnalisés.\n3. Afficher les paramètres essentiels du procédé et des messages d’erreur explicites avec causes probables et étapes de résolution (via un assistant), fondés sur le journal d’activité d’opérateurs experts.\n4. Afficher clairement les possibilités de reprendre la main sur l’activité des robots et les points de contrôle qui requièrent l’intervention de l’opérateur pour les décisions critiques.\n5. Impliquer les opérateurs dans l’entraînement des algorithmes de ML via des solutions low-code de détection et de classification des défauts.',
@@ -204,7 +204,7 @@ export default {
         },
         {
           title: 'Concept d’interface',
-          short: 'Maquette de la plateforme numérique COROB (IHM).',
+          short: 'J’ai réalisé une maquette de la plateforme numérique COROB (IHM).',
           paragraphs: [
             'En parallèle de la recherche utilisateur qui a cadré l’expérience utilisateur (UX) anticipée, nous avons travaillé sur la **maquette de l’interface web**. Crédits à [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), qui a contribué à développer le design system dans le cadre de son Final Master Project en Industrial Design à la TU/e.',
             'En tant que membre de l’équipe, je me suis concentrée sur la conception du **module d’inspection qualité**. Cette fonctionnalité sert d’outil low-code permettant aux experts du soudage d’entraîner des modèles de ML pour la détection de défauts. Elle s’appuie sur la solution d’Active Learning que des partenaires de COROB ont développée. Les utilisateurs annotent les données captées pendant le procédé, valident les défauts détectés et en ajoutent de nouveaux, de sorte que leur expertise reste centrale.',

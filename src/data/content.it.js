@@ -119,7 +119,7 @@ export default {
         {
           title: 'Knowledge base',
           imageCaption: 'Mappatura dei dispositivi edge per ricavare la distribuzione dei compiti e il workflow utente.',
-          short: 'Revisione di pubblicazioni scientifiche e della documentazione tecnica del consorzio COROB.',
+          short: 'Ho esaminato pubblicazioni scientifiche e la documentazione tecnica del consorzio COROB.',
           paragraphs: [
             'Ho analizzato la documentazione del progetto COROB per mappare funzionalità e vincoli delle due celle al loro livello di maturità tecnologica (TRL) previsto. L’obiettivo era inquadrare il ruolo dei saldatori come futuri early adopter della tecnologia e individuare quali competenze servono per configurare, monitorare e ispezionare la qualità finale dei processi automatizzati, e quali funzionalità l’interfaccia dovrebbe integrare per facilitare il controllo di processo.',
             'Per massimizzare sicurezza ed efficienza, umani e robot condividono spazio di lavoro e obiettivo ma agiscono in sequenza: la pianificazione delle attività rientra nella collaborazione sequenziale ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisione delle pubblicazioni recenti più rilevanti ha evidenziato la mancanza di studi che considerino i **fattori umani** e le **dimensioni psicologiche dell’esperienza utente (UX)** nello sviluppo delle HMI e nella progettazione dell’architettura di sistemi human-in-the-loop.',
@@ -127,7 +127,7 @@ export default {
         },
         {
           title: 'Contextual inquiry',
-          short: 'Visita al [centro R&S di LORTEK](https://www.lortek.es/en): shadowing del personale che lavora allo sviluppo delle celle di saldatura ad arco.',
+          short: 'Ho visitato il [centro R&S di LORTEK](https://www.lortek.es/en) per fare shadowing del personale che lavora allo sviluppo delle celle di saldatura ad arco.',
           paragraphs: [
             'Nel [centro di R&S di LORTEK](https://www.lortek.es/en), il principale partner del progetto, ho affiancato il personale (shadowing) nelle celle di saldatura ad arco e nel laboratorio per prove sui materiali, osservando come l’ambiente fisico plasma la produzione e l’interazione con gli strumenti digitali. L’obiettivo era capire cosa comportasse la transizione da processi di produzione manuali ad automatizzati e fondare sulla ricerca sul campo la progettazione di un’interfaccia ricca di dati per le celle multi-robot. Ho condotto un’intervista semi-strutturata a un ex saldatore manuale che oggi lavora come tecnico di saldatura robotizzata, con la mediazione di un giovane ingegnere ricercatore che ha aiutato a tradurre dall’inglese allo spagnolo/euskera (e viceversa) quando necessario.',
             'La codifica aperta ha fatto emergere temi come il passaggio dal sapere artigiano tacito a un’indagine basata sui dati, il guadagno in sicurezza e produttività contro la perdita della maestria artigianale, l’ostacolo di una preparazione dispendiosa in termini di tempo e di un’esecuzione rigida dell’assemblaggio, e la crescita delle competenze grazie al mentoring di esperti di automazione.',
@@ -135,7 +135,7 @@ export default {
         },
         {
           title: 'Questionario',
-          short: 'Questionario a 12 esperti di automazione industriale e saldatura, reclutati tramite il [consorzio COROB](https://corob-project.eu/meet-the-consortium/), per indagare accettazione e UX della tecnologia e raccogliere feedback su distribuzione dei compiti e modalità di interazione.',
+          short: 'Ho somministrato un questionario a 12 esperti di automazione industriale e saldatura, reclutati tramite il [consorzio COROB](https://corob-project.eu/meet-the-consortium/), per indagare accettazione e UX della tecnologia e raccogliere feedback su distribuzione dei compiti e modalità di interazione.',
           chart: {
             title: 'Risultati del questionario',
             subtitle: 'Medie su 7. N = 12, misurato su una scala Likert a 5 punti e riscalato linearmente su una scala a 7 punti, il formato originale di TAM-R e HUROX. Punteggi più alti indicano un atteggiamento più favorevole verso la tecnologia.',
@@ -186,7 +186,7 @@ export default {
         },
         {
           title: 'Focus group',
-          short: 'Design fiction workshop con esperti del settore per riflettere in modo critico sulla futura adozione dei robot in nuovi ambienti e identificare bisogni e pain point degli utenti.',
+          short: 'Ho condotto design fiction workshop con esperti del settore per riflettere in modo critico sulla futura adozione dei robot in nuovi ambienti e identificare bisogni e pain point degli utenti.',
           paragraphs: [
             'I tentativi di visitare di persona aziende di saldatura e scuole locali non hanno avuto successo, quindi abbiamo organizzato **due focus group online basati su scenari**:\n- **Stakeholder di COROB** (30 min): un ingegnere senior dell’automazione, due ricercatori in digitalizzazione e controllo robotico, un architetto dei dati IIoT e un ingegnere del software con competenze in antropologia.\n- **Esperti esterni** (75 min), reclutati tramite la mia rete professionale: un consulente per la trasformazione digitale nel settore metalmeccanico ed ex saldatore, un consulente UX/UI con dottorato in HRI e un ricercatore senior in HRI.',
             'I partecipanti hanno ripercorso i workflow probe di ciascuna cella e quattro personas immaginarie, da un saldatore senior con 30 anni di esperienza a un giovane ingegnere robotico, discutendo di quando gli operatori si sentirebbero o meno al comando.',
@@ -195,7 +195,7 @@ export default {
         {
           title: 'Analisi dei dati e sintesi con il framework METUX',
           link: { label: 'Guarda il poster della conferenza' },
-          short: 'Analisi dei dati raccolti in ogni fase per ipotizzare come l’adozione iniziale dei robot in un’interazione orientata al compito influisca su autonomia e competenza percepite dagli utenti (tramite la matrice METUX).',
+          short: 'Ho analizzato i dati raccolti in ogni fase per ipotizzare come l’adozione iniziale dei robot in un’interazione orientata al compito influisca su autonomia e competenza percepite dagli utenti (tramite la matrice METUX).',
           paragraphs: [
             'I risultati delle tre fonti sono stati triangolati e ricondotti ad autonomia, competenza e relazione attraverso il **framework METUX** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX descrive se e come una tecnologia – e il suo design – soddisfa o frustra tre bisogni psicologici di base: **autonomia**, cioè sentirsi agenti, riconoscersi nelle proprie azioni (self-endorsement) e averne il controllo; **competenza**, cioè sentirsi capaci, efficaci e in grado di crescere; e **relazione**, cioè sentirsi connessi agli altri e parte di un gruppo. Delle sue sei sfere dell’esperienza tecnologica, mi sono concentrata su tre: **adozione**, **interfaccia** e **compito**. Sono emersi tre temi:\n- Onboarding e preparazione sono grandi ostacoli all’adozione.\n- L’esperienza tacita di saldatura e le competenze di robotica sono complementari, non intercambiabili.\n- Gli operatori vogliono trasparenza e l’ultima parola sulle decisioni generate dall’AI (predizioni).',
             'Da questi risultati, fondati sulla ricerca sul campo, sono nate 5 implicazioni di design:\n1. Offrire un onboarding ai nuovi operatori (tutorial e chatbot basato su LLM).\n2. Consentire agli operatori di configurare l’assemblaggio e guidarli, in particolare nel caso di nuovi lotti personalizzati.\n3. Mostrare i parametri essenziali del processo e messaggi di errore espliciti con cause probabili e passaggi di risoluzione (tramite wizard), basati sul registro delle attività di operatori esperti.\n4. Mostrare chiaramente le affordance per intervenire sull’attività dei robot e i checkpoint che richiedono l’input dell’operatore sulle decisioni critiche.\n5. Coinvolgere gli operatori nell’addestramento degli algoritmi di ML tramite soluzioni low-code per il rilevamento e la classificazione dei difetti.',
@@ -203,7 +203,7 @@ export default {
         },
         {
           title: 'Concept di interfaccia',
-          short: 'Mock-up della piattaforma digitale COROB (HMI).',
+          short: 'Ho realizzato un mock-up della piattaforma digitale COROB (HMI).',
           paragraphs: [
             'In parallelo alla ricerca con gli utenti che ha definito l’esperienza utente (UX) attesa, abbiamo lavorato al **mock-up dell’interfaccia web**. Crediti a [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), che ha contribuito a sviluppare il design system nell’ambito del suo Final Master Project in Industrial Design alla TU/e.',
             'Come membro del team, mi sono concentrata sul design del **modulo di ispezione della qualità**. La funzionalità funge da strumento low-code che permette agli esperti di saldatura di addestrare modelli di ML per il rilevamento dei difetti. Si basa sulla soluzione di Active Learning che hanno sviluppato i partner di COROB. Gli utenti annotano i dati raccolti durante il processo, convalidando i difetti rilevati e aggiungendone di nuovi, così che la loro competenza resti centrale.',
