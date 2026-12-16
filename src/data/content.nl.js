@@ -135,7 +135,7 @@ export default {
         },
         {
           title: 'Enquête',
-          short: '12 professionals uit de maakindustrie, geworven via het [COROB-consortium](https://corob-project.eu/meet-the-consortium/), beoordeelden de acceptatie en UX van de technologie en gaven feedback op taakverdeling en interactiemodaliteiten.',
+          short: '12 experts in industriële automatisering en lassen, geworven via het [COROB-consortium](https://corob-project.eu/meet-the-consortium/), beoordeelden de acceptatie en UX van de technologie en gaven feedback op taakverdeling en interactiemodaliteiten.',
           chart: {
             title: 'Enquêteresultaten',
             subtitle: 'Gemiddelden op 7. N = 12, gemeten op een 5-punts Likertschaal en lineair herschaald naar een 7-puntsschaal, het oorspronkelijke formaat van TAM-R en HUROX. Hogere scores wijzen op een positievere houding tegenover de technologie.',

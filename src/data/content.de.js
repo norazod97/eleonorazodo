@@ -135,7 +135,7 @@ export default {
         },
         {
           title: 'Umfrage',
-          short: '12 Fachleute aus der Fertigung, rekrutiert über das [COROB-Konsortium](https://corob-project.eu/meet-the-consortium/), bewerteten Akzeptanz und UX der Technologie und gaben Feedback zu Aufgabenverteilung und Interaktionsmodalitäten.',
+          short: '12 Fachleute für Industrieautomatisierung und Schweißen, rekrutiert über das [COROB-Konsortium](https://corob-project.eu/meet-the-consortium/), bewerteten Akzeptanz und UX der Technologie und gaben Feedback zu Aufgabenverteilung und Interaktionsmodalitäten.',
           chart: {
             title: 'Umfrageergebnisse',
             subtitle: 'Mittelwerte von 7. N = 12, erhoben auf einer 5-stufigen Likert-Skala und linear auf eine 7-stufige Skala umgerechnet, das ursprüngliche Format von TAM-R und HUROX. Höhere Werte zeigen eine positivere Einstellung gegenüber der Technologie.',
