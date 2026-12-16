@@ -186,7 +186,7 @@ export default {
         },
         {
           title: 'Fokusgruppen',
-          short: 'Design-Fiction-Workshops mit Fachleuten aus der Branche, um kritisch über die künftige Einführung der Roboter in neuen Umgebungen nachzudenken.',
+          short: 'Design-Fiction-Workshops mit Fachleuten aus der Branche, um kritisch über die künftige Einführung der Roboter in neuen Umgebungen nachzudenken und Bedürfnisse und Pain Points der Nutzer zu erheben.',
           paragraphs: [
             'Versuche, örtliche Schweißbetriebe und Schweißschulen persönlich zu besuchen, waren nicht erfolgreich, daher haben wir **zwei szenariobasierte Online-Fokusgruppen** organisiert:\n- **COROB-Stakeholder** (30 Min.): ein leitender Automatisierungsingenieur, zwei Forschende in Digitalisierung und Robotersteuerung, ein IIoT-Datenarchitekt und ein Softwareingenieur mit Expertise in Anthropologie.\n- **Externe Fachleute** (75 Min.), rekrutiert über mein berufliches Netzwerk: ein Berater für digitale Transformation in der Metallbearbeitung und ehemaliger Schweißer, ein UX/UI-Berater mit Promotion in HRI und ein leitender HRI-Wissenschaftler.',
             'Die Teilnehmenden gingen Workflow-Probes beider Zellen und vier fiktive Personas durch, vom erfahrenen Schweißer mit 30 Jahren Berufspraxis bis zum jungen Robotikingenieur, und diskutierten, wo sich Bediener in Kontrolle fühlen würden und wo nicht.',

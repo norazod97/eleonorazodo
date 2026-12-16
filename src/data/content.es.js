@@ -186,7 +186,7 @@ export default {
         },
         {
           title: 'Grupos focales',
-          short: 'Talleres de design fiction con expertos del sector para reflexionar de forma crítica sobre la futura adopción de los robots en nuevos entornos.',
+          short: 'Talleres de design fiction con expertos del sector para reflexionar de forma crítica sobre la futura adopción de los robots en nuevos entornos y recoger las necesidades y los puntos de dolor de los usuarios.',
           paragraphs: [
             'Los intentos de visitar en persona empresas de soldadura y escuelas locales no tuvieron éxito, así que organizamos **dos grupos focales online basados en escenarios**:\n- **Participantes de COROB** (30 min): un ingeniero sénior de automatización, dos investigadores en digitalización y control robótico, un arquitecto de datos IIoT y un ingeniero de software con experiencia en antropología.\n- **Expertos externos** (75 min), reclutados a través de mi red profesional: un consultor de transformación digital en el sector del metal y antiguo soldador, un consultor UX/UI con doctorado en HRI y un científico sénior en HRI.',
             'Los participantes recorrieron sondas del flujo de trabajo de cada célula y cuatro personas ficticias, desde un soldador sénior con 30 años de experiencia hasta un joven ingeniero de robótica, y debatieron en qué momentos los operarios sentirían o no que tienen el control.',
