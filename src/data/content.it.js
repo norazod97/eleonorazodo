@@ -272,7 +272,7 @@ export default {
         },
         {
           title: 'Prototipazione iterativa',
-          imageCaption: 'Anteprima di C1 (illustrativa).',
+          imageCaption: 'Anteprima della configurazione C1 (illustrativa).',
           short: 'Ho schizzato 4 varianti di interazione basate su proiezione.',
           paragraphs: [
             'A partire dal modello di allocazione dei compiti, ho ideato un’interfaccia basata su proiezione per mediare l’esecuzione del compito. L’agente umano (HA) (ossia l’operaio) e l’agente robotico (RA) (ossia il cobot) collaborano in modo fluido, ma comunque sequenziale: 1. L’operaio segna i difetti della superficie con una penna, disegnando il perimetro dell’area da lucidare e la traiettoria da seguire. 2. Il sistema robotico scansiona il lavabo e mostra i segni rilevati tramite rettangoli blu che gli utenti possono eliminare. 3. L’operaio imposta o regola parametri come pressione e traiettoria e avvia la lucidatura automatizzata.',
@@ -283,7 +283,7 @@ export default {
         {
           title: 'Test con gli utenti',
           short: 'Ho sviluppato una simulazione in VR presso l’[AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) e l’ho testata con 28 partecipanti.',
-          imageCaptions: ['Screenshot illustrativo della condizione C3.', 'Screenshot illustrativo della condizione C4.', ''],
+          imageCaptions: ['Screenshot illustrativo della configurazione C3.', 'Screenshot illustrativo della configurazione C4.', ''],
           paragraphs: [
             'Con l’aiuto di un ingegnere software junior, ho trasformato i miei schizzi digitali in una simulazione in realtà virtuale (VR) per riprodurre e testare lo scenario d’uso in modo immersivo. Abbiamo realizzato la simulazione in **Unity** per il visore **Varjo XR-3**, con una penna stampata in 3D tracciata da un HTC Vive Tracker.',
             'I partecipanti hanno ispezionato e lucidato in VR quanti più lavabi possibile in 10 minuti per condizione. Lo studio ha seguito un disegno within-subject con l’ordine delle condizioni randomizzato, e i partecipanti hanno pensato ad alta voce per tutto il tempo. Prima delle condizioni sperimentali, ogni partecipante ha svolto una demo introduttiva per abituarsi all’ambiente VR.',

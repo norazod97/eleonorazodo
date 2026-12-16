@@ -272,7 +272,7 @@ export default {
         },
         {
           title: 'Prototipado iterativo',
-          imageCaption: 'Vista previa de C1 (ilustrativa).',
+          imageCaption: 'Vista previa de la configuración C1 (ilustrativa).',
           short: 'Hice bocetos de 4 variantes de interacción basadas en proyección.',
           paragraphs: [
             'A partir del modelo de asignación de tareas, ideé una interfaz basada en proyección para mediar la ejecución de la tarea. El agente humano (HA) (es decir, el trabajador) y el agente robótico (RA) (es decir, el cobot) colaboran de forma fluida, pero aún secuencial: 1. El trabajador marca los defectos de la superficie con un lápiz, dibujando el perímetro de la zona que hay que pulir y la trayectoria que hay que seguir. 2. El sistema robótico escanea el lavabo y muestra las marcas detectadas mediante rectángulos azules que los usuarios pueden eliminar. 3. El trabajador define o ajusta parámetros como la presión y la trayectoria e inicia el pulido automatizado.',
@@ -283,7 +283,7 @@ export default {
         {
           title: 'Pruebas con usuarios',
           short: 'Desarrollé una simulación en RV en el [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) y la probé con 28 participantes.',
-          imageCaptions: ['Captura de pantalla ilustrativa de la condición C3.', 'Captura de pantalla ilustrativa de la condición C4.', ''],
+          imageCaptions: ['Captura de pantalla ilustrativa de la configuración C3.', 'Captura de pantalla ilustrativa de la configuración C4.', ''],
           paragraphs: [
             'Con la ayuda de un ingeniero de software júnior, convertí mis bocetos digitales en una simulación de realidad virtual (RV) para reproducir y probar el escenario de uso de forma inmersiva. Desarrollamos la simulación en **Unity** para el visor **Varjo XR-3**, con un lápiz impreso en 3D seguido por un HTC Vive Tracker.',
             'Los participantes inspeccionaron y pulieron en RV tantos lavabos como fue posible en 10 minutos por condición. El estudio siguió un diseño intrasujeto con el orden de las condiciones aleatorizado, y los participantes pensaron en voz alta durante todo el proceso. Antes de las condiciones experimentales, cada participante realizó una demo introductoria para acostumbrarse al entorno de RV.',

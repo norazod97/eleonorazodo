@@ -272,7 +272,7 @@ export default {
         },
         {
           title: 'Iteratief prototypen',
-          imageCaption: 'Voorbeeld van C1 (illustratief).',
+          imageCaption: 'Voorbeeld van configuratie C1 (illustratief).',
           short: 'Ik schetste 4 projectiegebaseerde interactievarianten.',
           paragraphs: [
             'Uitgaand van het taakverdelingsmodel bedacht ik een projectiegebaseerde interface om de uitvoering van de taak te mediëren. De menselijke agent (HA) (d.w.z. de werknemer) en de robotagent (RA) (d.w.z. de cobot) werken naadloos maar nog steeds sequentieel samen: 1. De werknemer markeert oppervlaktedefecten met een pen en tekent de omtrek van het te polijsten gebied en het te volgen traject. 2. Het robotsysteem scant de wastafel en toont de gedetecteerde markeringen met blauwe rechthoeken die gebruikers kunnen verwijderen. 3. De werknemer stelt parameters zoals druk en traject in of past ze aan en start het automatische polijsten.',
@@ -283,7 +283,7 @@ export default {
         {
           title: 'Gebruikerstests',
           short: 'Ik ontwikkelde een VR-simulatie in het [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) en testte die met 28 deelnemers.',
-          imageCaptions: ['Illustratieve schermafbeelding van conditie C3.', 'Illustratieve schermafbeelding van conditie C4.', ''],
+          imageCaptions: ['Illustratieve schermafbeelding van configuratie C3.', 'Illustratieve schermafbeelding van configuratie C4.', ''],
           paragraphs: [
             'Met hulp van een junior software-engineer zette ik mijn digitale schetsen om in een virtualrealitysimulatie (VR) om het gebruiksscenario immersief na te bootsen en te testen. We bouwden de simulatie in **Unity** voor de **Varjo XR-3**-headset, met een 3D-geprinte pen die een HTC Vive Tracker volgde.',
             'Deelnemers inspecteerden en polijstten in VR binnen 10 minuten per conditie zoveel mogelijk wastafels. De studie had een within-subjects opzet met een gerandomiseerde volgorde van de condities, en deelnemers dachten de hele tijd hardop. Vóór de experimentele condities doorliep elke deelnemer een introductiedemo om te wennen aan de VR-omgeving.',

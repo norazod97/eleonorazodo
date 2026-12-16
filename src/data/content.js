@@ -410,7 +410,7 @@ export const projects = [
         short: 'I sketched 4 projection-based interaction variants.',
         image: 'images/digital-sketch.png',
         imageAlt: 'Sketches of the steps in C1, from inspecting the workpiece to the end of the polishing process',
-        imageCaption: 'Preview of C1 (illustrative).',
+        imageCaption: 'Preview of configuration C1 (illustrative).',
         paragraphs: [
           'Starting from the task allocation model, I ideated a projection-based interface to mediate the task execution. The human agent (HA) (i.e., the worker) and the robot agent (RA) (i.e., the cobot) collaborate seamlessly still sequentially: 1. The worker marks surface defects with a pen, drawing the perimeter of the area to polish and the trajectory to follow. 2. The robotic system scans the basin and displays the markings it detected via blue rectangles that users can delete. 3. The worker sets/adjusts parameters such as pressure and trajectory and initiates the automated polishing.',
           'To design across the digital-physical spectrum, I proposed two mediums differing in terms of resolution and portability: directly on the workpiece vs. on a touchscreen (i.e., as a portable graphical user interface – GUI), across four configurations:\n- **C1:** mark and edit on the workpiece.\n- **C2:** mark on the workpiece, edit on the touchscreen.\n- **C3:** mark on the touchscreen, edit on the workpiece.\n- **C4:** mark and edit on the touchscreen.',
@@ -420,7 +420,7 @@ export const projects = [
       {
         title: 'User testing',
         short: 'I developed a VR simulation at the [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) and tested it with 28 participants.',
-        imageCaptions: ['Illustrative screenshot of condition C3.', 'Illustrative screenshot of condition C4.', ''],
+        imageCaptions: ['Illustrative screenshot of configuration C3.', 'Illustrative screenshot of configuration C4.', ''],
         stack: true,
         images: ['images/vr-simulation.jpg', 'images/ait-vr-scan.jpg', 'images/ait-vr-testing.jpg'],
         imageAlts: ['VR simulation of the polishing workstation', 'VR view of the screen after scanning, with two marked defects, the polishing parameters and the pen', 'A participant with a VR headset during the test, face blurred, with Eleonora Zodo in the background'],

@@ -272,7 +272,7 @@ export default {
         },
         {
           title: 'Iteratives Prototyping',
-          imageCaption: 'Vorschau von C1 (illustrativ).',
+          imageCaption: 'Vorschau der Konfiguration C1 (illustrativ).',
           short: 'Ich skizzierte 4 projektionsbasierte Interaktionsvarianten.',
           paragraphs: [
             'Ausgehend vom Modell der Aufgabenverteilung entwarf ich ein projektionsbasiertes Interface, das die Ausführung der Aufgabe vermittelt. Der menschliche Akteur (HA) (d. h. die Arbeitskraft) und der Roboter-Akteur (RA) (d. h. der Cobot) arbeiten nahtlos, aber weiterhin sequenziell zusammen: 1. Die Arbeitskraft markiert Oberflächenfehler mit einem Stift und zeichnet den Umriss der zu polierenden Fläche und die zu folgende Bahn. 2. Das Robotersystem scannt das Becken und zeigt die erkannten Markierungen mit blauen Rechtecken an, die Nutzer löschen können. 3. Die Arbeitskraft stellt Parameter wie Druck und Bahn ein bzw. passt sie an und startet das automatisierte Polieren.',
@@ -283,7 +283,7 @@ export default {
         {
           title: 'Nutzertests',
           short: 'Ich entwickelte eine VR-Simulation im [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) und testete sie mit 28 Teilnehmenden.',
-          imageCaptions: ['Illustrativer Screenshot der Bedingung C3.', 'Illustrativer Screenshot der Bedingung C4.', ''],
+          imageCaptions: ['Illustrativer Screenshot der Konfiguration C3.', 'Illustrativer Screenshot der Konfiguration C4.', ''],
           paragraphs: [
             'Mit Unterstützung eines Junior-Softwareentwicklers setzte ich meine digitalen Skizzen in eine Virtual-Reality-Simulation (VR) um, um das Nutzungsszenario immersiv nachzubilden und zu testen. Wir setzten die Simulation in **Unity** für das Headset **Varjo XR-3** um, mit einem 3D-gedruckten Stift, den ein HTC-Vive-Tracker erfasste.',
             'Die Teilnehmenden prüften und polierten in VR innerhalb von 10 Minuten pro Bedingung so viele Waschbecken wie möglich. Die Studie folgte einem Within-Subject-Design mit randomisierter Reihenfolge der Bedingungen, und die Teilnehmenden dachten durchgehend laut. Vor den Versuchsbedingungen absolvierte jede Person eine einführende Demo, um sich an die VR-Umgebung zu gewöhnen.',
