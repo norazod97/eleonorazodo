@@ -44,7 +44,7 @@ export default {
       {
         place: 'Vienna, Austria',
         when: 'Un 2° Erasmus a 24 anni, appena oltre confine…',
-        text: 'Ho vinto una borsa per studiare un semestre alla **TU Wien**, poi – dopo una breve pausa come **stagista** in un’agenzia digitale tra Milano e Torino – sono tornata in questa splendida capitale per scrivere una **tesi di ricerca sulla collaborazione umano-robot**.',
+        text: 'Ho vinto una borsa per studiare un semestre alla TU Wien, poi – dopo una breve pausa come stagista in un’agenzia digitale tra Milano e Torino – sono tornata in questa splendida capitale per scrivere una tesi di ricerca sulla collaborazione umano-robot all’Istituto Austriaco di Tecnologia.',
         image: { alt: 'La facciata colorata della Hundertwasserhaus a Vienna' },
       },
       {
@@ -77,7 +77,7 @@ export default {
         },
         {
           alt: 'Foto di gruppo in un cortile piastrellato, con alcune persone che reggono un collage di carta disegnato a mano',
-          text: 'Nel 2026 sono stata selezionata insieme ad altri 24 giovani changemaker per la 3ª edizione dell’[Académie des Talents Méditerranéens](https://www.academie-des-talents-med.com/en) (ATM), con formazione online, a Marsiglia e a Tunisi. Il mio progetto con la cooperativa Maroc Nature Culture promuove il **turismo responsabile nel Marocco rurale** e forma mediatori culturali e guide turistiche della diaspora marocchina in Europa. Lo presento [nella puntata di un podcast](https://www.radiogrenouille.com/tous-les-episodes/atm-podcast-sustainable-tourism/), nel mio francese maccheronico.',
+          text: 'Nel 2026 sono stata selezionata insieme ad altri 24 giovani changemaker per la 3ª edizione dell’[Académie des Talents Méditerranéens](https://www.academie-des-talents-med.com/en) (ATM), con formazione online, a Marsiglia e a Tunisi. Il mio progetto con la cooperativa Maroc Nature Culture promuove il turismo responsabile nel Marocco rurale e forma mediatori culturali e guide turistiche della diaspora marocchina in Europa. Lo presento [nella puntata di un podcast](https://www.radiogrenouille.com/tous-les-episodes/atm-podcast-sustainable-tourism/), nel mio francese maccheronico.',
         },
       ],
     },
@@ -119,7 +119,7 @@ export default {
         {
           title: 'Revisione della letteratura accademica e della documentazione di progetto',
           imageCaption: 'Mappatura dei dispositivi edge per ricavare la distribuzione dei compiti e il workflow utente.',
-          short: 'Mappata la distribuzione dei compiti tra l’operatore e le celle robotiche, tenendo conto delle rispettive capacità e limiti rispetto ai processi da automatizzare (GMAW e WAAM).',
+          short: 'Mappata la distribuzione dei compiti tra l’operatore e le celle robotiche, tenendo conto delle rispettive capacità e limiti rispetto al processo da automatizzare (GMAW e WAAM).',
           paragraphs: [
             'Ho analizzato la documentazione del progetto COROB per mappare funzionalità e vincoli delle due celle al loro livello di maturità tecnologica (TRL) previsto. L’obiettivo era inquadrare il ruolo dei saldatori come futuri early adopter della tecnologia e individuare quali competenze servono per configurare, monitorare e ispezionare la qualità finale dei processi automatizzati, e quali funzionalità l’interfaccia dovrebbe integrare per facilitare il controllo di processo.',
             'Per massimizzare sicurezza ed efficienza, umani e robot condividono spazio di lavoro e obiettivo ma agiscono in sequenza: la pianificazione delle attività rientra nella collaborazione sequenziale ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisione delle pubblicazioni recenti più rilevanti ha evidenziato la mancanza di studi che considerino i **fattori umani** e le **dimensioni psicologiche dell’esperienza utente (UX)** nello sviluppo delle HMI e nella progettazione dell’architettura di sistemi human-in-the-loop.',

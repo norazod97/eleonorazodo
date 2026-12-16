@@ -44,7 +44,7 @@ export default {
       {
         place: 'Wien, Österreich',
         when: 'Ein 2. Erasmus mit 24, gleich über der Grenze…',
-        text: 'Ich erhielt ein Stipendium für ein Semester an der **TU Wien**. Nach einer kurzen Pause als **Praktikantin** bei einer italienischen Digitalagentur kehrte ich in diese schöne Hauptstadt zurück, um eine **Forschungsarbeit über Mensch-Roboter-Kollaboration** zu schreiben.',
+        text: 'Ich erhielt ein Stipendium für ein Semester an der **TU Wien**. Nach einer kurzen Pause als **Praktikantin** bei einer italienischen Digitalagentur kehrte ich in diese schöne Hauptstadt zurück, um eine **Forschungsarbeit über Mensch-Roboter-Kollaboration** am Austrian Institute of Technology zu schreiben.',
         image: { alt: 'Die bunte Fassade des Hundertwasserhauses in Wien' },
       },
       {

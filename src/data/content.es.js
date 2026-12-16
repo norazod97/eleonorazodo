@@ -44,7 +44,7 @@ export default {
       {
         place: 'Viena, Austria',
         when: 'Un 2.º Erasmus a los 24, justo al otro lado de la frontera…',
-        text: 'Gané una beca para estudiar un semestre en la **TU Wien** y luego – tras una breve pausa como **becaria** en una agencia digital italiana – volví a esta preciosa capital para escribir una **tesis de investigación sobre colaboración humano-robot**.',
+        text: 'Gané una beca para estudiar un semestre en la **TU Wien** y luego – tras una breve pausa como **becaria** en una agencia digital italiana – volví a esta preciosa capital para escribir una **tesis de investigación sobre colaboración humano-robot** en el Instituto Austriaco de Tecnología.',
         image: { alt: 'La colorida fachada de la Hundertwasserhaus de Viena' },
       },
       {

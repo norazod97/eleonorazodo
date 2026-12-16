@@ -44,7 +44,7 @@ export default {
       {
         place: 'Wenen, Oostenrijk',
         when: 'Een 2e Erasmus op mijn 24e, net over de grens…',
-        text: 'Ik won een beurs om een semester aan de **TU Wien** te studeren, en daarna – na een korte pauze als **stagiair** bij een Italiaans digitaal bureau – keerde ik terug naar deze prachtige hoofdstad om een **onderzoeksscriptie over mens-robotsamenwerking** te schrijven.',
+        text: 'Ik won een beurs om een semester aan de **TU Wien** te studeren, en daarna – na een korte pauze als **stagiair** bij een Italiaans digitaal bureau – keerde ik terug naar deze prachtige hoofdstad om een **onderzoeksscriptie over mens-robotsamenwerking** bij het Oostenrijkse Instituut voor Technologie te schrijven.',
         image: { alt: 'De kleurrijke gevel van het Hundertwasserhaus in Wenen' },
       },
       {

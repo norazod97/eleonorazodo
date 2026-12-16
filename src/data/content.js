@@ -75,7 +75,7 @@ export const story = {
     {
       place: 'Vienna, Austria',
       when: 'A 2nd Erasmus at 24, right across the border…',
-      text: 'I won a scholarship to study at **TU Wien** for one semester, then – after a short break working as an **intern** for an Italian digital agency – I returned to this beautiful capital to write a **research thesis on Human-Robot Collaboration**.',
+      text: 'I won a scholarship to study at **TU Wien** for one semester, then – after a short break working as an **intern** for an Italian digital agency – I returned to this beautiful capital to write a **research thesis on Human-Robot Collaboration** at the Austrian Institute of Technology.',
       image: {
         src: 'images/story-vienna.jpg',
         alt: 'The colourful façade of the Hundertwasserhaus in Vienna',

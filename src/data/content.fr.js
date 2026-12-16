@@ -45,7 +45,7 @@ export default {
       {
         place: 'Vienne, Autriche',
         when: 'Un 2e Erasmus à 24 ans, juste de l’autre côté de la frontière…',
-        text: 'J’ai obtenu une bourse pour étudier un semestre à la **TU Wien**, puis – après une courte pause comme **stagiaire** dans une agence digitale italienne – je suis revenue dans cette belle capitale pour écrire un **mémoire de recherche sur la collaboration humain-robot**.',
+        text: 'J’ai obtenu une bourse pour étudier un semestre à la **TU Wien**, puis – après une courte pause comme **stagiaire** dans une agence digitale italienne – je suis revenue dans cette belle capitale pour écrire un **mémoire de recherche sur la collaboration humain-robot** à l’Institut autrichien de technologie.',
         image: { alt: 'La façade colorée de la Hundertwasserhaus à Vienne' },
       },
       {
