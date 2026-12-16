@@ -118,9 +118,9 @@ export default {
       ],
       process: [
         {
-          title: 'Revue de la littérature scientifique et de la documentation des procédés',
+          title: 'Base de connaissances',
           imageCaption: 'Cartographie des dispositifs edge pour en déduire la répartition des tâches et le workflow utilisateur.',
-          short: 'Cartographie de la répartition des tâches entre l’opérateur et les cellules robotiques, en tenant compte de leurs compétences et limites respectives au regard du procédé à automatiser (GMAW et WAAM).',
+          short: 'Revue de publications scientifiques et de la documentation technique du consortium COROB.',
           paragraphs: [
             'J’ai étudié la documentation du projet COROB pour cartographier les fonctionnalités et les contraintes des deux cellules à leur niveau de maturité technologique (TRL) visé. L’objectif était de cerner le rôle des soudeurs en tant que futurs early adopters de la technologie et d’identifier les compétences nécessaires pour configurer, surveiller et contrôler la qualité finale des procédés automatisés, ainsi que les fonctionnalités que l’interface devrait intégrer pour faciliter le contrôle des procédés.',
             'Pour maximiser la sécurité et l’efficacité, humains et robots partagent l’espace de travail et l’objectif mais agissent de manière séquentielle : l’ordonnancement relève de la collaboration séquentielle ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Une revue de publications récentes pertinentes a révélé un manque d’études prenant en compte les **facteurs humains** et les **dimensions psychologiques de l’expérience utilisateur (UX)** lors du développement des IHM et de la conception de l’architecture de systèmes human-in-the-loop.',
@@ -187,7 +187,7 @@ export default {
         },
         {
           title: 'Focus groups',
-          short: 'Ateliers de design fiction avec des experts du domaine pour réfléchir de manière critique à la future adoption des robots et du système HITL associé.',
+          short: 'Ateliers de design fiction avec des experts du domaine pour réfléchir de manière critique à la future adoption des robots dans de nouveaux environnements.',
           paragraphs: [
             'Les tentatives de visiter sur place des entreprises de soudage et des écoles locales n’ont pas abouti ; nous avons donc organisé **deux focus groups en ligne fondés sur des scénarios** :\n- **Parties prenantes de COROB** (30 min) : un ingénieur senior en automatisation, deux chercheurs en digitalisation et commande robotique, un architecte de données IIoT et un ingénieur logiciel spécialisé en anthropologie.\n- **Experts externes** (75 min), recrutés via mon réseau professionnel : un consultant en transformation numérique dans la métallurgie et ancien soudeur, un consultant UX/UI titulaire d’un doctorat en HRI et un chercheur senior en HRI.',
             'Les participants ont parcouru des sondes de flux de travail de chaque cellule et quatre personas fictifs, d’un soudeur senior avec 30 ans d’expérience à un jeune ingénieur en robotique, et ont discuté des moments où les opérateurs se sentiraient maîtres ou dépossédés du contrôle.',

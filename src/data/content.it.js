@@ -117,9 +117,9 @@ export default {
       ],
       process: [
         {
-          title: 'Revisione della letteratura accademica e della documentazione di progetto',
+          title: 'Knowledge base',
           imageCaption: 'Mappatura dei dispositivi edge per ricavare la distribuzione dei compiti e il workflow utente.',
-          short: 'Mappata la distribuzione dei compiti tra l’operatore e le celle robotiche, tenendo conto delle rispettive capacità e limiti rispetto al processo da automatizzare (GMAW e WAAM).',
+          short: 'Revisione di pubblicazioni scientifiche e della documentazione tecnica del consorzio COROB.',
           paragraphs: [
             'Ho analizzato la documentazione del progetto COROB per mappare funzionalità e vincoli delle due celle al loro livello di maturità tecnologica (TRL) previsto. L’obiettivo era inquadrare il ruolo dei saldatori come futuri early adopter della tecnologia e individuare quali competenze servono per configurare, monitorare e ispezionare la qualità finale dei processi automatizzati, e quali funzionalità l’interfaccia dovrebbe integrare per facilitare il controllo di processo.',
             'Per massimizzare sicurezza ed efficienza, umani e robot condividono spazio di lavoro e obiettivo ma agiscono in sequenza: la pianificazione delle attività rientra nella collaborazione sequenziale ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisione delle pubblicazioni recenti più rilevanti ha evidenziato la mancanza di studi che considerino i **fattori umani** e le **dimensioni psicologiche dell’esperienza utente (UX)** nello sviluppo delle HMI e nella progettazione dell’architettura di sistemi human-in-the-loop.',
@@ -186,7 +186,7 @@ export default {
         },
         {
           title: 'Focus group',
-          short: 'Design fiction workshop con esperti del settore per riflettere in modo critico sulla futura adozione dei robot e del relativo HITL system.',
+          short: 'Design fiction workshop con esperti del settore per riflettere in modo critico sulla futura adozione dei robot in nuovi ambienti.',
           paragraphs: [
             'I tentativi di visitare di persona aziende di saldatura e scuole locali non hanno avuto successo, quindi abbiamo organizzato **due focus group online basati su scenari**:\n- **Stakeholder di COROB** (30 min): un ingegnere senior dell’automazione, due ricercatori in digitalizzazione e controllo robotico, un architetto dei dati IIoT e un ingegnere del software con competenze in antropologia.\n- **Esperti esterni** (75 min), reclutati tramite la mia rete professionale: un consulente per la trasformazione digitale nel settore metalmeccanico ed ex saldatore, un consulente UX/UI con dottorato in HRI e un ricercatore senior in HRI.',
             'I partecipanti hanno ripercorso i workflow probe di ciascuna cella e quattro personas immaginarie, da un saldatore senior con 30 anni di esperienza a un giovane ingegnere robotico, discutendo di quando gli operatori si sentirebbero o meno al comando.',

@@ -117,9 +117,9 @@ export default {
       ],
       process: [
         {
-          title: 'Review van de wetenschappelijke literatuur en van de procesdocumentatie',
+          title: 'Kennisbasis',
           imageCaption: 'In kaart brengen van de edge-apparaten om de taakverdeling en de gebruikersworkflow af te leiden.',
-          short: 'De taakverdeling tussen de operator en de robotcellen in kaart gebracht, rekening houdend met hun respectieve vaardigheden en beperkingen ten opzichte van het te automatiseren proces (GMAW en WAAM).',
+          short: 'Review van wetenschappelijke publicaties en technische documentatie van het COROB-consortium.',
           paragraphs: [
             'Ik bestudeerde de projectdocumentatie van COROB om de functies en beperkingen van de twee cellen in kaart te brengen op hun beoogde Technology Readiness Level (TRL). Het doel was de rol van lassers als toekomstige early adopters van de technologie te schetsen en vast te stellen welke vaardigheden nodig zijn om de geautomatiseerde processen te configureren, te bewaken en de eindkwaliteit te inspecteren, en welke functies de interface moet bevatten om de procesbesturing te vergemakkelijken.',
             'Om veiligheid en efficiëntie te maximaliseren, delen mens en robot werkruimte en doel, maar handelen na elkaar: de taakplanning valt onder sequentiële samenwerking ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Een review van recente relevante publicaties liet zien dat er weinig studies zijn die bij de ontwikkeling van HMI’s en het ontwerp van de architectuur van human-in-the-loop-systemen rekening houden met **human factors** en de **psychologische dimensies van gebruikerservaring (UX)**.',
@@ -186,7 +186,7 @@ export default {
         },
         {
           title: 'Focusgroepen',
-          short: 'Design-fictionworkshops met experts uit de sector om kritisch na te denken over de toekomstige adoptie van de robots en het bijbehorende HITL-systeem.',
+          short: 'Design-fictionworkshops met experts uit de sector om kritisch na te denken over de toekomstige adoptie van de robots in nieuwe omgevingen.',
           paragraphs: [
             'Pogingen om lokale lasbedrijven en lasopleidingen fysiek te bezoeken waren niet succesvol, dus organiseerden we **twee online, scenariogebaseerde focusgroepen**:\n- **COROB-stakeholders** (30 min): een senior automatiseringsingenieur, twee onderzoekers in digitalisering en robotbesturing, een IIoT-data-architect en een software-engineer met expertise in antropologie.\n- **Externe experts** (75 min), geworven via mijn professionele netwerk: een consultant digitale transformatie in de metaalsector en voormalig lasser, een UX/UI-consultant met een promotie in HRI en een senior HRI-wetenschapper.',
             'Deelnemers doorliepen workflowprobes van elke cel en vier fictieve persona’s, van een senior lasser met 30 jaar ervaring tot een junior robotica-ingenieur, en bespraken wanneer operators zich wel of niet in controle zouden voelen.',

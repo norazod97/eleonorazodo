@@ -210,11 +210,11 @@ export const projects = [
     ],
     process: [
       {
-        title: 'Review of academic literature and of process documentation',
+        title: 'Knowledge base',
         image: 'images/corob-workflow.jpg',
         imageCaption: 'Mapping of edge devices to derive task allocation and user workflow.',
         nda: true,
-        short: 'Mapped the task allocation between the human operator and the robotic cells, taking into account their respective skills and limitations relative to the process to automate (GMAW and WAAM).',
+        short: 'Review of scientific publications and technical documentation of the COROB consortium.',
         paragraphs: [
           'I reviewed the COROB project documentation to map the functionalities and constraints of the two cells at their projected Technology Readiness Level (TRL). The goal was to frame the role of welders as future early adopters of the technology and identify which skills are necessary to configure, monitor and inspect the final quality of the automated processes and which features the interface should integrate to facilitate process control.',
           'To maximize safety and efficiency, humans and robots share the workspace and goal but act sequentially: the scheduling falls under sequential collaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). A review of recent relevant publications revealed a lack of studies that consider **human factors** and the **psychological dimensions of user experience (UX)** when developing HMIs and designing the architecture of human-in-the-loop systems.',
@@ -286,7 +286,7 @@ export const projects = [
         title: 'Focus groups',
         image: 'images/corob-focus-group.jpg',
         nda: 'privacy',
-        short: 'Design fiction workshops with domain experts to reflect critically on the future adoption of the robots and the related HITL system.',
+        short: 'Design fiction workshops with domain experts to reflect critically on the future adoption of the robots in new environments.',
         paragraphs: [
           'Attempts to physically visit local welding companies and schools were not successful, so we organized **two online, scenario-based focus groups**:\n- **COROB stakeholders** (30 min): a senior automation engineer, two researchers in digitalisation and robotic control, an IIoT data architect and a software engineer with expertise in anthropology.\n- **External experts** (75 min), recruited via my professional network: a digital transformation consultant in metalworking and former welder, a UX/UI consultant with a PhD in HRI, and a senior HRI scientist.',
           'Participants walked through workflow probes of each cell and four fictional personas, from a senior welder with 30 years of experience to a junior robotics engineer, and discussed where operators would feel in or out of control.',

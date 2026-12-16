@@ -117,9 +117,9 @@ export default {
       ],
       process: [
         {
-          title: 'Revisión de la literatura académica y de la documentación del proceso',
+          title: 'Base de conocimiento',
           imageCaption: 'Mapa de los dispositivos edge para derivar el reparto de tareas y el flujo de trabajo del usuario.',
-          short: 'Mapa del reparto de tareas entre el operario y las células robóticas, teniendo en cuenta sus respectivas capacidades y limitaciones en relación con el proceso a automatizar (GMAW y WAAM).',
+          short: 'Revisión de publicaciones científicas y de la documentación técnica del consorcio COROB.',
           paragraphs: [
             'Revisé la documentación del proyecto COROB para mapear las funciones y limitaciones de las dos células en su nivel de madurez tecnológica (TRL) previsto. El objetivo era definir el papel de los soldadores como futuros usuarios pioneros de la tecnología e identificar qué competencias son necesarias para configurar, supervisar e inspeccionar la calidad final de los procesos automatizados, y qué funciones debería integrar la interfaz para facilitar el control del proceso.',
             'Para maximizar la seguridad y la eficiencia, humanos y robots comparten espacio de trabajo y objetivo, pero actúan de forma secuencial: la programación de tareas corresponde a una colaboración secuencial ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisión de publicaciones recientes relevantes reveló la falta de estudios que tengan en cuenta los **factores humanos** y las **dimensiones psicológicas de la experiencia de usuario (UX)** al desarrollar HMI y diseñar la arquitectura de sistemas human-in-the-loop.',
@@ -186,7 +186,7 @@ export default {
         },
         {
           title: 'Grupos focales',
-          short: 'Talleres de design fiction con expertos del sector para reflexionar de forma crítica sobre la futura adopción de los robots y del sistema HITL correspondiente.',
+          short: 'Talleres de design fiction con expertos del sector para reflexionar de forma crítica sobre la futura adopción de los robots en nuevos entornos.',
           paragraphs: [
             'Los intentos de visitar en persona empresas de soldadura y escuelas locales no tuvieron éxito, así que organizamos **dos grupos focales online basados en escenarios**:\n- **Participantes de COROB** (30 min): un ingeniero sénior de automatización, dos investigadores en digitalización y control robótico, un arquitecto de datos IIoT y un ingeniero de software con experiencia en antropología.\n- **Expertos externos** (75 min), reclutados a través de mi red profesional: un consultor de transformación digital en el sector del metal y antiguo soldador, un consultor UX/UI con doctorado en HRI y un científico sénior en HRI.',
             'Los participantes recorrieron sondas del flujo de trabajo de cada célula y cuatro personas ficticias, desde un soldador sénior con 30 años de experiencia hasta un joven ingeniero de robótica, y debatieron en qué momentos los operarios sentirían o no que tienen el control.',
