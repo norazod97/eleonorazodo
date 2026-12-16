@@ -302,6 +302,7 @@ export const projects = [
       },
       {
         title: 'Data analysis and synthesis via the METUX framework',
+        imageCaption: 'Me & my poster at NordiCHI ’26.',
         image: 'images/corob-nordichi-poster.jpg',
         imageMaxWidth: 300,
         imageAlt: 'Eleonora Zodo next to her poster at NordiCHI ’26',

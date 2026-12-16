@@ -203,6 +203,7 @@ export default {
         },
         {
           title: 'Analyse des données et synthèse avec le cadre METUX',
+          imageCaption: 'Moi et mon poster à NordiCHI ’26.',
           link: { label: 'Voir le poster de conférence' },
           short: 'J’ai analysé les données recueillies à chaque phase pour anticiper la façon dont l’adoption initiale des robots dans une interaction orientée tâche affecte l’autonomie et la compétence perçues par les utilisateurs (via la matrice METUX).',
           paragraphs: [

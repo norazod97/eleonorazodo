@@ -202,6 +202,7 @@ export default {
         },
         {
           title: 'Datenanalyse und Synthese mit dem METUX-Modell',
+          imageCaption: 'Ich und mein Poster auf der NordiCHI ’26.',
           link: { label: 'Zum Konferenzposter' },
           short: 'Ich wertete die in jeder Phase erhobenen Daten aus, um abzuschätzen, wie die anfängliche Einführung der Roboter in einer aufgabenorientierten Interaktion die wahrgenommene Autonomie und Kompetenz der Nutzer beeinflusst (mithilfe der METUX-Matrix).',
           paragraphs: [

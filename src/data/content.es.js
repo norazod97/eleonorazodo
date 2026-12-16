@@ -202,6 +202,7 @@ export default {
         },
         {
           title: 'Análisis de datos y síntesis con el marco METUX',
+          imageCaption: 'Mi póster y yo en NordiCHI ’26.',
           link: { label: 'Ver el póster de congreso' },
           short: 'Analicé los datos recogidos en cada fase para anticipar cómo la adopción inicial de los robots en una interacción orientada a la tarea afecta a la autonomía y la competencia percibidas por los usuarios (mediante la matriz METUX).',
           paragraphs: [

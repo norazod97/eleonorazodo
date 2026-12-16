@@ -202,6 +202,7 @@ export default {
         },
         {
           title: 'Analisi dei dati e sintesi con il framework METUX',
+          imageCaption: 'Io e il mio poster a NordiCHI ’26.',
           link: { label: 'Guarda il poster della conferenza' },
           short: 'Ho analizzato i dati raccolti in ogni fase per ipotizzare come l’adozione iniziale dei robot in un’interazione orientata al compito influisca su autonomia e competenza percepite dagli utenti (tramite la matrice METUX).',
           paragraphs: [

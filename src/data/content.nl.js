@@ -202,6 +202,7 @@ export default {
         },
         {
           title: 'Data-analyse en synthese met het METUX-raamwerk',
+          imageCaption: 'Ik en mijn poster op NordiCHI ’26.',
           link: { label: 'Bekijk de congresposter' },
           short: 'Ik analyseerde de data uit elke fase om te verkennen hoe de eerste invoering van de robots in een taakgerichte interactie de ervaren autonomie en competentie van gebruikers beïnvloedt (via de METUX-matrix).',
           paragraphs: [
