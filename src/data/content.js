@@ -362,7 +362,7 @@ export const projects = [
       'I took part in the contextual inquiry with end users.',
       'I helped model the new human–robot task scenario.',
       'I drew the digital sketches of the four interaction concepts.',
-      'I contributed to the VR user study and data analysis.',
+      'I conducted the VR user study and the related data analysis.',
     ],
     outcomes: [
       'A task allocation model based on the original practice and compatible with the operating environment of workers on the shop floor.',

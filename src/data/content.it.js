@@ -242,7 +242,7 @@ export default {
         'Ho partecipato alla contextual inquiry con gli utenti finali.',
         'Ho contribuito a modellare il nuovo scenario di attività umano-robot.',
         'Ho disegnato gli schizzi digitali dei quattro concept di interazione.',
-        'Ho contribuito allo studio con utenti in VR e all’analisi dei dati.',
+        'Ho condotto lo studio con utenti in VR e la relativa analisi dei dati.',
       ],
       outcomes: [
         'Un modello di allocazione dei compiti basato sulla pratica originale e compatibile con l’ambiente operativo degli operai in reparto.',

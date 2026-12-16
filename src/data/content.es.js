@@ -242,7 +242,7 @@ export default {
         'Participé en la investigación contextual con usuarios finales.',
         'Ayudé a modelar el nuevo escenario de tarea humano-robot.',
         'Dibujé los bocetos digitales de los cuatro conceptos de interacción.',
-        'Contribuí al estudio con usuarios en RV y al análisis de datos.',
+        'Realicé el estudio con usuarios en RV y el análisis de datos correspondiente.',
       ],
       outcomes: [
         'Un modelo de asignación de tareas basado en la práctica original y compatible con el entorno de trabajo de los trabajadores en planta.',

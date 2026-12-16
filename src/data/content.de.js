@@ -242,7 +242,7 @@ export default {
         'Ich wirkte an der Contextual Inquiry mit Endnutzern mit.',
         'Ich arbeitete beim Modellieren des neuen Mensch-Roboter-Aufgabenszenarios mit.',
         'Ich zeichnete die digitalen Skizzen der vier Interaktionskonzepte.',
-        'Ich arbeitete an der VR-Nutzerstudie und der Datenauswertung mit.',
+        'Ich führte die VR-Nutzerstudie und die zugehörige Datenauswertung durch.',
       ],
       outcomes: [
         'Ein Modell der Aufgabenverteilung, das auf der ursprünglichen Arbeitspraxis basiert und mit der Arbeitsumgebung der Beschäftigten in der Fertigung vereinbar ist.',

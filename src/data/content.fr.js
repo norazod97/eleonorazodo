@@ -243,7 +243,7 @@ export default {
         'J’ai participé à l’enquête contextuelle avec les utilisateurs finaux.',
         'J’ai contribué à modéliser le nouveau scénario de tâche humain-robot.',
         'J’ai dessiné les esquisses numériques des quatre concepts d’interaction.',
-        'J’ai contribué à l’étude utilisateur en RV et à l’analyse des données.',
+        'J’ai mené l’étude utilisateur en RV et l’analyse des données correspondante.',
       ],
       outcomes: [
         'Un modèle de répartition des tâches fondé sur la pratique d’origine et compatible avec l’environnement de travail des ouvriers en atelier.',

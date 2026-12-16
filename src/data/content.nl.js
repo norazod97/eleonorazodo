@@ -242,7 +242,7 @@ export default {
         'Ik nam deel aan het contextueel onderzoek met eindgebruikers.',
         'Ik hielp het nieuwe mens-robottaakscenario te modelleren.',
         'Ik tekende de digitale schetsen van de vier interactieconcepten.',
-        'Ik droeg bij aan de VR-gebruikersstudie en de data-analyse.',
+        'Ik voerde de VR-gebruikersstudie en de bijbehorende data-analyse uit.',
       ],
       outcomes: [
         'Een taakverdelingsmodel gebaseerd op de oorspronkelijke werkwijze en afgestemd op de werkomgeving van werknemers op de werkvloer.',
