@@ -93,7 +93,7 @@ export default function ProjectDetail() {
           </Stack>
           <Stack direction="row" spacing={1} alignItems="center" sx={{ mt: 3, opacity: 0.9 }}>
             <PlaceOutlinedIcon fontSize="small" />
-            <Typography>
+            <Typography sx={{ maxWidth: 'none' }}>
               {p.organisationUrl ? (
                 <Link href={p.organisationUrl} target="_blank" rel="noopener" color="inherit" sx={{ textDecorationColor: 'rgba(255,255,255,0.6)' }}>
                   {p.organisation}

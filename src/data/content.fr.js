@@ -113,8 +113,8 @@ export default {
       ],
       background: [
         { label: 'Contexte', text: '[COROB](https://corob-project.eu/), un projet européen Horizon Europe qui développe deux cellules multi-robots pilotées par l’IA : le soudage à l’arc sans gabarit (GMAW) et la réparation d’outils par fabrication additive arc-fil (WAAM). Au sein du consortium, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) a piloté la conception et l’évaluation UX centrées sur l’humain de la plateforme numérique COROB.' },
-        { label: 'Périmètre du projet', text: 'Explorer comment l’adoption des robots va transformer les pratiques de travail manuel des opérateurs, et comment des interfaces conçues avec intention peuvent soutenir leurs besoins psychologiques fondamentaux.' },
-        { label: 'Méthode', text: 'Étude de cas de conception ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) à méthodes mixtes, analysée de manière inductive et déductive à travers le cadre METUX ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).' },
+        { label: 'Périmètre du projet', text: 'Explorer comment l’adoption des robots va transformer les pratiques de travail manuel des opérateurs, et comment l’interface humain-machine devrait être conçue pour soutenir leurs besoins psychologiques fondamentaux.' },
+        { label: 'Méthode', text: 'Étude de cas de conception ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) avec des méthodes de recherche qualitatives et quantitatives. Les données recueillies ont été analysées de manière inductive et déductive à travers le prisme du cadre METUX ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) pour anticiper la façon dont l’adoption des robots affectera le sentiment d’autonomie et de compétence des opérateurs.' },
       ],
       process: [
         {

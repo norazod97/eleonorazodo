@@ -201,11 +201,11 @@ export const projects = [
       },
       {
         label: 'Project scope',
-        text: 'Explore how the adoption of the robots will reshape operators’ manual work practices, and how intentionally designed interfaces can support their basic psychological needs.',
+        text: 'Explore how the adoption of the robots will reshape operators’ manual work practices, and how the human-machine interface should be designed to support their basic psychological needs.',
       },
       {
         label: 'Method',
-        text: 'Design Case Study ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) with mixed methods, analysed inductively and deductively through the METUX framework ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).',
+        text: 'Design case study ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) using qualitative and quantitative research methods. The collected data were analysed inductively and deductively through the lens of the METUX framework ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) to speculate on how the adoption of the robots will affect operators’ sense of autonomy and competence.',
       },
     ],
     process: [

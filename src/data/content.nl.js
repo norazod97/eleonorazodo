@@ -112,8 +112,8 @@ export default {
       ],
       background: [
         { label: 'Context', text: '[COROB](https://corob-project.eu/), een EU Horizon Europe-project dat twee AI-gestuurde cellen met meerdere robots ontwikkelt: mallenvrij booglassen (GMAW) en gereedschapsreparatie via wire arc additive manufacturing (WAAM). Binnen het consortium leidde de [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) het mensgerichte UX-ontwerp en de evaluatie van het digitale COROB-platform.' },
-        { label: 'Projectscope', text: 'Onderzoeken hoe de invoering van de robots de handmatige werkpraktijk van operators zal veranderen, en hoe bewust ontworpen interfaces hun psychologische basisbehoeften kunnen ondersteunen.' },
-        { label: 'Methode', text: 'Ontwerpgerichte casestudy ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) met gemengde methoden, inductief en deductief geanalyseerd via het METUX-raamwerk ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).' },
+        { label: 'Projectscope', text: 'Onderzoeken hoe de invoering van de robots de handmatige werkpraktijk van operators zal veranderen, en hoe de mens-machine-interface ontworpen moet worden om hun psychologische basisbehoeften te ondersteunen.' },
+        { label: 'Methode', text: 'Ontwerpgerichte casestudy ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) met kwalitatieve en kwantitatieve onderzoeksmethoden. De verzamelde data zijn inductief en deductief geanalyseerd door de lens van het METUX-raamwerk ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) om te verkennen hoe de invoering van de robots het gevoel van autonomie en competentie van operators zal beïnvloeden.' },
       ],
       process: [
         {
