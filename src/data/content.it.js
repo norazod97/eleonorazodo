@@ -25,7 +25,7 @@ export default {
     path: [
       {
         place: 'Milano, Italia',
-        when: 'In una sera di fine estate del ’97…',
+        when: 'In una sera di tarda estate del ’97…',
         text: 'Nata e cresciuta a Milano — ma nessuno mi ha insegnato a essere una **fashion victim**.',
         image: { alt: 'La cupola di vetro della Galleria Vittorio Emanuele II a Milano, vista dal basso' },
       },
