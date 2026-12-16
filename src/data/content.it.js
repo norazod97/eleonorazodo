@@ -74,6 +74,7 @@ export default {
         {
           alt: 'Amici sorridenti attorno a una tavola apparecchiata per una cena italiana, sotto bandierine tricolori',
           text: 'Faccio parte della community [Donatues](https://donatues.com/): ogni tanto mi piace organizzare una **cena italiana** per studenti **neurodivergenti** nel campus universitario.',
+          note: 'Volti sfocati su richiesta di alcune delle persone ritratte.',
         },
         {
           alt: 'Foto di gruppo in un cortile piastrellato, con alcune persone che reggono un collage di carta disegnato a mano',
@@ -239,7 +240,7 @@ export default {
       problem:
         'Ispezionare la qualità e lucidare la superficie dei lavabi in ceramica per correggere i difetti è un compito manuale fisicamente faticoso che richiede una conoscenza tacita sviluppata in anni di pratica. Alcune PMI austriache volevano semi-automatizzarlo con un robot tenendo gli operatori esperti a guida del processo.\nIn che modo lavoratori e robot possono eseguire il compito manuale in modo collaborativo, sicuro ed efficiente, e che risulti naturale?',
       roleDetail: [
-        'Ho partecipato alla contextual inquiry con gli utenti finali.',
+        'Ho partecipato alla contextual inquiry presso [Lottmann](https://www.helopal.com/unternehmen/).',
         'Ho contribuito a modellare il nuovo scenario di attività umano-robot.',
         'Ho disegnato gli schizzi digitali dei quattro concept di interazione.',
         'Ho condotto lo studio con utenti in VR e la relativa analisi dei dati.',

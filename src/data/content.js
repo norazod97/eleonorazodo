@@ -129,6 +129,7 @@ export const story = {
         image: 'images/fact-donatues.jpg',
         alt: 'Friends smiling around a table set for an Italian dinner, with Italian flag bunting overhead',
         text: 'I am part of the [Donatues](https://donatues.com/) community: from time to time I like to host an **Italian dinner** for **neurodivergent** students on TU/e campus.',
+        note: 'Faces blurred at the request of some of the people portrayed.',
       },
       {
         image: 'images/fact-atm.jpg',
@@ -359,7 +360,7 @@ export const projects = [
     problem:
       'Inspecting the quality and polishing the surface of ceramic washbasins to correct defects is a physically straining manual task that requires tacit knowledge developed over years of practice. Austrian SMEs wanted to semi-automate it with a robot while keeping expert operators in the loop.\nIn which way can workers and robots collaboratively execute the manual task in a safe and efficient way that feels natural?',
     roleDetail: [
-      'I took part in the contextual inquiry with end users.',
+      'I took part in the contextual inquiry at [Lottmann](https://www.helopal.com/unternehmen/).',
       'I helped model the new human–robot task scenario.',
       'I drew the digital sketches of the four interaction concepts.',
       'I conducted the VR user study and the related data analysis.',

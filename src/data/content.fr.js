@@ -75,6 +75,7 @@ export default {
         {
           alt: 'Des amis souriants autour d’une table dressée pour un dîner italien, sous des fanions aux couleurs de l’Italie',
           text: 'Je fais partie de la communauté [Donatues](https://donatues.com/) : de temps en temps, j’aime organiser un **dîner italien** pour des étudiants **neurodivergents** sur le campus de la TU/e.',
+          note: 'Visages floutés à la demande de certaines des personnes photographiées.',
         },
         {
           alt: 'Photo de groupe dans une cour carrelée, plusieurs personnes tenant un collage en papier dessiné à la main',
@@ -240,7 +241,7 @@ export default {
       problem:
         'Inspecter la qualité et polir la surface de lavabos en céramique pour corriger les défauts est une tâche manuelle physiquement éprouvante qui exige un savoir tacite développé au fil d’années de pratique. Des PME autrichiennes voulaient la semi-automatiser avec un robot tout en gardant les opérateurs experts dans la boucle.\nDe quelle manière ouvriers et robots peuvent-ils exécuter la tâche manuelle ensemble de façon sûre et efficace, et qui paraisse naturelle ?',
       roleDetail: [
-        'J’ai participé à l’enquête contextuelle avec les utilisateurs finaux.',
+        'J’ai participé à l’enquête contextuelle chez [Lottmann](https://www.helopal.com/unternehmen/).',
         'J’ai contribué à modéliser le nouveau scénario de tâche humain-robot.',
         'J’ai dessiné les esquisses numériques des quatre concepts d’interaction.',
         'J’ai mené l’étude utilisateur en RV et l’analyse des données correspondante.',

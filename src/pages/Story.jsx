@@ -38,6 +38,12 @@ function GalleryCard({ item }) {
       <Box component="img" src={item.image} alt={item.alt} loading="lazy" sx={{ width: '100%', height: 'auto', display: 'block' }} />
       <Typography component="figcaption" color="text.secondary" sx={{ p: 2.5, lineHeight: 1.65 }}>
         <Rich text={item.text} />
+        {item.note && (
+          // Small print under the caption, e.g. why faces are blurred
+          <Typography component="span" variant="caption" sx={{ display: 'block', mt: 1, fontStyle: 'italic' }}>
+            {item.note}
+          </Typography>
+        )}
       </Typography>
     </Box>
   );

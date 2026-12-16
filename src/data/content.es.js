@@ -74,6 +74,7 @@ export default {
         {
           alt: 'Amigos sonriendo alrededor de una mesa preparada para una cena italiana, bajo banderines con los colores de Italia',
           text: 'Formo parte de la comunidad [Donatues](https://donatues.com/): de vez en cuando me gusta organizar una **cena italiana** para estudiantes **neurodivergentes** en el campus de la TU/e.',
+          note: 'Rostros difuminados a petición de algunas de las personas retratadas.',
         },
         {
           alt: 'Foto de grupo en un patio de azulejos, con varias personas sosteniendo un collage de papel dibujado a mano',
@@ -239,7 +240,7 @@ export default {
       problem:
         'Inspeccionar la calidad y pulir la superficie de lavabos de cerámica para corregir defectos es una tarea manual físicamente exigente que requiere un conocimiento tácito desarrollado a lo largo de años de práctica. Unas pymes austriacas querían semiautomatizarla con un robot sin dejar de implicar a los operarios expertos.\n¿De qué manera pueden trabajadores y robots ejecutar la tarea manual de forma colaborativa, segura y eficiente, y que resulte natural?',
       roleDetail: [
-        'Participé en la investigación contextual con usuarios finales.',
+        'Participé en la investigación contextual en [Lottmann](https://www.helopal.com/unternehmen/).',
         'Ayudé a modelar el nuevo escenario de tarea humano-robot.',
         'Dibujé los bocetos digitales de los cuatro conceptos de interacción.',
         'Realicé el estudio con usuarios en RV y el análisis de datos correspondiente.',

@@ -74,6 +74,7 @@ export default {
         {
           alt: 'Lächelnde Freunde an einem für ein italienisches Abendessen gedeckten Tisch, darüber Wimpel in den italienischen Farben',
           text: 'Ich bin Teil der [Donatues](https://donatues.com/)-Community: Ab und zu lade ich **neurodivergente** Studierende auf dem Campus der TU/e zu einem **italienischen Abendessen** ein.',
+          note: 'Gesichter auf Wunsch einiger abgebildeter Personen unkenntlich gemacht.',
         },
         {
           alt: 'Gruppenfoto in einem gefliesten Innenhof, einige halten eine handgezeichnete Papiercollage hoch',
@@ -239,7 +240,7 @@ export default {
       problem:
         'Die Qualitätsprüfung und das Polieren der Oberfläche keramischer Waschbecken zur Korrektur von Fehlern sind eine körperlich belastende manuelle Aufgabe, die implizites, über Jahre der Praxis entwickeltes Wissen erfordert. Österreichische KMU wollten sie mit einem Roboter teilautomatisieren und dabei erfahrene Bedienpersonen einbinden.\nAuf welche Weise können Beschäftigte und Roboter die manuelle Aufgabe gemeinsam so ausführen, dass sie sicher und effizient ist und sich natürlich anfühlt?',
       roleDetail: [
-        'Ich wirkte an der Contextual Inquiry mit Endnutzern mit.',
+        'Ich wirkte an der Contextual Inquiry bei [Lottmann](https://www.helopal.com/unternehmen/) mit.',
         'Ich arbeitete beim Modellieren des neuen Mensch-Roboter-Aufgabenszenarios mit.',
         'Ich zeichnete die digitalen Skizzen der vier Interaktionskonzepte.',
         'Ich führte die VR-Nutzerstudie und die zugehörige Datenauswertung durch.',

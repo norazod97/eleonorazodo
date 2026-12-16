@@ -74,6 +74,7 @@ export default {
         {
           alt: 'Lachende vrienden rond een tafel gedekt voor een Italiaans diner, onder vlaggetjes in de Italiaanse kleuren',
           text: 'Ik maak deel uit van de [Donatues](https://donatues.com/)-community: af en toe organiseer ik graag een **Italiaans diner** voor **neurodivergente** studenten op de TU/e-campus.',
+          note: 'Gezichten vervaagd op verzoek van enkele van de afgebeelde personen.',
         },
         {
           alt: 'Groepsfoto op een betegelde binnenplaats, waarbij enkele mensen een handgetekende papieren collage omhooghouden',
@@ -239,7 +240,7 @@ export default {
       problem:
         'De kwaliteit inspecteren en het oppervlak van keramische wastafels polijsten om defecten te corrigeren is een fysiek belastende handmatige taak die impliciete kennis vereist, ontwikkeld door jarenlange praktijk. Oostenrijkse mkb-bedrijven wilden deze met een robot semi-automatiseren en ervaren operators daarbij betrokken houden.\nOp welke manier kunnen werknemers en robots de handmatige taak samen uitvoeren, veilig en efficiënt en op een manier die natuurlijk aanvoelt?',
       roleDetail: [
-        'Ik nam deel aan het contextueel onderzoek met eindgebruikers.',
+        'Ik nam deel aan het contextueel onderzoek bij [Lottmann](https://www.helopal.com/unternehmen/).',
         'Ik hielp het nieuwe mens-robottaakscenario te modelleren.',
         'Ik tekende de digitale schetsen van de vier interactieconcepten.',
         'Ik voerde de VR-gebruikersstudie en de bijbehorende data-analyse uit.',
