@@ -225,7 +225,7 @@ export default {
       tags: ['Collaborazione umano-robot', 'Test con utenti in VR', 'Manifattura centrata sulla persona', 'Ricerca sugli utenti a metodi misti'],
       location: 'Vienna, Austria',
       summary:
-        'Una soluzione Human-in-the-Loop per semi-automatizzare l’ispezione di qualità e la lucidatura di lavabi in ceramica, progettata con e per gli operai e valutata in una simulazione in realtà virtuale.',
+        'Sviluppo di una soluzione Human-in-the-Loop per semi-automatizzare l’ispezione di qualità e la lucidatura di lavabi in ceramica, progettata con e per gli operai e valutata in una simulazione in realtà virtuale.',
       role: 'Ricercatrice junior in collaborazione uomo-robot',
       problem:
         'Ispezionare la qualità e lucidare la superficie dei lavabi in ceramica per correggere i difetti è un compito manuale fisicamente faticoso che richiede una conoscenza tacita sviluppata in anni di pratica. Alcune PMI austriache volevano semi-automatizzarlo con un robot tenendo gli operatori esperti a guida del processo.\nIn che modo lavoratori e robot possono eseguire il compito manuale in modo collaborativo, sicuro ed efficiente, e che risulti naturale?',
