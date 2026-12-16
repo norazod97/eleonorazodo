@@ -127,7 +127,7 @@ export default {
         },
         {
           title: 'Contextual inquiry',
-          short: 'Visita al [centro R&S di LORTEK](https://www.lortek.es/en): shadowing del personale nelle celle di saldatura ad arco e nel laboratorio per prove sui materiali.',
+          short: 'Visita al [centro R&S di LORTEK](https://www.lortek.es/en): shadowing del personale che lavora allo sviluppo delle celle di saldatura ad arco.',
           paragraphs: [
             'Nel [centro di R&S di LORTEK](https://www.lortek.es/en), il principale partner del progetto, ho affiancato il personale (shadowing) nelle celle di saldatura ad arco e nel laboratorio per prove sui materiali, osservando come l’ambiente fisico plasma la produzione e l’interazione con gli strumenti digitali. L’obiettivo era capire cosa comportasse la transizione da processi di produzione manuali ad automatizzati e fondare sulla ricerca sul campo la progettazione di un’interfaccia ricca di dati per le celle multi-robot. Ho condotto un’intervista semi-strutturata a un ex saldatore manuale che oggi lavora come tecnico di saldatura robotizzata, con la mediazione di un giovane ingegnere ricercatore che ha aiutato a tradurre dall’inglese allo spagnolo/euskera (e viceversa) quando necessario.',
             'La codifica aperta ha fatto emergere temi come il passaggio dal sapere artigiano tacito a un’indagine basata sui dati, il guadagno in sicurezza e produttività contro la perdita della maestria artigianale, l’ostacolo di una preparazione dispendiosa in termini di tempo e di un’esecuzione rigida dell’assemblaggio, e la crescita delle competenze grazie al mentoring di esperti di automazione.',

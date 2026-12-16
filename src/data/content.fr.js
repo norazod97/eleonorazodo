@@ -128,7 +128,7 @@ export default {
         },
         {
           title: 'Enquête contextuelle',
-          short: 'Visite du [centre R&D de LORTEK](https://www.lortek.es/en) : shadowing du personnel dans les cellules de soudage à l’arc et le laboratoire d’essais destructifs.',
+          short: 'Visite du [centre R&D de LORTEK](https://www.lortek.es/en) : shadowing du personnel qui travaille au développement des cellules de soudage à l’arc.',
           paragraphs: [
             'Au [centre de R&D de LORTEK](https://www.lortek.es/en), le principal partenaire du projet, j’ai suivi le personnel (shadowing) dans les cellules de soudage à l’arc et le laboratoire d’essais destructifs, en observant comment l’environnement physique façonne la production et son interaction avec les outils numériques. L’objectif était de comprendre ce qu’impliquait le passage de procédés de fabrication manuels à automatisés et d’ancrer dans la recherche de terrain la conception d’une interface riche en données pour les cellules multi-robots. J’ai mené un entretien semi-directif avec un ancien soudeur manuel devenu technicien en soudage robotisé, avec la médiation d’un ingénieur de recherche junior qui a aidé à traduire de l’anglais vers l’espagnol/le basque (et inversement) si nécessaire.',
             'Le codage ouvert a fait émerger des thèmes comme le passage d’un savoir-faire tacite à une démarche fondée sur les données, le gain de sécurité et de productivité face à la perte du savoir-faire artisanal, l’obstacle d’une mise en place chronophage et d’une exécution rigide de l’assemblage, et la montée en compétences par le mentorat d’experts en automatisation.',

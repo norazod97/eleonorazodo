@@ -127,7 +127,7 @@ export default {
         },
         {
           title: 'Contextueel onderzoek',
-          short: 'Bezoek aan het [R&D-centrum van LORTEK](https://www.lortek.es/en): personeel geschaduwd in de booglascellen en het laboratorium voor destructief onderzoek.',
+          short: 'Bezoek aan het [R&D-centrum van LORTEK](https://www.lortek.es/en): medewerkers geschaduwd die aan de ontwikkeling van de booglascellen werken.',
           paragraphs: [
             'In het [R&D-centrum van LORTEK](https://www.lortek.es/en), de belangrijkste projectpartner, schaduwde ik het personeel in de booglascellen en het laboratorium voor destructief onderzoek en observeerde ik hoe de fysieke omgeving de productie en hun interactie met digitale tools vormgeeft. Het doel was om te begrijpen wat de overgang van handmatige naar geautomatiseerde productieprocessen met zich meebracht en om het ontwerp van een datarijke interface voor de multirobotcellen te verankeren in veldonderzoek. Ik hield een semigestructureerd interview met een voormalig handmatig lasser die nu als technicus robotlassen werkt, bemiddeld door een junior research engineer die waar nodig hielp vertalen tussen Engels en Spaans/Baskisch.',
             'Open codering bracht thema’s aan het licht zoals de verschuiving van impliciet vakmanschap naar datagedreven onderzoek, meer veiligheid en productiviteit tegenover verlies van vakmanschap, de drempel van een tijdrovende voorbereiding en een starre uitvoering van de assemblage, en bijscholing via mentorschap door automatiseringsexperts.',

@@ -127,7 +127,7 @@ export default {
         },
         {
           title: 'Contextual Inquiry',
-          short: 'Besuch des [F&E-Zentrums von LORTEK](https://www.lortek.es/en): Shadowing des Personals in den Lichtbogenschweißzellen und im Labor für zerstörende Prüfung.',
+          short: 'Besuch des [F&E-Zentrums von LORTEK](https://www.lortek.es/en): Shadowing der Mitarbeitenden, die die Lichtbogenschweißzellen entwickeln.',
           paragraphs: [
             'Im [F&E-Zentrum von LORTEK](https://www.lortek.es/en), dem Hauptprojektpartner, habe ich das Personal in den Lichtbogenschweißzellen und im Labor für zerstörende Prüfung bei der Arbeit begleitet (Shadowing) und beobachtet, wie die physische Umgebung die Produktion und den Umgang mit digitalen Werkzeugen prägt. Ziel war es zu verstehen, was der Übergang von manuellen zu automatisierten Fertigungsprozessen mit sich bringt, und die Gestaltung einer datenreichen Benutzeroberfläche für die Multi-Roboter-Zellen in der Feldforschung zu verankern. Ich habe ein halbstrukturiertes Interview mit einem ehemaligen Handschweißer geführt, der heute als Techniker für Roboterschweißen arbeitet; ein Junior-Forschungsingenieur half bei Bedarf beim Übersetzen zwischen Englisch und Spanisch/Euskera.',
             'Offenes Kodieren brachte Themen hervor wie den Wandel von implizitem Handwerkswissen zu datengestütztem Vorgehen, mehr Sicherheit und Produktivität gegenüber dem Verlust von Handwerkskunst, die Hürde zeitaufwendiger Einrichtung und starrer Montageausführung sowie Weiterqualifizierung durch Mentoring von Automatisierungsfachleuten.',

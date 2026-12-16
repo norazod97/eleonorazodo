@@ -222,7 +222,7 @@ export const projects = [
       },
       {
         title: 'Contextual inquiry',
-        short: 'Visited the [LORTEK R&D center](https://www.lortek.es/en) and shadowed personnel in the arc welding cells and the destructive testing laboratory.',
+        short: 'Visited the [LORTEK R&D center](https://www.lortek.es/en) to shadow staff working on the development of the arc welding cells.',
         image: 'images/corob-cell.jpg',
         imageMaxWidth: 380,
         paragraphs: [
