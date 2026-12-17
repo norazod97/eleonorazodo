@@ -297,47 +297,19 @@ export default {
           short: 'Ho triangolato i dati per identificare la configurazione dell’interfaccia ottimale in termini di user experience (UX).',
           chart: {
             title: 'Risultati del pre-questionario, medie',
-            caption: 'SD = deviazione standard, Md = mediana.',
-            groups: [
-              {
-                title: 'Affinità tecnologica (ATI, 1–6)',
-                items: [
-                  { label: 'Campione totale (N = 28)' },
-                  { label: 'Sottocampione in fabbrica (N = 5)' },
-                  { label: 'Sottocampione in laboratorio (N = 23)' },
-                ],
-              },
-              {
-                title: 'Familiarità con i robot (1–5)',
-                items: [
-                  { label: 'Campione totale (N = 28)' },
-                  { label: 'Sottocampione in fabbrica (N = 5)' },
-                  { label: 'Sottocampione in laboratorio (N = 23)' },
-                ],
-              },
-              {
-                title: 'Ansia verso i robot (TAM Reloaded, 1–7)',
-                items: [
-                  { label: 'Campione totale (N = 28)' },
-                  { label: 'Sottocampione in fabbrica (N = 5)' },
-                  { label: 'Sottocampione in laboratorio (N = 23)' },
-                ],
-              },
-              {
-                title: 'Implicazioni etiche (TAM Reloaded, 1–7)',
-                items: [
-                  { label: 'Campione totale (N = 28)' },
-                  { label: 'Sottocampione in fabbrica (N = 5)' },
-                  { label: 'Sottocampione in laboratorio (N = 23)' },
-                ],
-              },
+            caption: 'SD = deviazione standard.',
+            items: [
+              { label: 'Affinità tecnologica (ATI, 1–6)' },
+              { label: 'Familiarità con i robot (1–5)' },
+              { label: 'Ansia verso i robot (TAM Reloaded, 1–7)' },
+              { label: 'Implicazioni etiche (TAM Reloaded, 1–7)' },
             ],
           },
           bottomImage: { caption: 'Codifica aperta delle trascrizioni verbatim delle interviste post-compito.' },
           postChart: {
             title: 'Risultati del questionario dopo ogni condizione, medie',
             subtitle: 'N = 28. I partecipanti hanno compilato il questionario dopo ognuna delle quattro condizioni.',
-            caption: 'SD = deviazione standard, Md = mediana. Per il carico di lavoro, punteggi più bassi sono migliori.',
+            caption: 'SD = deviazione standard. Per il carico di lavoro, punteggi più bassi sono migliori.',
             groups: [
               {
                 title: 'Carico di lavoro (NASA-TLX, somma grezza 6–60)',
@@ -356,23 +328,25 @@ export default {
                   { label: 'C3: touchscreen + pezzo' },
                   { label: 'C4: touchscreen' },
                 ],
-              },
-              {
-                title: 'Qualità pragmatica (UEQ-S, da −3 a +3)',
-                items: [
-                  { label: 'C1: pezzo' },
-                  { label: 'C2: pezzo + touchscreen' },
-                  { label: 'C3: touchscreen + pezzo' },
-                  { label: 'C4: touchscreen' },
-                ],
-              },
-              {
-                title: 'Qualità edonica (UEQ-S, da −3 a +3)',
-                items: [
-                  { label: 'C1: pezzo' },
-                  { label: 'C2: pezzo + touchscreen' },
-                  { label: 'C3: touchscreen + pezzo' },
-                  { label: 'C4: touchscreen' },
+                subgroups: [
+                  {
+                  title: 'Qualità pragmatica (UEQ-S, da −3 a +3)',
+                  items: [
+                    { label: 'C1: pezzo' },
+                    { label: 'C2: pezzo + touchscreen' },
+                    { label: 'C3: touchscreen + pezzo' },
+                    { label: 'C4: touchscreen' },
+                  ],
+                },
+                  {
+                  title: 'Qualità edonica (UEQ-S, da −3 a +3)',
+                  items: [
+                    { label: 'C1: pezzo' },
+                    { label: 'C2: pezzo + touchscreen' },
+                    { label: 'C3: touchscreen + pezzo' },
+                    { label: 'C4: touchscreen' },
+                  ],
+                },
                 ],
               },
               {

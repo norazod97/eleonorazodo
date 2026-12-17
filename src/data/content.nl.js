@@ -297,47 +297,19 @@ export default {
           short: 'Ik trianguleerde de data om de optimale interfaceconfiguratie te bepalen op het gebied van gebruikerservaring (UX).',
           chart: {
             title: 'Resultaten van de voorafgaande enquête, gemiddelden',
-            caption: 'SD = standaarddeviatie, Md = mediaan.',
-            groups: [
-              {
-                title: 'Technologieaffiniteit (ATI, 1–6)',
-                items: [
-                  { label: 'Totale steekproef (N = 28)' },
-                  { label: 'Deelsteekproef fabriek (N = 5)' },
-                  { label: 'Deelsteekproef laboratorium (N = 23)' },
-                ],
-              },
-              {
-                title: 'Vertrouwdheid met robots (1–5)',
-                items: [
-                  { label: 'Totale steekproef (N = 28)' },
-                  { label: 'Deelsteekproef fabriek (N = 5)' },
-                  { label: 'Deelsteekproef laboratorium (N = 23)' },
-                ],
-              },
-              {
-                title: 'Angst voor robots (TAM Reloaded, 1–7)',
-                items: [
-                  { label: 'Totale steekproef (N = 28)' },
-                  { label: 'Deelsteekproef fabriek (N = 5)' },
-                  { label: 'Deelsteekproef laboratorium (N = 23)' },
-                ],
-              },
-              {
-                title: 'Ethische implicaties (TAM Reloaded, 1–7)',
-                items: [
-                  { label: 'Totale steekproef (N = 28)' },
-                  { label: 'Deelsteekproef fabriek (N = 5)' },
-                  { label: 'Deelsteekproef laboratorium (N = 23)' },
-                ],
-              },
+            caption: 'SD = standaarddeviatie.',
+            items: [
+              { label: 'Technologieaffiniteit (ATI, 1–6)' },
+              { label: 'Vertrouwdheid met robots (1–5)' },
+              { label: 'Angst voor robots (TAM Reloaded, 1–7)' },
+              { label: 'Ethische implicaties (TAM Reloaded, 1–7)' },
             ],
           },
           bottomImage: { caption: 'Open coderen van de letterlijke transcripten van de interviews na de taak.' },
           postChart: {
             title: 'Resultaten van de vragenlijst na elke conditie, gemiddelden',
             subtitle: 'N = 28. Deelnemers vulden de vragenlijst in na elk van de vier condities.',
-            caption: 'SD = standaarddeviatie, Md = mediaan. Bij werkbelasting zijn lagere scores beter.',
+            caption: 'SD = standaarddeviatie. Bij werkbelasting zijn lagere scores beter.',
             groups: [
               {
                 title: 'Werkbelasting (NASA-TLX, ruwe som 6–60)',
@@ -356,23 +328,25 @@ export default {
                   { label: 'C3: touchscreen + werkstuk' },
                   { label: 'C4: touchscreen' },
                 ],
-              },
-              {
-                title: 'Pragmatische kwaliteit (UEQ-S, −3 tot +3)',
-                items: [
-                  { label: 'C1: werkstuk' },
-                  { label: 'C2: werkstuk + touchscreen' },
-                  { label: 'C3: touchscreen + werkstuk' },
-                  { label: 'C4: touchscreen' },
-                ],
-              },
-              {
-                title: 'Hedonische kwaliteit (UEQ-S, −3 tot +3)',
-                items: [
-                  { label: 'C1: werkstuk' },
-                  { label: 'C2: werkstuk + touchscreen' },
-                  { label: 'C3: touchscreen + werkstuk' },
-                  { label: 'C4: touchscreen' },
+                subgroups: [
+                  {
+                  title: 'Pragmatische kwaliteit (UEQ-S, −3 tot +3)',
+                  items: [
+                    { label: 'C1: werkstuk' },
+                    { label: 'C2: werkstuk + touchscreen' },
+                    { label: 'C3: touchscreen + werkstuk' },
+                    { label: 'C4: touchscreen' },
+                  ],
+                },
+                  {
+                  title: 'Hedonische kwaliteit (UEQ-S, −3 tot +3)',
+                  items: [
+                    { label: 'C1: werkstuk' },
+                    { label: 'C2: werkstuk + touchscreen' },
+                    { label: 'C3: touchscreen + werkstuk' },
+                    { label: 'C4: touchscreen' },
+                  ],
+                },
                 ],
               },
               {

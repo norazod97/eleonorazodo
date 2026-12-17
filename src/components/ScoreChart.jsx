@@ -38,7 +38,7 @@ function Rows({ items, max, lang, compact }) {
               )}
             </Typography>
             <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.25, minWidth: 0 }}>
-              <Box aria-hidden sx={{ flex: `0 0 ${(it.value / max) * (compact ? 80 : 75)}%`, height: compact ? 14 : 20, borderRadius: '4px', bgcolor: lv.bar }} />
+              <Box aria-hidden sx={{ flex: `0 0 ${(it.value / (it.max || max)) * (compact ? 80 : 75)}%`, height: compact ? 14 : 20, borderRadius: '4px', bgcolor: lv.bar }} />
               <Typography variant="body2" sx={{ fontWeight: 700, color: lv.text, whiteSpace: 'nowrap' }}>
                 {value}{it.note ? ` · ${it.note}` : ''}
               </Typography>
@@ -93,13 +93,17 @@ export default function ScoreChart({ data, compact = false }) {
                   )}
                 </Typography>
               )}
-              {g.score == null && (
-                <Typography variant="caption" color="text.secondary" component="span">{g.items.length}</Typography>
-              )}
               <ExpandMoreIcon className="chev" fontSize="small" sx={{ transition: 'transform .2s' }} />
             </Box>
             <Box sx={{ pt: 1, pb: 1.5 }}>
               <Rows items={g.items} max={g.max || max} lang={lang} compact={compact} />
+              {/* Subscales shown inside their parent scale, e.g. UEQ-S pragmatic and hedonic quality */}
+              {g.subgroups?.map((sg) => (
+                <Box key={sg.title} sx={{ mt: 2.5, pl: 1.5, borderLeft: '2px solid rgba(31,111,103,0.2)' }}>
+                  <Typography variant="body2" component="h5" sx={{ fontWeight: 700, color: 'primary.main', mb: 1 }}>{sg.title}</Typography>
+                  <Rows items={sg.items} max={sg.max || g.max || max} lang={lang} compact={compact} />
+                </Box>
+              ))}
             </Box>
           </Box>
         ) : (

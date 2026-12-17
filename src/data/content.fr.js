@@ -298,47 +298,19 @@ export default {
           short: 'J’ai triangulé les données pour identifier la configuration d’interface optimale en termes d’expérience utilisateur (UX).',
           chart: {
             title: 'Résultats du pré-questionnaire, moyennes',
-            caption: 'SD = écart type, Md = médiane.',
-            groups: [
-              {
-                title: 'Affinité technologique (ATI, 1–6)',
-                items: [
-                  { label: 'Échantillon total (N = 28)' },
-                  { label: 'Sous-échantillon usine (N = 5)' },
-                  { label: 'Sous-échantillon laboratoire (N = 23)' },
-                ],
-              },
-              {
-                title: 'Familiarité avec les robots (1–5)',
-                items: [
-                  { label: 'Échantillon total (N = 28)' },
-                  { label: 'Sous-échantillon usine (N = 5)' },
-                  { label: 'Sous-échantillon laboratoire (N = 23)' },
-                ],
-              },
-              {
-                title: 'Anxiété face aux robots (TAM Reloaded, 1–7)',
-                items: [
-                  { label: 'Échantillon total (N = 28)' },
-                  { label: 'Sous-échantillon usine (N = 5)' },
-                  { label: 'Sous-échantillon laboratoire (N = 23)' },
-                ],
-              },
-              {
-                title: 'Implications éthiques (TAM Reloaded, 1–7)',
-                items: [
-                  { label: 'Échantillon total (N = 28)' },
-                  { label: 'Sous-échantillon usine (N = 5)' },
-                  { label: 'Sous-échantillon laboratoire (N = 23)' },
-                ],
-              },
+            caption: 'SD = écart type.',
+            items: [
+              { label: 'Affinité technologique (ATI, 1–6)' },
+              { label: 'Familiarité avec les robots (1–5)' },
+              { label: 'Anxiété face aux robots (TAM Reloaded, 1–7)' },
+              { label: 'Implications éthiques (TAM Reloaded, 1–7)' },
             ],
           },
           bottomImage: { caption: 'Codage ouvert des transcriptions verbatim des entretiens post-tâche.' },
           postChart: {
             title: 'Résultats du questionnaire après chaque condition, moyennes',
             subtitle: 'N = 28. Les participants ont rempli le questionnaire après chacune des quatre conditions.',
-            caption: 'SD = écart type, Md = médiane. Pour la charge de travail, les scores bas sont meilleurs.',
+            caption: 'SD = écart type. Pour la charge de travail, les scores bas sont meilleurs.',
             groups: [
               {
                 title: 'Charge de travail (NASA-TLX, somme brute 6–60)',
@@ -357,23 +329,25 @@ export default {
                   { label: 'C3 : écran tactile + pièce' },
                   { label: 'C4 : écran tactile' },
                 ],
-              },
-              {
-                title: 'Qualité pragmatique (UEQ-S, de −3 à +3)',
-                items: [
-                  { label: 'C1 : pièce' },
-                  { label: 'C2 : pièce + écran tactile' },
-                  { label: 'C3 : écran tactile + pièce' },
-                  { label: 'C4 : écran tactile' },
-                ],
-              },
-              {
-                title: 'Qualité hédonique (UEQ-S, de −3 à +3)',
-                items: [
-                  { label: 'C1 : pièce' },
-                  { label: 'C2 : pièce + écran tactile' },
-                  { label: 'C3 : écran tactile + pièce' },
-                  { label: 'C4 : écran tactile' },
+                subgroups: [
+                  {
+                  title: 'Qualité pragmatique (UEQ-S, de −3 à +3)',
+                  items: [
+                    { label: 'C1 : pièce' },
+                    { label: 'C2 : pièce + écran tactile' },
+                    { label: 'C3 : écran tactile + pièce' },
+                    { label: 'C4 : écran tactile' },
+                  ],
+                },
+                  {
+                  title: 'Qualité hédonique (UEQ-S, de −3 à +3)',
+                  items: [
+                    { label: 'C1 : pièce' },
+                    { label: 'C2 : pièce + écran tactile' },
+                    { label: 'C3 : écran tactile + pièce' },
+                    { label: 'C4 : écran tactile' },
+                  ],
+                },
                 ],
               },
               {

@@ -297,47 +297,19 @@ export default {
           short: 'Triangulé los datos para identificar la configuración de interfaz óptima en términos de experiencia de usuario (UX).',
           chart: {
             title: 'Resultados del cuestionario previo, medias',
-            caption: 'SD = desviación estándar, Md = mediana.',
-            groups: [
-              {
-                title: 'Afinidad tecnológica (ATI, 1–6)',
-                items: [
-                  { label: 'Muestra total (N = 28)' },
-                  { label: 'Submuestra de fábrica (N = 5)' },
-                  { label: 'Submuestra de laboratorio (N = 23)' },
-                ],
-              },
-              {
-                title: 'Familiaridad con los robots (1–5)',
-                items: [
-                  { label: 'Muestra total (N = 28)' },
-                  { label: 'Submuestra de fábrica (N = 5)' },
-                  { label: 'Submuestra de laboratorio (N = 23)' },
-                ],
-              },
-              {
-                title: 'Ansiedad ante los robots (TAM Reloaded, 1–7)',
-                items: [
-                  { label: 'Muestra total (N = 28)' },
-                  { label: 'Submuestra de fábrica (N = 5)' },
-                  { label: 'Submuestra de laboratorio (N = 23)' },
-                ],
-              },
-              {
-                title: 'Implicaciones éticas (TAM Reloaded, 1–7)',
-                items: [
-                  { label: 'Muestra total (N = 28)' },
-                  { label: 'Submuestra de fábrica (N = 5)' },
-                  { label: 'Submuestra de laboratorio (N = 23)' },
-                ],
-              },
+            caption: 'SD = desviación estándar.',
+            items: [
+              { label: 'Afinidad tecnológica (ATI, 1–6)' },
+              { label: 'Familiaridad con los robots (1–5)' },
+              { label: 'Ansiedad ante los robots (TAM Reloaded, 1–7)' },
+              { label: 'Implicaciones éticas (TAM Reloaded, 1–7)' },
             ],
           },
           bottomImage: { caption: 'Codificación abierta de las transcripciones literales de las entrevistas posteriores a la tarea.' },
           postChart: {
             title: 'Resultados de la encuesta tras cada condición, medias',
             subtitle: 'N = 28. Los participantes respondieron la encuesta después de cada una de las cuatro condiciones.',
-            caption: 'SD = desviación estándar, Md = mediana. En la carga de trabajo, las puntuaciones más bajas son mejores.',
+            caption: 'SD = desviación estándar. En la carga de trabajo, las puntuaciones más bajas son mejores.',
             groups: [
               {
                 title: 'Carga de trabajo (NASA-TLX, suma bruta 6–60)',
@@ -356,23 +328,25 @@ export default {
                   { label: 'C3: pantalla táctil + pieza' },
                   { label: 'C4: pantalla táctil' },
                 ],
-              },
-              {
-                title: 'Calidad pragmática (UEQ-S, de −3 a +3)',
-                items: [
-                  { label: 'C1: pieza' },
-                  { label: 'C2: pieza + pantalla táctil' },
-                  { label: 'C3: pantalla táctil + pieza' },
-                  { label: 'C4: pantalla táctil' },
-                ],
-              },
-              {
-                title: 'Calidad hedónica (UEQ-S, de −3 a +3)',
-                items: [
-                  { label: 'C1: pieza' },
-                  { label: 'C2: pieza + pantalla táctil' },
-                  { label: 'C3: pantalla táctil + pieza' },
-                  { label: 'C4: pantalla táctil' },
+                subgroups: [
+                  {
+                  title: 'Calidad pragmática (UEQ-S, de −3 a +3)',
+                  items: [
+                    { label: 'C1: pieza' },
+                    { label: 'C2: pieza + pantalla táctil' },
+                    { label: 'C3: pantalla táctil + pieza' },
+                    { label: 'C4: pantalla táctil' },
+                  ],
+                },
+                  {
+                  title: 'Calidad hedónica (UEQ-S, de −3 a +3)',
+                  items: [
+                    { label: 'C1: pieza' },
+                    { label: 'C2: pieza + pantalla táctil' },
+                    { label: 'C3: pantalla táctil + pieza' },
+                    { label: 'C4: pantalla táctil' },
+                  ],
+                },
                 ],
               },
               {

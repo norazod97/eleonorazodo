@@ -297,47 +297,19 @@ export default {
           short: 'Ich triangulierte die Daten, um die optimale Interface-Konfiguration hinsichtlich der User Experience (UX) zu ermitteln.',
           chart: {
             title: 'Ergebnisse der Vorbefragung, Mittelwerte',
-            caption: 'SD = Standardabweichung, Md = Median.',
-            groups: [
-              {
-                title: 'Technikaffinität (ATI, 1–6)',
-                items: [
-                  { label: 'Gesamtstichprobe (N = 28)' },
-                  { label: 'Teilstichprobe Werk (N = 5)' },
-                  { label: 'Teilstichprobe Labor (N = 23)' },
-                ],
-              },
-              {
-                title: 'Vertrautheit mit Robotern (1–5)',
-                items: [
-                  { label: 'Gesamtstichprobe (N = 28)' },
-                  { label: 'Teilstichprobe Werk (N = 5)' },
-                  { label: 'Teilstichprobe Labor (N = 23)' },
-                ],
-              },
-              {
-                title: 'Angst vor Robotern (TAM Reloaded, 1–7)',
-                items: [
-                  { label: 'Gesamtstichprobe (N = 28)' },
-                  { label: 'Teilstichprobe Werk (N = 5)' },
-                  { label: 'Teilstichprobe Labor (N = 23)' },
-                ],
-              },
-              {
-                title: 'Ethische Implikationen (TAM Reloaded, 1–7)',
-                items: [
-                  { label: 'Gesamtstichprobe (N = 28)' },
-                  { label: 'Teilstichprobe Werk (N = 5)' },
-                  { label: 'Teilstichprobe Labor (N = 23)' },
-                ],
-              },
+            caption: 'SD = Standardabweichung.',
+            items: [
+              { label: 'Technikaffinität (ATI, 1–6)' },
+              { label: 'Vertrautheit mit Robotern (1–5)' },
+              { label: 'Angst vor Robotern (TAM Reloaded, 1–7)' },
+              { label: 'Ethische Implikationen (TAM Reloaded, 1–7)' },
             ],
           },
           bottomImage: { caption: 'Offenes Kodieren der wörtlichen Transkripte der Interviews nach der Aufgabe.' },
           postChart: {
             title: 'Ergebnisse der Befragung nach jeder Bedingung, Mittelwerte',
             subtitle: 'N = 28. Die Teilnehmenden füllten die Befragung nach jeder der vier Bedingungen aus.',
-            caption: 'SD = Standardabweichung, Md = Median. Bei der Beanspruchung sind niedrigere Werte besser.',
+            caption: 'SD = Standardabweichung. Bei der Beanspruchung sind niedrigere Werte besser.',
             groups: [
               {
                 title: 'Beanspruchung (NASA-TLX, Rohsumme 6–60)',
@@ -356,23 +328,25 @@ export default {
                   { label: 'C3: Touchscreen + Werkstück' },
                   { label: 'C4: Touchscreen' },
                 ],
-              },
-              {
-                title: 'Pragmatische Qualität (UEQ-S, −3 bis +3)',
-                items: [
-                  { label: 'C1: Werkstück' },
-                  { label: 'C2: Werkstück + Touchscreen' },
-                  { label: 'C3: Touchscreen + Werkstück' },
-                  { label: 'C4: Touchscreen' },
-                ],
-              },
-              {
-                title: 'Hedonische Qualität (UEQ-S, −3 bis +3)',
-                items: [
-                  { label: 'C1: Werkstück' },
-                  { label: 'C2: Werkstück + Touchscreen' },
-                  { label: 'C3: Touchscreen + Werkstück' },
-                  { label: 'C4: Touchscreen' },
+                subgroups: [
+                  {
+                  title: 'Pragmatische Qualität (UEQ-S, −3 bis +3)',
+                  items: [
+                    { label: 'C1: Werkstück' },
+                    { label: 'C2: Werkstück + Touchscreen' },
+                    { label: 'C3: Touchscreen + Werkstück' },
+                    { label: 'C4: Touchscreen' },
+                  ],
+                },
+                  {
+                  title: 'Hedonische Qualität (UEQ-S, −3 bis +3)',
+                  items: [
+                    { label: 'C1: Werkstück' },
+                    { label: 'C2: Werkstück + Touchscreen' },
+                    { label: 'C3: Touchscreen + Werkstück' },
+                    { label: 'C4: Touchscreen' },
+                  ],
+                },
                 ],
               },
               {
