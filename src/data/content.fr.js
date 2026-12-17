@@ -62,7 +62,7 @@ export default {
       },
     ],
     facts: {
-      title: 'Engagement citoyen',
+      title: 'Activités annexes',
       gallery: [
         {
           alt: 'Eleonora avec sept autres jeunes devant le mur « Recharge Europe » du Forum européen d’Alpbach',

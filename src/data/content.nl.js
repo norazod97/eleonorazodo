@@ -61,7 +61,7 @@ export default {
       },
     ],
     facts: {
-      title: 'Maatschappelijk engagement',
+      title: 'Nevenactiviteiten',
       gallery: [
         {
           alt: 'Eleonora met zeven andere jongeren voor de wand “Recharge Europe” op het European Forum Alpbach',

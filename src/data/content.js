@@ -112,7 +112,7 @@ export const story = {
     },
   ],
   facts: {
-    title: 'Civic engagement',
+    title: 'Side activities',
     // Photo gallery. Text supports **bold** and [links](url).
     gallery: [
       {

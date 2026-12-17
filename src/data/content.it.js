@@ -61,7 +61,7 @@ export default {
       },
     ],
     facts: {
-      title: 'Impegno civico',
+      title: 'Attività parallele',
       gallery: [
         {
           alt: 'Eleonora con altri sette giovani davanti alla parete «Recharge Europe» dello European Forum Alpbach',

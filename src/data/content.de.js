@@ -61,7 +61,7 @@ export default {
       },
     ],
     facts: {
-      title: 'Bürgerschaftliches Engagement',
+      title: 'Nebenaktivitäten',
       gallery: [
         {
           alt: 'Eleonora mit sieben anderen jungen Menschen vor der Wand „Recharge Europe“ beim Europäischen Forum Alpbach',

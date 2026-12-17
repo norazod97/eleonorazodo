@@ -61,7 +61,7 @@ export default {
       },
     ],
     facts: {
-      title: 'Compromiso cívico',
+      title: 'Actividades paralelas',
       gallery: [
         {
           alt: 'Eleonora con otros siete jóvenes delante del mural «Recharge Europe» del Foro Europeo de Alpbach',
