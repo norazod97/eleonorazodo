@@ -298,11 +298,35 @@ export default {
           chart: {
             title: 'Ergebnisse der Vorbefragung, Mittelwerte',
             caption: 'SD = Standardabweichung.',
-            items: [
-              { label: 'Technikaffinität (ATI, 1–6)' },
-              { label: 'Vertrautheit mit Robotern (1–5)' },
-              { label: 'Angst vor Robotern (TAM Reloaded, 1–7)' },
-              { label: 'Ethische Implikationen (TAM Reloaded, 1–7)' },
+            groups: [
+              {
+                title: 'Technikaffinität (ATI, 1–6)',
+                items: [
+                  { label: 'Teilstichprobe Werk (N = 5)' },
+                  { label: 'Teilstichprobe Labor (N = 23)' },
+                ],
+              },
+              {
+                title: 'Vertrautheit mit Robotern (1–5)',
+                items: [
+                  { label: 'Teilstichprobe Werk (N = 5)' },
+                  { label: 'Teilstichprobe Labor (N = 23)' },
+                ],
+              },
+              {
+                title: 'Angst vor Robotern (TAM Reloaded, 1–7)',
+                items: [
+                  { label: 'Teilstichprobe Werk (N = 5)' },
+                  { label: 'Teilstichprobe Labor (N = 23)' },
+                ],
+              },
+              {
+                title: 'Ethische Implikationen (TAM Reloaded, 1–7)',
+                items: [
+                  { label: 'Teilstichprobe Werk (N = 5)' },
+                  { label: 'Teilstichprobe Labor (N = 23)' },
+                ],
+              },
             ],
           },
           bottomImage: { caption: 'Offenes Kodieren der wörtlichen Transkripte der Interviews nach der Aufgabe.' },

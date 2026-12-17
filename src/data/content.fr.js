@@ -299,11 +299,35 @@ export default {
           chart: {
             title: 'Résultats du pré-questionnaire, moyennes',
             caption: 'SD = écart type.',
-            items: [
-              { label: 'Affinité technologique (ATI, 1–6)' },
-              { label: 'Familiarité avec les robots (1–5)' },
-              { label: 'Anxiété face aux robots (TAM Reloaded, 1–7)' },
-              { label: 'Implications éthiques (TAM Reloaded, 1–7)' },
+            groups: [
+              {
+                title: 'Affinité technologique (ATI, 1–6)',
+                items: [
+                  { label: 'Sous-échantillon usine (N = 5)' },
+                  { label: 'Sous-échantillon laboratoire (N = 23)' },
+                ],
+              },
+              {
+                title: 'Familiarité avec les robots (1–5)',
+                items: [
+                  { label: 'Sous-échantillon usine (N = 5)' },
+                  { label: 'Sous-échantillon laboratoire (N = 23)' },
+                ],
+              },
+              {
+                title: 'Anxiété face aux robots (TAM Reloaded, 1–7)',
+                items: [
+                  { label: 'Sous-échantillon usine (N = 5)' },
+                  { label: 'Sous-échantillon laboratoire (N = 23)' },
+                ],
+              },
+              {
+                title: 'Implications éthiques (TAM Reloaded, 1–7)',
+                items: [
+                  { label: 'Sous-échantillon usine (N = 5)' },
+                  { label: 'Sous-échantillon laboratoire (N = 23)' },
+                ],
+              },
             ],
           },
           bottomImage: { caption: 'Codage ouvert des transcriptions verbatim des entretiens post-tâche.' },

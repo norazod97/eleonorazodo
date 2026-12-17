@@ -298,11 +298,35 @@ export default {
           chart: {
             title: 'Resultaten van de voorafgaande enquête, gemiddelden',
             caption: 'SD = standaarddeviatie.',
-            items: [
-              { label: 'Technologieaffiniteit (ATI, 1–6)' },
-              { label: 'Vertrouwdheid met robots (1–5)' },
-              { label: 'Angst voor robots (TAM Reloaded, 1–7)' },
-              { label: 'Ethische implicaties (TAM Reloaded, 1–7)' },
+            groups: [
+              {
+                title: 'Technologieaffiniteit (ATI, 1–6)',
+                items: [
+                  { label: 'Deelsteekproef fabriek (N = 5)' },
+                  { label: 'Deelsteekproef laboratorium (N = 23)' },
+                ],
+              },
+              {
+                title: 'Vertrouwdheid met robots (1–5)',
+                items: [
+                  { label: 'Deelsteekproef fabriek (N = 5)' },
+                  { label: 'Deelsteekproef laboratorium (N = 23)' },
+                ],
+              },
+              {
+                title: 'Angst voor robots (TAM Reloaded, 1–7)',
+                items: [
+                  { label: 'Deelsteekproef fabriek (N = 5)' },
+                  { label: 'Deelsteekproef laboratorium (N = 23)' },
+                ],
+              },
+              {
+                title: 'Ethische implicaties (TAM Reloaded, 1–7)',
+                items: [
+                  { label: 'Deelsteekproef fabriek (N = 5)' },
+                  { label: 'Deelsteekproef laboratorium (N = 23)' },
+                ],
+              },
             ],
           },
           bottomImage: { caption: 'Open coderen van de letterlijke transcripten van de interviews na de taak.' },

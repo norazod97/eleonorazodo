@@ -1,4 +1,4 @@
-import { Box, Typography } from '@mui/material';
+import { Box, Stack, Typography } from '@mui/material';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import { useLang } from '../i18n';
 
@@ -54,6 +54,7 @@ function Rows({ items, max, lang, compact }) {
 export default function ScoreChart({ data, compact = false }) {
   const { lang } = useLang();
   const max = data.max || 7;
+  const fmt = (n) => n.toLocaleString(lang, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const groups = data.groups || [{ items: data.items }];
   return (
     <Box component="figure" sx={{ m: 0, p: { xs: 2, md: 3 }, borderRadius: 1, border: '1px solid rgba(0,0,0,0.08)', bgcolor: '#fff' }}>
@@ -100,7 +101,15 @@ export default function ScoreChart({ data, compact = false }) {
               {/* Subscales shown inside their parent scale, e.g. UEQ-S pragmatic and hedonic quality */}
               {g.subgroups?.map((sg) => (
                 <Box key={sg.title} sx={{ mt: 2.5, pl: 1.5, borderLeft: '2px solid rgba(31,111,103,0.2)' }}>
-                  <Typography variant="body2" component="h5" sx={{ fontWeight: 700, color: 'primary.main', mb: 1 }}>{sg.title}</Typography>
+                  <Stack direction="row" alignItems="baseline" spacing={1} sx={{ mb: 1 }}>
+                    <Typography variant="body2" component="h5" sx={{ fontWeight: 700, color: 'primary.main', flex: 1 }}>{sg.title}</Typography>
+                    {sg.score != null && (
+                      <Typography variant="body2" component="span" sx={{ fontWeight: 700, whiteSpace: 'nowrap' }}>
+                        M = {fmt(sg.score)}
+                        {sg.sd != null && <Box component="span" sx={{ fontWeight: 400, color: 'text.secondary' }}>{' · SD = '}{fmt(sg.sd)}</Box>}
+                      </Typography>
+                    )}
+                  </Stack>
                   <Rows items={sg.items} max={sg.max || g.max || max} lang={lang} compact={compact} />
                 </Box>
               ))}

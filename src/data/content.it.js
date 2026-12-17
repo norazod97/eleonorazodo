@@ -298,11 +298,35 @@ export default {
           chart: {
             title: 'Risultati del pre-questionario, medie',
             caption: 'SD = deviazione standard.',
-            items: [
-              { label: 'Affinità tecnologica (ATI, 1–6)' },
-              { label: 'Familiarità con i robot (1–5)' },
-              { label: 'Ansia verso i robot (TAM Reloaded, 1–7)' },
-              { label: 'Implicazioni etiche (TAM Reloaded, 1–7)' },
+            groups: [
+              {
+                title: 'Affinità tecnologica (ATI, 1–6)',
+                items: [
+                  { label: 'Sottocampione in fabbrica (N = 5)' },
+                  { label: 'Sottocampione in laboratorio (N = 23)' },
+                ],
+              },
+              {
+                title: 'Familiarità con i robot (1–5)',
+                items: [
+                  { label: 'Sottocampione in fabbrica (N = 5)' },
+                  { label: 'Sottocampione in laboratorio (N = 23)' },
+                ],
+              },
+              {
+                title: 'Ansia verso i robot (TAM Reloaded, 1–7)',
+                items: [
+                  { label: 'Sottocampione in fabbrica (N = 5)' },
+                  { label: 'Sottocampione in laboratorio (N = 23)' },
+                ],
+              },
+              {
+                title: 'Implicazioni etiche (TAM Reloaded, 1–7)',
+                items: [
+                  { label: 'Sottocampione in fabbrica (N = 5)' },
+                  { label: 'Sottocampione in laboratorio (N = 23)' },
+                ],
+              },
             ],
           },
           bottomImage: { caption: 'Codifica aperta delle trascrizioni verbatim delle interviste post-compito.' },

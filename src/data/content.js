@@ -440,13 +440,42 @@ export const projects = [
         stack: true,
         chart: {
           title: 'Pre-survey results, mean scores',
+          collapsible: true,
           subtitle: 'N = 28.',
           caption: 'SD = standard deviation.',
-          items: [
-            { label: 'Affinity for technology (ATI, 1–6)', max: 6, value: 4.54, sd: 0.41, level: 'high' },
-            { label: 'Familiarity with robots (1–5)', max: 5, value: 1.69, sd: 0.26, level: 'high' },
-            { label: 'Robot anxiety (TAM Reloaded, 1–7)', max: 7, value: 2.25, sd: 1, level: 'high' },
-            { label: 'Ethical implications (TAM Reloaded, 1–7)', max: 7, value: 2.25, sd: 1.88, level: 'high' },
+          groups: [
+            {
+              title: 'Affinity for technology (ATI, 1–6)',
+              max: 6, score: 4.54, sd: 0.41,
+              items: [
+                { label: 'Factory subsample (N = 5)', value: 4.38, sd: 0.58, level: 'high' },
+                { label: 'Laboratory subsample (N = 23)', value: 4.57, sd: 0.44, level: 'high' },
+              ],
+            },
+            {
+              title: 'Familiarity with robots (1–5)',
+              max: 5, score: 1.69, sd: 0.26,
+              items: [
+                { label: 'Factory subsample (N = 5)', value: 1.28, sd: 0.14, level: 'high' },
+                { label: 'Laboratory subsample (N = 23)', value: 1.78, sd: 0.29, level: 'high' },
+              ],
+            },
+            {
+              title: 'Robot anxiety (TAM Reloaded, 1–7)',
+              max: 7, score: 2.25, sd: 1,
+              items: [
+                { label: 'Factory subsample (N = 5)', value: 2, sd: 0.71, level: 'high' },
+                { label: 'Laboratory subsample (N = 23)', value: 2.3, sd: 1.06, level: 'high' },
+              ],
+            },
+            {
+              title: 'Ethical implications (TAM Reloaded, 1–7)',
+              max: 7, score: 2.25, sd: 1.88,
+              items: [
+                { label: 'Factory subsample (N = 5)', value: 2.2, sd: 1.64, level: 'high' },
+                { label: 'Laboratory subsample (N = 23)', value: 2.26, sd: 1.96, level: 'high' },
+              ],
+            },
           ],
         },
         wide: true,
@@ -459,7 +488,7 @@ export const projects = [
           groups: [
             {
               title: 'Workload (NASA-TLX, raw sum 6–60)',
-              max: 60,
+              max: 60, score: 28.21, sd: 8.04,
               items: [
                 { label: 'C1: workpiece', value: 28.29, sd: 9.28, level: 'high' },
                 { label: 'C2: workpiece + touchscreen', value: 28.53, sd: 7.76, level: 'high' },
@@ -469,7 +498,7 @@ export const projects = [
             },
             {
               title: 'Overall user experience (UX; UEQ-S, −3 to +3)',
-              max: 3,
+              max: 3, score: 1.18, sd: 1.04,
               items: [
                 { label: 'C1: workpiece', value: 1.24, sd: 1.03, level: 'high' },
                 { label: 'C2: workpiece + touchscreen', value: 0.88, sd: 1.11, level: 'high' },
@@ -479,7 +508,7 @@ export const projects = [
               subgroups: [
                 {
                 title: 'Pragmatic quality (UEQ-S, −3 to +3)',
-                max: 3,
+                max: 3, score: 1.51, sd: 1.18,
                 items: [
                   { label: 'C1: workpiece', value: 1.63, sd: 1.14, level: 'high' },
                   { label: 'C2: workpiece + touchscreen', value: 1.13, sd: 1.32, level: 'high' },
@@ -489,7 +518,7 @@ export const projects = [
               },
                 {
                 title: 'Hedonic quality (UEQ-S, −3 to +3)',
-                max: 3,
+                max: 3, score: 0.85, sd: 1.25,
                 items: [
                   { label: 'C1: workpiece', value: 0.85, sd: 1.27, level: 'high' },
                   { label: 'C2: workpiece + touchscreen', value: 0.63, sd: 1.24, level: 'high' },
@@ -501,7 +530,7 @@ export const projects = [
             },
             {
               title: 'Trust in automation (1–7)',
-              max: 7,
+              max: 7, score: 5.64, sd: 1.05,
               items: [
                 { label: 'C1: workpiece', value: 5.82, sd: 0.94, level: 'high' },
                 { label: 'C2: workpiece + touchscreen', value: 5.32, sd: 1.28, level: 'high' },

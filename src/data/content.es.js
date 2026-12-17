@@ -298,11 +298,35 @@ export default {
           chart: {
             title: 'Resultados del cuestionario previo, medias',
             caption: 'SD = desviación estándar.',
-            items: [
-              { label: 'Afinidad tecnológica (ATI, 1–6)' },
-              { label: 'Familiaridad con los robots (1–5)' },
-              { label: 'Ansiedad ante los robots (TAM Reloaded, 1–7)' },
-              { label: 'Implicaciones éticas (TAM Reloaded, 1–7)' },
+            groups: [
+              {
+                title: 'Afinidad tecnológica (ATI, 1–6)',
+                items: [
+                  { label: 'Submuestra de fábrica (N = 5)' },
+                  { label: 'Submuestra de laboratorio (N = 23)' },
+                ],
+              },
+              {
+                title: 'Familiaridad con los robots (1–5)',
+                items: [
+                  { label: 'Submuestra de fábrica (N = 5)' },
+                  { label: 'Submuestra de laboratorio (N = 23)' },
+                ],
+              },
+              {
+                title: 'Ansiedad ante los robots (TAM Reloaded, 1–7)',
+                items: [
+                  { label: 'Submuestra de fábrica (N = 5)' },
+                  { label: 'Submuestra de laboratorio (N = 23)' },
+                ],
+              },
+              {
+                title: 'Implicaciones éticas (TAM Reloaded, 1–7)',
+                items: [
+                  { label: 'Submuestra de fábrica (N = 5)' },
+                  { label: 'Submuestra de laboratorio (N = 23)' },
+                ],
+              },
             ],
           },
           bottomImage: { caption: 'Codificación abierta de las transcripciones literales de las entrevistas posteriores a la tarea.' },
