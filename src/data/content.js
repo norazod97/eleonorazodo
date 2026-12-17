@@ -481,13 +481,14 @@ export const projects = [
         wide: true,
         bottomImage: { src: 'images/polishing-coding.jpg', caption: 'Open coding of verbatim transcripts of the post-task interviews.' },
         postChart: {
-          title: 'Post-task survey results, mean scores per condition',
+          title: 'Post-task survey results, mean scores per configuration',
           collapsible: true,
           subtitle: 'N = 28. Participants filled in the survey after each of the four conditions.',
-          caption: 'SD = standard deviation. For workload, lower scores are better.',
+          caption: 'SD = standard deviation.',
           groups: [
             {
               title: 'Workload (NASA-TLX, raw sum 6–60)',
+              note: 'For workload, lower scores are better.',
               max: 60, score: 28.21, sd: 8.04,
               items: [
                 { label: 'C1: workpiece', value: 28.29, sd: 9.28, level: 'high' },
@@ -545,7 +546,7 @@ export const projects = [
           '**Sample characteristics:** 71% of participants identified as male and 29% as female (N = 28), with a mean age of 39 years (SD = 13). The sample was generally favourable towards technology. Of the laboratory participants (N = 23), 82.6% had used VR before and mostly appreciated its immersion and realism, though many found it tiring to wear the headset for a long time.',
           '**Task performance:** participants were significantly quicker and more productive when working only via the monitor (C4), but its poor resolution hindered careful defect detection. C1 was the best compromise across completion time, delivered items and missed defects.',
           '**Subjective experience:** no configuration clearly stood out; each had pros and cons, with room for improvement. Overall user experience (UX) and pragmatic quality, the single workload dimensions and technology acceptance did not differ significantly. Significant differences emerged only for hedonic quality (UEQ-S, −3 to +3), higher in C4 (M = 1.07) than in C2 (M = 0.63), and for *trust in automation* (1–7), higher in C3 (M = 5.82) than in C2 (M = 5.32).',
-          '**Interview analysis:** a thematic analysis of the interview transcripts and observation notes surfaced these themes:\n- Defects looked blurry on the monitor, so participants checked the washbasin itself before marking.\n- Switching between workpiece and monitor was tiring and confusing, so participants preferred to work at a single station.\n- Participants still valued the monitor for its overview of the whole workpiece, but would not trust it alone.\n- Preferences depended on personal characteristics, such as height and eyesight, which calls for a customizable set-up.\n- The UI felt intuitive and self-explanatory, but its keys were too small and close together to select precisely with the pen.\n- Laboratory participants found setting the polishing parameters tedious, while the factory workers suggested more options for precise refining.',
+          '**Analysis of qualitative data:** a thematic analysis of the interview transcripts and observation notes surfaced these themes:\n- Defects looked blurry on the monitor, so participants checked the washbasin itself before marking.\n- Switching between workpiece and monitor was tiring and confusing, so participants preferred to work at a single station.\n- Participants still valued the monitor for its overview of the whole workpiece, but would not trust it alone.\n- Preferences depended on personal characteristics, such as height and eyesight, which calls for a customizable set-up.\n- The UI felt intuitive and self-explanatory, but its keys were too small and close together to select precisely with the pen.\n- Laboratory participants found setting the polishing parameters tedious, while the factory workers suggested more options for precise refining.',
           'Participants got used to VR quickly and understood the state of the system and their next task. On the downside, 11 of 28 disliked the monitor conditions because of the poor resolution, switching between workpiece and monitor was tiring, and the headset felt heavy.',
           'From this feedback, I derived four recommendations for VR user studies in HRI:\n- Make the robot’s intentions transparent.\n- Provide a well-controlled test environment.\n- Keep ergonomics and exhaustion in mind.\n- Make elements easy to distinguish and realistic to look at.',
           'Limitations include the focus on the task rather than on contextual factors, the influence of researcher presence and reward, side effects of VR, and language barriers.',
@@ -555,7 +556,7 @@ export const projects = [
         title: 'Design guidelines',
         short: 'I formulated design guidelines for the final interface, which was implemented by the industry partner [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/).',
         paragraphs: [
-          'I derived 4 design guidelines to direct the final configuration of the interface:\n- Avoid movement and distributed interaction.\n- Stick to a customizable interface.\n- Use a mobile monitor with zoom and adjustable brightness, for an overview of the area to polish and remote control of the robot.\n- Use the washbasin as the reference to mark defects, and check it later by touch.',
+          'I derived 4 design guidelines to direct the final configuration of the interface:\n- Minimize movement and spatially dispersed interaction.\n- Stick to a customizable interface.\n- Use a mobile monitor with zoom and adjustable brightness, for an overview of the area to polish and remote control of the robot.\n- Use the washbasin as the reference to mark defects, and check it later by touch.',
           'The solution was finally implemented by [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) in a tangible interactive prototype.',
         ],
       },

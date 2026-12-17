@@ -331,12 +331,13 @@ export default {
           },
           bottomImage: { caption: 'Open coderen van de letterlijke transcripten van de interviews na de taak.' },
           postChart: {
-            title: 'Resultaten van de vragenlijst na elke conditie, gemiddelden',
+            title: 'Resultaten van de vragenlijst na elke configuratie, gemiddelden',
             subtitle: 'N = 28. Deelnemers vulden de vragenlijst in na elk van de vier condities.',
-            caption: 'SD = standaarddeviatie. Bij werkbelasting zijn lagere scores beter.',
+            caption: 'SD = standaarddeviatie.',
             groups: [
               {
                 title: 'Werkbelasting (NASA-TLX, ruwe som 6–60)',
+                note: 'Bij werkbelasting zijn lagere scores beter.',
                 items: [
                   { label: 'C1: werkstuk' },
                   { label: 'C2: werkstuk + touchscreen' },
@@ -389,7 +390,7 @@ export default {
             '**Kenmerken van de steekproef:** 71% van de deelnemers identificeerde zich als man en 29% als vrouw (N = 28), met een gemiddelde leeftijd van 39 jaar (SD = 13). De steekproef stond over het algemeen positief tegenover technologie. Van de deelnemers in het laboratorium (N = 23) had 82,6% al eerder VR gebruikt en waardeerde vooral de immersie en het realisme, al vonden velen het vermoeiend om de headset lang te dragen.',
             '**Taakprestatie:** deelnemers waren significant sneller en productiever wanneer ze alleen met de monitor werkten (C4), maar de slechte resolutie bemoeilijkte een zorgvuldige defectdetectie. C1 was het beste compromis tussen tijd, afgeleverde stukken en gemiste defecten.',
             '**Subjectieve ervaring:** geen enkele configuratie sprong er duidelijk uit; elk had voor- en nadelen en ruimte voor verbetering. De algehele gebruikerservaring (UX) en pragmatische kwaliteit, de afzonderlijke dimensies van werkbelasting en de technologieacceptatie verschilden niet significant. Significante verschillen waren er alleen voor hedonische kwaliteit (UEQ-S, −3 tot +3), hoger in C4 (M = 1,07) dan in C2 (M = 0,63), en voor *vertrouwen in automatisering* (1–7), hoger in C3 (M = 5,82) dan in C2 (M = 5,32).',
-            '**Interviewanalyse:** een thematische analyse van de interviewtranscripten en observatienotities bracht deze thema’s aan het licht:\n- Defecten zagen er op de monitor wazig uit, dus controleerden deelnemers eerst de wastafel zelf voordat ze markeerden.\n- Wisselen tussen werkstuk en monitor was vermoeiend en verwarrend, dus werkten deelnemers liever op één werkplek.\n- Deelnemers waardeerden de monitor toch om het overzicht over het hele werkstuk, maar zouden er niet alleen op vertrouwen.\n- Voorkeuren hingen af van persoonlijke kenmerken, zoals lengte en zicht, wat pleit voor een aanpasbare opstelling.\n- De interface voelde intuïtief en vanzelfsprekend, maar de toetsen waren te klein en lagen te dicht bij elkaar om ze nauwkeurig met de pen te kiezen.\n- Deelnemers in het laboratorium vonden het instellen van de polijstparameters omslachtig, terwijl de fabrieksmedewerkers meer opties voor een nauwkeurige afwerking voorstelden.',
+            '**Analyse van kwalitatieve data:** een thematische analyse van de interviewtranscripten en observatienotities bracht deze thema’s aan het licht:\n- Defecten zagen er op de monitor wazig uit, dus controleerden deelnemers eerst de wastafel zelf voordat ze markeerden.\n- Wisselen tussen werkstuk en monitor was vermoeiend en verwarrend, dus werkten deelnemers liever op één werkplek.\n- Deelnemers waardeerden de monitor toch om het overzicht over het hele werkstuk, maar zouden er niet alleen op vertrouwen.\n- Voorkeuren hingen af van persoonlijke kenmerken, zoals lengte en zicht, wat pleit voor een aanpasbare opstelling.\n- De interface voelde intuïtief en vanzelfsprekend, maar de toetsen waren te klein en lagen te dicht bij elkaar om ze nauwkeurig met de pen te kiezen.\n- Deelnemers in het laboratorium vonden het instellen van de polijstparameters omslachtig, terwijl de fabrieksmedewerkers meer opties voor een nauwkeurige afwerking voorstelden.',
             'Deelnemers wenden snel aan VR en begrepen de toestand van het systeem en hun volgende taak. Nadelen: 11 van de 28 vonden de monitorcondities niet prettig door de slechte resolutie, wisselen tussen werkstuk en monitor was vermoeiend en de headset was zwaar.',
             'Uit deze feedback leidde ik vier aanbevelingen af voor VR-gebruikersstudies in HRI:\n- Maak de intenties van de robot transparant.\n- Zorg voor een goed gecontroleerde testomgeving.\n- Houd rekening met ergonomie en vermoeidheid.\n- Maak elementen goed te onderscheiden en realistisch.',
             'Beperkingen zijn de focus op de taak in plaats van op contextfactoren, de invloed van de aanwezigheid van de onderzoeker en van de beloning, bijwerkingen van VR en taalbarrières.',
@@ -399,7 +400,7 @@ export default {
           title: 'Ontwerprichtlijnen',
           short: 'Ik formuleerde ontwerprichtlijnen voor de definitieve interface, die de industriële partner [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) implementeerde.',
           paragraphs: [
-            'Ik leidde 4 ontwerprichtlijnen af om de definitieve configuratie van de interface te bepalen:\n- Vermijd beweging en verspreide interactie.\n- Houd vast aan een aanpasbare interface.\n- Gebruik een mobiele monitor met zoom en instelbare helderheid, voor overzicht van het te polijsten gebied en bediening van de robot op afstand.\n- Gebruik de wastafel als referentie om defecten te markeren en controleer die later op de tast.',
+            'Ik leidde 4 ontwerprichtlijnen af om de definitieve configuratie van de interface te bepalen:\n- Beperk beweging en ruimtelijk verspreide interactie tot een minimum.\n- Houd vast aan een aanpasbare interface.\n- Gebruik een mobiele monitor met zoom en instelbare helderheid, voor overzicht van het te polijsten gebied en bediening van de robot op afstand.\n- Gebruik de wastafel als referentie om defecten te markeren en controleer die later op de tast.',
             'De oplossing werd uiteindelijk door [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) geïmplementeerd in een tastbaar interactief prototype.',
           ],
         },

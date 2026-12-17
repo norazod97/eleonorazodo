@@ -331,12 +331,13 @@ export default {
           },
           bottomImage: { caption: 'Offenes Kodieren der wörtlichen Transkripte der Interviews nach der Aufgabe.' },
           postChart: {
-            title: 'Ergebnisse der Befragung nach jeder Bedingung, Mittelwerte',
+            title: 'Ergebnisse der Befragung nach jeder Konfiguration, Mittelwerte',
             subtitle: 'N = 28. Die Teilnehmenden füllten die Befragung nach jeder der vier Bedingungen aus.',
-            caption: 'SD = Standardabweichung. Bei der Beanspruchung sind niedrigere Werte besser.',
+            caption: 'SD = Standardabweichung.',
             groups: [
               {
                 title: 'Beanspruchung (NASA-TLX, Rohsumme 6–60)',
+                note: 'Bei der Beanspruchung sind niedrigere Werte besser.',
                 items: [
                   { label: 'C1: Werkstück' },
                   { label: 'C2: Werkstück + Touchscreen' },
@@ -389,7 +390,7 @@ export default {
             '**Stichprobenmerkmale:** 71 % der Teilnehmenden identifizierten sich als männlich und 29 % als weiblich (N = 28), bei einem Durchschnittsalter von 39 Jahren (SD = 13). Die Stichprobe stand Technologie insgesamt positiv gegenüber. Von den Teilnehmenden im Labor (N = 23) hatten 82,6 % bereits VR genutzt und schätzten vor allem Immersion und Realismus, viele empfanden es jedoch als anstrengend, das Headset lange zu tragen.',
             '**Aufgabenleistung:** Wenn die Teilnehmenden nur über den Monitor arbeiteten (C4), waren sie signifikant schneller und produktiver, doch die schlechte Auflösung erschwerte eine sorgfältige Fehlererkennung. C1 war der beste Kompromiss aus Bearbeitungszeit, fertigen Werkstücken und übersehenen Fehlern.',
             '**Subjektives Erleben:** Keine Konfiguration hob sich klar ab; jede hatte Vor- und Nachteile und Verbesserungspotenzial. User Experience (UX) insgesamt und pragmatische Qualität, die einzelnen Beanspruchungsdimensionen und die Technologieakzeptanz unterschieden sich nicht signifikant. Signifikante Unterschiede zeigten sich nur bei der hedonischen Qualität (UEQ-S, −3 bis +3), die in C4 (M = 1,07) höher war als in C2 (M = 0,63), und beim *Vertrauen in die Automatisierung* (1–7), das in C3 (M = 5,82) höher war als in C2 (M = 5,32).',
-            '**Interviewanalyse:** Eine thematische Analyse der Interviewtranskripte und Beobachtungsnotizen ergab folgende Themen:\n- Fehler wirkten auf dem Monitor unscharf, deshalb prüften die Teilnehmenden vor dem Markieren das Waschbecken selbst.\n- Der Wechsel zwischen Werkstück und Monitor war ermüdend und verwirrend, deshalb bevorzugten die Teilnehmenden einen einzigen Arbeitsplatz.\n- Den Monitor schätzten die Teilnehmenden dennoch für den Überblick über das ganze Werkstück, verlassen wollten sie sich aber nicht allein darauf.\n- Die Vorlieben hingen von persönlichen Merkmalen wie Körpergröße und Sehvermögen ab, was für einen anpassbaren Aufbau spricht.\n- Die Benutzeroberfläche wirkte intuitiv und selbsterklärend, ihre Tasten waren aber zu klein und zu nah beieinander, um sie mit dem Stift präzise zu wählen.\n- Die Teilnehmenden im Labor fanden das Einstellen der Polierparameter mühsam, die Beschäftigten aus der Fabrik schlugen dagegen weitere Optionen für eine präzise Nachbearbeitung vor.',
+            '**Analyse der qualitativen Daten:** Eine thematische Analyse der Interviewtranskripte und Beobachtungsnotizen ergab folgende Themen:\n- Fehler wirkten auf dem Monitor unscharf, deshalb prüften die Teilnehmenden vor dem Markieren das Waschbecken selbst.\n- Der Wechsel zwischen Werkstück und Monitor war ermüdend und verwirrend, deshalb bevorzugten die Teilnehmenden einen einzigen Arbeitsplatz.\n- Den Monitor schätzten die Teilnehmenden dennoch für den Überblick über das ganze Werkstück, verlassen wollten sie sich aber nicht allein darauf.\n- Die Vorlieben hingen von persönlichen Merkmalen wie Körpergröße und Sehvermögen ab, was für einen anpassbaren Aufbau spricht.\n- Die Benutzeroberfläche wirkte intuitiv und selbsterklärend, ihre Tasten waren aber zu klein und zu nah beieinander, um sie mit dem Stift präzise zu wählen.\n- Die Teilnehmenden im Labor fanden das Einstellen der Polierparameter mühsam, die Beschäftigten aus der Fabrik schlugen dagegen weitere Optionen für eine präzise Nachbearbeitung vor.',
             'Die Teilnehmenden gewöhnten sich schnell an VR und verstanden den Systemzustand und ihre nächste Aufgabe. Nachteile: 11 von 28 mochten die Monitor-Bedingungen wegen der schlechten Auflösung nicht, der Wechsel zwischen Werkstück und Monitor war anstrengend, und das Headset war schwer.',
             'Aus diesem Feedback leitete ich vier Empfehlungen für VR-Nutzerstudien in der HRI ab:\n- Die Absichten des Roboters transparent machen.\n- Für eine gut kontrollierte Testumgebung sorgen.\n- Ergonomie und Ermüdung berücksichtigen.\n- Elemente leicht unterscheidbar und realistisch gestalten.',
             'Einschränkungen sind der Fokus auf die Aufgabe statt auf Kontextfaktoren, der Einfluss der Anwesenheit der Forschenden und der Vergütung, Nebenwirkungen von VR sowie Sprachbarrieren.',
@@ -399,7 +400,7 @@ export default {
           title: 'Gestaltungsrichtlinien',
           short: 'Ich formulierte Gestaltungsrichtlinien für die finale Benutzeroberfläche, die der Industriepartner [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) umsetzte.',
           paragraphs: [
-            'Ich leitete 4 Gestaltungsrichtlinien ab, um die finale Konfiguration der Benutzeroberfläche zu bestimmen:\n- Bewegung und verteilte Interaktion vermeiden.\n- Bei einer anpassbaren Benutzeroberfläche bleiben.\n- Einen mobilen Monitor mit Zoom und einstellbarer Helligkeit verwenden, für den Überblick über die zu polierende Fläche und die Fernsteuerung des Roboters.\n- Das Waschbecken als Referenz zum Markieren der Fehler nutzen und es später durch Ertasten prüfen.',
+            'Ich leitete 4 Gestaltungsrichtlinien ab, um die finale Konfiguration der Benutzeroberfläche zu bestimmen:\n- Bewegung und räumlich verteilte Interaktion minimieren.\n- Bei einer anpassbaren Benutzeroberfläche bleiben.\n- Einen mobilen Monitor mit Zoom und einstellbarer Helligkeit verwenden, für den Überblick über die zu polierende Fläche und die Fernsteuerung des Roboters.\n- Das Waschbecken als Referenz zum Markieren der Fehler nutzen und es später durch Ertasten prüfen.',
             'Die Lösung wurde schließlich von [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) in einem greifbaren interaktiven Prototyp umgesetzt.',
           ],
         },

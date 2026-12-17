@@ -331,12 +331,13 @@ export default {
           },
           bottomImage: { caption: 'Codificación abierta de las transcripciones literales de las entrevistas posteriores a la tarea.' },
           postChart: {
-            title: 'Resultados de la encuesta tras cada condición, medias',
+            title: 'Resultados de la encuesta tras cada configuración, medias',
             subtitle: 'N = 28. Los participantes respondieron la encuesta después de cada una de las cuatro condiciones.',
-            caption: 'SD = desviación estándar. En la carga de trabajo, las puntuaciones más bajas son mejores.',
+            caption: 'SD = desviación estándar.',
             groups: [
               {
                 title: 'Carga de trabajo (NASA-TLX, suma bruta 6–60)',
+                note: 'En la carga de trabajo, las puntuaciones más bajas son mejores.',
                 items: [
                   { label: 'C1: pieza' },
                   { label: 'C2: pieza + pantalla táctil' },
@@ -389,7 +390,7 @@ export default {
             '**Características de la muestra:** el 71 % de los participantes se identificó como hombre y el 29 % como mujer (N = 28), con una edad media de 39 años (SD = 13). La muestra era en general favorable a la tecnología. De los participantes del laboratorio (N = 23), el 82,6 % ya había usado la RV y valoraba sobre todo su inmersión y realismo, aunque a muchos les resultaba cansado llevar el visor durante mucho tiempo.',
             '**Rendimiento en la tarea:** los participantes fueron significativamente más rápidos y productivos al trabajar solo con el monitor (C4), pero su mala resolución dificultaba detectar los defectos con cuidado. C1 fue el mejor compromiso entre tiempo, piezas entregadas y defectos no detectados.',
             '**Experiencia subjetiva:** ninguna configuración destacó con claridad; cada una tenía ventajas e inconvenientes y margen de mejora. La experiencia de usuario (UX) global y la calidad pragmática, las dimensiones individuales de la carga de trabajo y la aceptación tecnológica no difirieron de forma significativa. Solo surgieron diferencias significativas en la calidad hedónica (UEQ-S, de −3 a +3), mayor en C4 (M = 1,07) que en C2 (M = 0,63), y en la *confianza en la automatización* (1–7), mayor en C3 (M = 5,82) que en C2 (M = 5,32).',
-            '**Análisis de las entrevistas:** un análisis temático de las transcripciones de las entrevistas y de las notas de observación reveló estos temas:\n- Los defectos se veían borrosos en el monitor, por lo que los participantes revisaban el propio lavabo antes de marcar.\n- Alternar entre la pieza y el monitor resultaba cansado y confuso, por lo que los participantes preferían trabajar en un solo puesto.\n- Aun así, los participantes valoraban el monitor por la visión de conjunto de toda la pieza, pero no se fiarían solo de él.\n- Las preferencias dependían de características personales, como la estatura y la vista, lo que aboga por una configuración personalizable.\n- La interfaz resultaba intuitiva y autoexplicativa, pero sus teclas eran demasiado pequeñas y estaban demasiado juntas para seleccionarlas con precisión con el lápiz.\n- Los participantes del laboratorio consideraron tedioso ajustar los parámetros de pulido, mientras que los trabajadores de la fábrica propusieron más opciones para un acabado preciso.',
+            '**Análisis de los datos cualitativos:** un análisis temático de las transcripciones de las entrevistas y de las notas de observación reveló estos temas:\n- Los defectos se veían borrosos en el monitor, por lo que los participantes revisaban el propio lavabo antes de marcar.\n- Alternar entre la pieza y el monitor resultaba cansado y confuso, por lo que los participantes preferían trabajar en un solo puesto.\n- Aun así, los participantes valoraban el monitor por la visión de conjunto de toda la pieza, pero no se fiarían solo de él.\n- Las preferencias dependían de características personales, como la estatura y la vista, lo que aboga por una configuración personalizable.\n- La interfaz resultaba intuitiva y autoexplicativa, pero sus teclas eran demasiado pequeñas y estaban demasiado juntas para seleccionarlas con precisión con el lápiz.\n- Los participantes del laboratorio consideraron tedioso ajustar los parámetros de pulido, mientras que los trabajadores de la fábrica propusieron más opciones para un acabado preciso.',
             'Los participantes se acostumbraron rápido a la RV y entendieron el estado del sistema y su siguiente tarea. Como inconvenientes, a 11 de 28 no les gustaron las condiciones con monitor por la mala resolución, alternar entre la pieza y el monitor resultaba cansado y el visor pesaba.',
             'A partir de estos comentarios derivé cuatro recomendaciones para estudios con usuarios en RV en HRI:\n- Hacer transparentes las intenciones del robot.\n- Ofrecer un entorno de prueba bien controlado.\n- Tener en cuenta la ergonomía y el cansancio.\n- Hacer que los elementos sean fáciles de distinguir y realistas.',
             'Entre las limitaciones están el foco en la tarea más que en los factores contextuales, la influencia de la presencia del investigador y de la recompensa, los efectos secundarios de la RV y las barreras lingüísticas.',
@@ -399,7 +400,7 @@ export default {
           title: 'Directrices de diseño',
           short: 'Formulé directrices de diseño para la interfaz final, que implementó el socio industrial [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/).',
           paragraphs: [
-            'Derivé 4 directrices de diseño para orientar la configuración final de la interfaz:\n- Evitar el movimiento y la interacción distribuida.\n- Mantener una interfaz personalizable.\n- Usar un monitor móvil con zoom y brillo ajustable, para tener una visión general de la zona a pulir y controlar el robot a distancia.\n- Usar el lavabo como referencia para marcar los defectos y comprobarlo después al tacto.',
+            'Derivé 4 directrices de diseño para orientar la configuración final de la interfaz:\n- Minimizar el movimiento y la interacción dispersa en el espacio.\n- Mantener una interfaz personalizable.\n- Usar un monitor móvil con zoom y brillo ajustable, para tener una visión general de la zona a pulir y controlar el robot a distancia.\n- Usar el lavabo como referencia para marcar los defectos y comprobarlo después al tacto.',
             'Finalmente, [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) implementó la solución en un prototipo interactivo tangible.',
           ],
         },

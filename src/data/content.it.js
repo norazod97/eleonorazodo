@@ -331,12 +331,13 @@ export default {
           },
           bottomImage: { caption: 'Codifica aperta delle trascrizioni verbatim delle interviste post-compito.' },
           postChart: {
-            title: 'Risultati del questionario dopo ogni condizione, medie',
+            title: 'Risultati del questionario dopo ogni configurazione, medie',
             subtitle: 'N = 28. I partecipanti hanno compilato il questionario dopo ognuna delle quattro condizioni.',
-            caption: 'SD = deviazione standard. Per il carico di lavoro, punteggi più bassi sono migliori.',
+            caption: 'SD = deviazione standard.',
             groups: [
               {
                 title: 'Carico di lavoro (NASA-TLX, somma grezza 6–60)',
+                note: 'Per il carico di lavoro, punteggi più bassi sono migliori.',
                 items: [
                   { label: 'C1: pezzo' },
                   { label: 'C2: pezzo + touchscreen' },
@@ -389,7 +390,7 @@ export default {
             '**Caratteristiche del campione:** il 71% dei partecipanti si è identificato come maschio e il 29% come femmina (N = 28), con un’età media di 39 anni (SD = 13). Il campione era in generale favorevole alla tecnologia. Tra i partecipanti in laboratorio (N = 23), l’82,6% aveva già usato la VR e ne apprezzava soprattutto immersività e realismo, ma molti trovavano faticoso indossare il visore a lungo.',
             '**Prestazioni nel compito:** i partecipanti sono stati significativamente più rapidi e produttivi lavorando solo con il monitor (C4), ma la scarsa risoluzione ostacolava un’individuazione accurata dei difetti. C1 è stata il miglior compromesso tra tempo, pezzi consegnati e difetti mancati.',
             '**Esperienza soggettiva:** nessuna configurazione si è distinta chiaramente; ognuna aveva pro e contro e margini di miglioramento. La user experience (UX) complessiva e la qualità pragmatica, le singole dimensioni del carico di lavoro e l’accettazione tecnologica non differivano in modo significativo. Sono emerse differenze significative solo per la qualità edonica (UEQ-S, da −3 a +3), più alta in C4 (M = 1,07) che in C2 (M = 0,63), e per la *fiducia nell’automazione* (1–7), più alta in C3 (M = 5,82) che in C2 (M = 5,32).',
-            '**Analisi delle interviste:** un’analisi tematica delle trascrizioni delle interviste e delle note di osservazione ha fatto emergere questi temi:\n- I difetti apparivano sfocati sul monitor, quindi i partecipanti controllavano il lavabo stesso prima di marcare.\n- Passare dal pezzo al monitor era faticoso e disorientante, quindi i partecipanti preferivano lavorare a una sola postazione.\n- I partecipanti apprezzavano comunque il monitor per la visione d’insieme dell’intero pezzo, ma non si sarebbero fidati solo di esso.\n- Le preferenze dipendevano da caratteristiche personali, come statura e vista, il che suggerisce una configurazione personalizzabile.\n- L’interfaccia risultava intuitiva e autoesplicativa, ma i suoi tasti erano troppo piccoli e ravvicinati per selezionarli con precisione con la penna.\n- I partecipanti in laboratorio hanno trovato noioso impostare i parametri di lucidatura, mentre gli operai della fabbrica hanno proposto più opzioni per una rifinitura precisa.',
+            '**Analisi dei dati qualitativi:** un’analisi tematica delle trascrizioni delle interviste e delle note di osservazione ha fatto emergere questi temi:\n- I difetti apparivano sfocati sul monitor, quindi i partecipanti controllavano il lavabo stesso prima di marcare.\n- Passare dal pezzo al monitor era faticoso e disorientante, quindi i partecipanti preferivano lavorare a una sola postazione.\n- I partecipanti apprezzavano comunque il monitor per la visione d’insieme dell’intero pezzo, ma non si sarebbero fidati solo di esso.\n- Le preferenze dipendevano da caratteristiche personali, come statura e vista, il che suggerisce una configurazione personalizzabile.\n- L’interfaccia risultava intuitiva e autoesplicativa, ma i suoi tasti erano troppo piccoli e ravvicinati per selezionarli con precisione con la penna.\n- I partecipanti in laboratorio hanno trovato noioso impostare i parametri di lucidatura, mentre gli operai della fabbrica hanno proposto più opzioni per una rifinitura precisa.',
             'I partecipanti si sono abituati in fretta alla VR e capivano lo stato del sistema e il compito successivo. Tra gli svantaggi, a 11 su 28 non sono piaciute le condizioni con il monitor per la scarsa risoluzione, passare dal pezzo al monitor era faticoso e il visore era pesante.',
             'Da questo feedback ho ricavato quattro raccomandazioni per studi con utenti in VR nell’ambito HRI:\n- Rendere trasparenti le intenzioni del robot.\n- Garantire un ambiente di test ben controllato.\n- Tenere conto di ergonomia e affaticamento.\n- Rendere gli elementi facili da distinguere e realistici.',
             'Tra i limiti: l’attenzione al compito più che ai fattori contestuali, l’influenza della presenza dei ricercatori e della ricompensa, gli effetti collaterali della VR e le barriere linguistiche.',
@@ -399,7 +400,7 @@ export default {
           title: 'Linee guida di design',
           short: 'Ho formulato linee guida di design per l’interfaccia finale, implementata dal partner industriale [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/).',
           paragraphs: [
-            'Ho ricavato 4 linee guida di design per orientare la configurazione finale dell’interfaccia:\n- Evitare gli spostamenti e l’interazione distribuita.\n- Mantenere un’interfaccia personalizzabile.\n- Usare un monitor mobile con zoom e luminosità regolabile, per avere una panoramica dell’area da lucidare e controllare il robot a distanza.\n- Usare il lavabo come riferimento per segnare i difetti e verificarlo poi al tatto.',
+            'Ho ricavato 4 linee guida di design per orientare la configurazione finale dell’interfaccia:\n- Ridurre al minimo gli spostamenti e l’interazione dispersa nello spazio.\n- Mantenere un’interfaccia personalizzabile.\n- Usare un monitor mobile con zoom e luminosità regolabile, per avere una panoramica dell’area da lucidare e controllare il robot a distanza.\n- Usare il lavabo come riferimento per segnare i difetti e verificarlo poi al tatto.',
             'La soluzione è stata infine implementata da [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) in un prototipo interattivo tangibile.',
           ],
         },

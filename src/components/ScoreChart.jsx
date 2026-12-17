@@ -97,6 +97,9 @@ export default function ScoreChart({ data, compact = false }) {
               <ExpandMoreIcon className="chev" fontSize="small" sx={{ transition: 'transform .2s' }} />
             </Box>
             <Box sx={{ pt: 1, pb: 1.5 }}>
+              {g.note && (
+                <Typography variant="body2" color="text.secondary" sx={{ mb: 1.5 }}>{g.note}</Typography>
+              )}
               <Rows items={g.items} max={g.max || max} lang={lang} compact={compact} />
               {/* Subscales shown inside their parent scale, e.g. UEQ-S pragmatic and hedonic quality */}
               {g.subgroups?.map((sg) => (

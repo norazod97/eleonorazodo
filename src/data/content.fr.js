@@ -332,12 +332,13 @@ export default {
           },
           bottomImage: { caption: 'Codage ouvert des transcriptions verbatim des entretiens post-tâche.' },
           postChart: {
-            title: 'Résultats du questionnaire après chaque condition, moyennes',
+            title: 'Résultats du questionnaire après chaque configuration, moyennes',
             subtitle: 'N = 28. Les participants ont rempli le questionnaire après chacune des quatre conditions.',
-            caption: 'SD = écart type. Pour la charge de travail, les scores bas sont meilleurs.',
+            caption: 'SD = écart type.',
             groups: [
               {
                 title: 'Charge de travail (NASA-TLX, somme brute 6–60)',
+                note: 'Pour la charge de travail, les scores bas sont meilleurs.',
                 items: [
                   { label: 'C1 : pièce' },
                   { label: 'C2 : pièce + écran tactile' },
@@ -390,7 +391,7 @@ export default {
             '**Caractéristiques de l’échantillon :** 71 % des participants se sont identifiés comme hommes et 29 % comme femmes (N = 28), avec un âge moyen de 39 ans (SD = 13). L’échantillon était globalement favorable à la technologie. Parmi les participants en laboratoire (N = 23), 82,6 % avaient déjà utilisé la RV et en appréciaient surtout l’immersion et le réalisme, mais beaucoup trouvaient fatigant de porter le casque longtemps.',
             '**Performance :** les participants étaient significativement plus rapides et productifs en travaillant uniquement avec l’écran (C4), mais sa mauvaise résolution gênait une détection soigneuse des défauts. C1 était le meilleur compromis entre temps, pièces livrées et défauts manqués.',
             '**Expérience subjective :** aucune configuration ne s’est clairement démarquée ; chacune avait des avantages et des inconvénients, avec une marge d’amélioration. L’expérience utilisateur (UX) globale et la qualité pragmatique, les dimensions individuelles de la charge de travail et l’acceptation technologique ne différaient pas significativement. Des différences significatives sont apparues uniquement pour la qualité hédonique (UEQ-S, de −3 à +3), plus élevée en C4 (M = 1,07) qu’en C2 (M = 0,63), et pour la *confiance dans l’automatisation* (1–7), plus élevée en C3 (M = 5,82) qu’en C2 (M = 5,32).',
-            '**Analyse des entretiens :** une analyse thématique des transcriptions d’entretiens et des notes d’observation a fait émerger ces thèmes :\n- Les défauts paraissaient flous sur le moniteur, si bien que les participants vérifiaient le lavabo lui-même avant de marquer.\n- Alterner entre la pièce et le moniteur était fatigant et déroutant, si bien que les participants préféraient travailler à un seul poste.\n- Les participants appréciaient malgré tout le moniteur pour sa vue d’ensemble de toute la pièce, sans pour autant s’y fier seul.\n- Les préférences dépendaient de caractéristiques personnelles, comme la taille et la vue, ce qui plaide pour une configuration personnalisable.\n- L’interface semblait intuitive et explicite, mais ses touches étaient trop petites et trop rapprochées pour être sélectionnées avec précision au stylet.\n- Les participants en laboratoire ont trouvé fastidieux de régler les paramètres de polissage, tandis que les ouvriers de l’usine ont proposé davantage d’options pour une finition précise.',
+            '**Analyse des données qualitatives :** une analyse thématique des transcriptions d’entretiens et des notes d’observation a fait émerger ces thèmes :\n- Les défauts paraissaient flous sur le moniteur, si bien que les participants vérifiaient le lavabo lui-même avant de marquer.\n- Alterner entre la pièce et le moniteur était fatigant et déroutant, si bien que les participants préféraient travailler à un seul poste.\n- Les participants appréciaient malgré tout le moniteur pour sa vue d’ensemble de toute la pièce, sans pour autant s’y fier seul.\n- Les préférences dépendaient de caractéristiques personnelles, comme la taille et la vue, ce qui plaide pour une configuration personnalisable.\n- L’interface semblait intuitive et explicite, mais ses touches étaient trop petites et trop rapprochées pour être sélectionnées avec précision au stylet.\n- Les participants en laboratoire ont trouvé fastidieux de régler les paramètres de polissage, tandis que les ouvriers de l’usine ont proposé davantage d’options pour une finition précise.',
             'Les participants se sont vite habitués à la RV et comprenaient l’état du système et leur prochaine tâche. En revanche, 11 sur 28 n’ont pas aimé les conditions avec écran à cause de la mauvaise résolution, passer de la pièce à l’écran était fatigant et le casque pesait lourd.',
             'De ces retours, j’ai tiré quatre recommandations pour les études utilisateur en RV dans le domaine HRI :\n- Rendre transparentes les intentions du robot.\n- Offrir un environnement de test bien contrôlé.\n- Tenir compte de l’ergonomie et de la fatigue.\n- Rendre les éléments faciles à distinguer et réalistes.',
             'Les limites comprennent l’accent mis sur la tâche plutôt que sur les facteurs contextuels, l’influence de la présence des chercheurs et de la rémunération, les effets secondaires de la RV et les barrières linguistiques.',
@@ -400,7 +401,7 @@ export default {
           title: 'Recommandations de conception',
           short: 'J’ai formulé des recommandations de conception pour l’interface finale, mise en œuvre par le partenaire industriel [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/).',
           paragraphs: [
-            'J’ai dégagé 4 recommandations de conception pour orienter la configuration finale de l’interface :\n- Éviter les déplacements et l’interaction répartie.\n- Conserver une interface personnalisable.\n- Utiliser un écran mobile avec zoom et luminosité réglable, pour avoir une vue d’ensemble de la zone à polir et commander le robot à distance.\n- Utiliser la vasque comme référence pour marquer les défauts, puis la vérifier au toucher.',
+            'J’ai dégagé 4 recommandations de conception pour orienter la configuration finale de l’interface :\n- Réduire au minimum les déplacements et l’interaction dispersée dans l’espace.\n- Conserver une interface personnalisable.\n- Utiliser un écran mobile avec zoom et luminosité réglable, pour avoir une vue d’ensemble de la zone à polir et commander le robot à distance.\n- Utiliser la vasque comme référence pour marquer les défauts, puis la vérifier au toucher.',
             'La solution a finalement été mise en œuvre par [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) dans un prototype interactif tangible.',
           ],
         },
