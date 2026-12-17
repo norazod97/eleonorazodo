@@ -171,6 +171,8 @@ export default function ProjectDetail() {
           {p.process.map((step, i) => {
             // Phase shown together with the previous one (see pairNext)
             if (p.process[i - 1]?.pairNext) return null;
+            // Timeline position: a phase that continues the previous one shares its number
+            const nums = p.process.reduce((a, s) => [...a, (a.length ? a[a.length - 1] : -1) + (s.continues ? 0 : 1)], []);
             const phaseText = (step, i) => (
               <Box>
                 {step.period && (
@@ -190,10 +192,10 @@ export default function ProjectDetail() {
                       bgcolor: 'primary.main', color: '#fff', fontWeight: 700, fontSize: '1.4rem', lineHeight: 1,
                     }}
                   >
-                    {i + 1}
+                    {nums[i] + 1}
                   </Box>
                   <Typography variant="h5" component="h3">
-                    <Box component="span" sx={visuallyHidden}>{i + 1}. </Box>
+                    <Box component="span" sx={visuallyHidden}>{nums[i] + 1}. </Box>
                     {step.title}
                   </Typography>
                 </Stack>
@@ -247,7 +249,7 @@ export default function ProjectDetail() {
               return (
                 <Box key={step.title}>
                   <Box sx={{ display: 'grid', gridTemplateColumns: { xs: 'minmax(0, 1fr)', md: 'repeat(2, minmax(0, 1fr))' }, gridTemplateRows: { md: 'auto 1fr' }, columnGap: 6, rowGap: { xs: 4, md: 6 } }}>
-                    <Box id={phaseId(i)} data-index={i} component="section" sx={{ ...sectionSx, ...right, gridRow: { md: 1 } }}>{text}</Box>
+                    <Box id={phaseId(nums[i])} data-index={nums[i]} component="section" sx={{ ...sectionSx, ...right, gridRow: { md: 1 } }}>{text}</Box>
                     <Box sx={{ gridColumn: { md: 1 }, gridRow: { md: '1 / span 2' } }}>
                       <Box sx={{ maxWidth: step.imageMaxWidth || 'none', mx: 'auto' }}>
                         <Figure src={step.image} alt={step.imageAlt || step.title} />
@@ -259,7 +261,7 @@ export default function ProjectDetail() {
                         )}
                       </Box>
                     </Box>
-                    <Box id={phaseId(i + 1)} data-index={i + 1} component="section" sx={{ ...sectionSx, ...right, gridRow: { md: 2 } }}>{phaseText(next, i + 1)}</Box>
+                    <Box id={phaseId(nums[i + 1])} data-index={nums[i + 1]} component="section" sx={{ ...sectionSx, ...right, gridRow: { md: 2 } }}>{phaseText(next, i + 1)}</Box>
                   </Box>
                   <Box component="figure" sx={{ m: 0, mt: 4 }}>
                     <Figure src={next.image} alt={next.imageCaption || next.imageAlt || next.title} />
@@ -274,7 +276,7 @@ export default function ProjectDetail() {
             // Phase with a chart: text on the left, chart on the right (stacked on phones)
             if (step.chart && images.length === 0) {
               return (
-                <Box key={step.title} id={phaseId(i)} data-index={step.continues ? i - 1 : i} component="section" sx={sectionSx}>
+                <Box key={step.title} id={step.continues ? undefined : phaseId(nums[i])} data-index={nums[i]} component="section" sx={sectionSx}>
                   <Grid container spacing={{ xs: 3, md: 6 }} alignItems="flex-start">
                     {/* Text stays in view while the taller chart scrolls past */}
                     <Grid size={{ xs: 12, md: 6 }} sx={{ position: { md: 'sticky' }, top: { md: 96 } }}>{text}</Grid>
@@ -315,7 +317,7 @@ export default function ProjectDetail() {
                 </Box>
               ));
               return (
-                <Box key={step.title} id={phaseId(i)} data-index={i} component="section" sx={sectionSx}>
+                <Box key={step.title} id={phaseId(nums[i])} data-index={nums[i]} component="section" sx={sectionSx}>
                   <Grid container spacing={{ xs: 3, md: 6 }} alignItems="flex-start" direction={{ xs: 'column', md: i % 2 === 1 && !step.imagesRight ? 'row-reverse' : 'row' }}>
                     <Grid size={{ xs: 12, md: 6 }}>
                       {text}
@@ -345,7 +347,7 @@ export default function ProjectDetail() {
             // Text-only phase, or wide phase with figure(s) below the text
             if (step.wide || images.length !== 1) {
               return (
-                <Box key={step.title} id={phaseId(i)} data-index={i} component="section" sx={sectionSx}>
+                <Box key={step.title} id={phaseId(nums[i])} data-index={nums[i]} component="section" sx={sectionSx}>
                   <Box sx={{ maxWidth: 760 }}>{text}</Box>
                   {images.length === 1 && <Box sx={{ mt: 3 }}><Figure src={images[0]} alt={step.title} /></Box>}
                   {images.length > 1 && (
@@ -390,7 +392,7 @@ export default function ProjectDetail() {
             }
             const imageFirst = i % 2 === 1;
             return (
-              <Box key={step.title} id={phaseId(i)} data-index={i} component="section" sx={sectionSx}>
+              <Box key={step.title} id={phaseId(nums[i])} data-index={nums[i]} component="section" sx={sectionSx}>
                 <Grid container spacing={{ xs: 3, md: 6 }} alignItems="center" direction={{ xs: 'column-reverse', md: imageFirst ? 'row-reverse' : 'row' }}>
                   <Grid size={{ xs: 12, md: 6 }}>{text}</Grid>
                   <Grid size={{ xs: 12, md: 6 }}>

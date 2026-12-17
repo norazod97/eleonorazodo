@@ -265,7 +265,7 @@ export default {
         },
         {
           title: 'Modelo de tarea',
-          short: 'Modelé un escenario de colaboración humano-robot sin vallas.',
+          short: 'Modelé un escenario de colaboración humano-robot (HRC) sin vallas, en el que los artesanos de Lottmann realizan el control de calidad y el pulido con la ayuda de un cobot.',
           paragraphs: [
             'Sinteticé los datos recogidos durante la investigación contextual y revisé la literatura académica sobre el diseño de interfaces para controlar cobots industriales y semiautomatizar procesos de fabricación personalizada. Desarrollé el modelo de asignación de tareas para que se asemejara a la práctica original de los trabajadores y, a la vez, redujera el esfuerzo físico que exigía, confiando el pulido al robot.',
           ],
@@ -366,10 +366,16 @@ export default {
             '**Rendimiento en la tarea:** los participantes fueron significativamente más rápidos y productivos al trabajar solo con el monitor (C4), pero su mala resolución dificultaba detectar los defectos con cuidado. C1 fue el mejor compromiso entre tiempo, piezas entregadas y defectos no detectados.',
             '**Experiencia subjetiva:** ninguna configuración destacó con claridad; cada una tenía ventajas e inconvenientes y margen de mejora. La experiencia de usuario (UX) global y la calidad pragmática, las dimensiones individuales de la carga de trabajo y la aceptación tecnológica no difirieron de forma significativa. Solo surgieron diferencias significativas en la calidad hedónica (UEQ-S, de −3 a +3), mayor en C4 (M = 1,07) que en C2 (M = 0,63), y en la *confianza en la automatización* (1–7), mayor en C3 (M = 5,82) que en C2 (M = 5,32).',
             '**Análisis de las entrevistas:** un análisis temático de las transcripciones de las entrevistas y de las notas de observación reveló estos temas:\n- Los defectos se veían borrosos en el monitor, por lo que los participantes revisaban el propio lavabo antes de marcar.\n- Alternar entre la pieza y el monitor resultaba cansado y confuso, por lo que los participantes preferían trabajar en un solo puesto.\n- Aun así, los participantes valoraban el monitor por la visión de conjunto de toda la pieza, pero no se fiarían solo de él.\n- Las preferencias dependían de características personales, como la estatura y la vista, lo que aboga por una configuración personalizable.\n- La interfaz resultaba intuitiva y autoexplicativa, pero sus teclas eran demasiado pequeñas y estaban demasiado juntas para seleccionarlas con precisión con el lápiz.\n- Los participantes del laboratorio consideraron tedioso ajustar los parámetros de pulido, mientras que los trabajadores de la fábrica propusieron más opciones para un acabado preciso.',
-            'A partir de ahí formulé cuatro directrices de diseño para la siguiente versión:\n- Evitar el movimiento y la interacción distribuida.\n- Mantener una interfaz personalizable.\n- Usar un monitor móvil con zoom y brillo ajustable, para tener una visión general de la zona a pulir y controlar el robot a distancia.\n- Usar el lavabo como referencia para marcar los defectos y comprobarlo después al tacto.',
             'Los participantes se acostumbraron rápido a la RV y entendieron el estado del sistema y su siguiente tarea. Como inconvenientes, a 11 de 28 no les gustaron las condiciones con monitor por la mala resolución, alternar entre la pieza y el monitor resultaba cansado y el visor pesaba.',
             'A partir de estos comentarios derivé cuatro recomendaciones para estudios con usuarios en RV en HRI:\n- Hacer transparentes las intenciones del robot.\n- Ofrecer un entorno de prueba bien controlado.\n- Tener en cuenta la ergonomía y el cansancio.\n- Hacer que los elementos sean fáciles de distinguir y realistas.',
             'Entre las limitaciones están el foco en la tarea más que en los factores contextuales, la influencia de la presencia del investigador y de la recompensa, los efectos secundarios de la RV y las barreras lingüísticas.',
+          ],
+        },
+        {
+          title: 'Directrices de diseño',
+          short: 'Formulé directrices de diseño para la interfaz final, que implementó el socio industrial [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/).',
+          paragraphs: [
+            'A partir de ahí formulé cuatro directrices de diseño para la siguiente versión:\n- Evitar el movimiento y la interacción distribuida.\n- Mantener una interfaz personalizable.\n- Usar un monitor móvil con zoom y brillo ajustable, para tener una visión general de la zona a pulir y controlar el robot a distancia.\n- Usar el lavabo como referencia para marcar los defectos y comprobarlo después al tacto.',
           ],
         },
       ],

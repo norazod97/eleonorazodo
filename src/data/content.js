@@ -396,7 +396,7 @@ export const projects = [
       },
       {
         title: 'Task model',
-        short: 'I modelled a fenceless human-robot collaboration scenario.',
+        short: 'I modelled a fenceless human-robot collaboration (HRC) scenario for Lottmann’s craftsmen to complete quality assurance and polishing with the assistance of a cobot.',
         pairNext: true,
         image: 'images/task-model.png',
         nda: true,
@@ -517,10 +517,16 @@ export const projects = [
           '**Task performance:** participants were significantly quicker and more productive when working only via the monitor (C4), but its poor resolution hindered careful defect detection. C1 was the best compromise across completion time, delivered items and missed defects.',
           '**Subjective experience:** no configuration clearly stood out; each had pros and cons, with room for improvement. Overall user experience (UX) and pragmatic quality, the single workload dimensions and technology acceptance did not differ significantly. Significant differences emerged only for hedonic quality (UEQ-S, −3 to +3), higher in C4 (M = 1.07) than in C2 (M = 0.63), and for *trust in automation* (1–7), higher in C3 (M = 5.82) than in C2 (M = 5.32).',
           '**Interview analysis:** a thematic analysis of the interview transcripts and observation notes surfaced these themes:\n- Defects looked blurry on the monitor, so participants checked the washbasin itself before marking.\n- Switching between workpiece and monitor was tiring and confusing, so participants preferred to work at a single station.\n- Participants still valued the monitor for its overview of the whole workpiece, but would not trust it alone.\n- Preferences depended on personal characteristics, such as height and eyesight, which calls for a customizable set-up.\n- The UI felt intuitive and self-explanatory, but its keys were too small and close together to select precisely with the pen.\n- Laboratory participants found setting the polishing parameters tedious, while the factory workers suggested more options for precise refining.',
-          'I formulated four design guidelines for the next version:\n- Avoid movement and distributed interaction.\n- Stick to a customizable interface.\n- Use a mobile monitor with zoom and adjustable brightness, for an overview of the area to polish and remote control of the robot.\n- Use the washbasin as the reference to mark defects, and check it later by touch.',
           'Participants got used to VR quickly and understood the state of the system and their next task. On the downside, 11 of 28 disliked the monitor conditions because of the poor resolution, switching between workpiece and monitor was tiring, and the headset felt heavy.',
           'From this feedback, I derived four recommendations for VR user studies in HRI:\n- Make the robot’s intentions transparent.\n- Provide a well-controlled test environment.\n- Keep ergonomics and exhaustion in mind.\n- Make elements easy to distinguish and realistic to look at.',
           'Limitations include the focus on the task rather than on contextual factors, the influence of researcher presence and reward, side effects of VR, and language barriers.',
+        ],
+      },
+      {
+        title: 'Design guidelines',
+        short: 'I formulated design guidelines for the final interface, which was implemented by the industry partner [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/).',
+        paragraphs: [
+          'I formulated four design guidelines for the next version:\n- Avoid movement and distributed interaction.\n- Stick to a customizable interface.\n- Use a mobile monitor with zoom and adjustable brightness, for an overview of the area to polish and remote control of the robot.\n- Use the washbasin as the reference to mark defects, and check it later by touch.',
         ],
       },
     ],
