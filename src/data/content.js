@@ -233,7 +233,7 @@ export const projects = [
       },
       {
         title: 'Survey',
-        short: 'I surveyed 12 industrial automation and welding experts, recruited via the [COROB consortium](https://corob-project.eu/meet-the-consortium/), to investigate the acceptance and perception of the technology and gather feedback on task allocation and interaction modalities.',
+        short: 'I surveyed 12 industrial automation and welding experts, recruited via the [COROB consortium](https://corob-project.eu/meet-the-consortium/), to investigate the acceptance and perception of the technology and gather feedback on proposed task allocation and interaction modalities.',
         chart: {
           title: 'Survey results',
           subtitle: 'Mean scores out of 7. N = 12, measured on a 5-point Likert scale and linearly rescaled to a 7-point scale, the original format of TAM-R and HUROX. Higher scores indicate a more favourable attitude towards the technology.',

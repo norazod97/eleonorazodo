@@ -136,7 +136,7 @@ export default {
         },
         {
           title: 'Questionario',
-          short: 'Ho somministrato un questionario a 12 esperti di automazione industriale e saldatura, reclutati tramite il [consorzio COROB](https://corob-project.eu/meet-the-consortium/), per indagare accettazione e percezione della tecnologia e raccogliere feedback su distribuzione dei compiti e modalità di interazione.',
+          short: 'Ho somministrato un questionario a 12 esperti di automazione industriale e saldatura, reclutati tramite il [consorzio COROB](https://corob-project.eu/meet-the-consortium/), per indagare accettazione e percezione della tecnologia e raccogliere feedback sulla distribuzione dei compiti e sulle modalità di interazione proposte.',
           chart: {
             title: 'Risultati del questionario',
             subtitle: 'Medie su 7. N = 12, misurato su una scala Likert a 5 punti e riscalato linearmente su una scala a 7 punti, il formato originale di TAM-R e HUROX. Punteggi più alti indicano un atteggiamento più favorevole verso la tecnologia.',

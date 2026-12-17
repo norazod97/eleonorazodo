@@ -136,7 +136,7 @@ export default {
         },
         {
           title: 'Enquête',
-          short: 'Ik hield een enquête onder 12 experts in industriële automatisering en lassen, geworven via het [COROB-consortium](https://corob-project.eu/meet-the-consortium/), om de acceptatie en perceptie van de technologie te onderzoeken en feedback te verzamelen over taakverdeling en interactiemodaliteiten.',
+          short: 'Ik hield een enquête onder 12 experts in industriële automatisering en lassen, geworven via het [COROB-consortium](https://corob-project.eu/meet-the-consortium/), om de acceptatie en perceptie van de technologie te onderzoeken en feedback te verzamelen over de voorgestelde taakverdeling en interactiemodaliteiten.',
           chart: {
             title: 'Enquêteresultaten',
             subtitle: 'Gemiddelden op 7. N = 12, gemeten op een 5-punts Likertschaal en lineair herschaald naar een 7-puntsschaal, het oorspronkelijke formaat van TAM-R en HUROX. Hogere scores wijzen op een positievere houding tegenover de technologie.',
