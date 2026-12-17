@@ -189,7 +189,7 @@ export default {
             ],
           },
           paragraphs: [
-            'Para triangular, distribuí una encuesta online a través de los socios del consorcio COROB, en inglés, castellano y griego. Los 12 encuestados eran ingenieros, soldadores y técnicos del sector de la fabricación, todos hombres de 21 a 41 años con hasta más de 10 años de experiencia. Se imaginaron manejando una célula de soldadura multirrobot y completaron las escalas Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM-Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) y HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)), además de preguntas abiertas sobre interacción y visualización de datos. Combiné las escalas para medir **dimensiones de UX de nivel superior**, excluyendo los constructos que se solapaban. Las tres son **escalas psicométricas** validadas.',
+            'Para triangular, distribuí una encuesta online a través de los socios del consorcio COROB, en inglés, castellano y griego. Los 12 encuestados eran ingenieros, soldadores y técnicos del sector de la fabricación, todos hombres de 21 a 41 años con hasta más de 10 años de experiencia. Se imaginaron manejando una célula de soldadura multirrobot y completaron las escalas Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM Reloaded (TAM-R; [Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) y HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)), además de preguntas abiertas sobre interacción y visualización de datos. Combiné las escalas para medir **dimensiones de UX de nivel superior**, excluyendo los constructos que se solapaban. Las tres son **escalas psicométricas** validadas.',
             'Los encuestados esperaban una **alta satisfacción**, es decir, *estar a gusto trabajando junto a los robots* (M = 5,67/7), y una **buena facilidad de aprendizaje**, es decir, *poder usar el sistema desde el primer contacto y dominarlo con la práctica* (5,13). Puntuaron **más bajo** la **controlabilidad**, es decir, *sentir que controlan los robots* (4,92), y sobre todo la **confianza**, es decir, *creer que los robots funcionarán como se espera sin dañar a nadie* (4,38). La **preocupación** más clara fue la **protección de datos**, es decir, *no querer que el robot registre información personal* (2,38).',
           ],
         },
@@ -289,7 +289,7 @@ export default {
             'Los participantes inspeccionaron y pulieron en RV tantos lavabos como fue posible en 10 minutos por condición. El estudio siguió un diseño intrasujeto con el orden de las condiciones aleatorizado, y los participantes pensaron en voz alta durante todo el proceso. Antes de las condiciones experimentales, cada participante realizó una demo introductoria para acostumbrarse al entorno de RV.',
             'De 30 participantes, incluí 28 casos válidos en el análisis y excluí 2 por sesiones incompletas:\n- **Estudio piloto:** 5 trabajadores cualificados de Lottmann, en su fábrica de la Alta Austria.\n- **Estudio principal:** 23 personas con perfil técnico, reclutadas a través del panel de participantes del AIT y entre estudiantes de la TU Wien, en el Extended Reality Lab del AIT en Viena.',
             'Medidas de rendimiento (por condición):\n- **Tiempo de ejecución:** el tiempo medio (en segundos) necesario para pulir y entregar una pieza.\n- **Lavabos entregados:** el número de piezas pulidas y entregadas dentro de los 10 minutos.\n- **Proporción de defectos no detectados:** el número de defectos no marcados dividido entre el número total de defectos generados (es decir, la proporción de puntos pasados por alto) como medida de la precisión en la tarea.',
-            'Encuestas y entrevista:\n- **Encuesta previa:** afinidad por la interacción con la tecnología (ATI; [Franke et al., 2019](https://ati-scale.org/)), experiencia previa con maquinaria industrial (12 tipos de robots, adaptado de Schomakers et al., 2021), y *ansiedad ante los robots* e *implicaciones éticas* de TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Encuesta después de cada condición:** carga de trabajo (NASA-TLX; Hart & Staveland, 1988), experiencia de usuario (UX; UEQ-S; Schrepp et al., 2017), aceptación tecnológica (12 factores de TAM Reloaded) y *confianza en la automatización* (un ítem adaptado de Beller et al., 2013). Para controlar la habituación, invertí los puntos de anclaje de algunos ítems entre condiciones.\n- **Entrevista semiestructurada:** una conversación final de unos 15 minutos en torno a tres preguntas:\n  1. Imagine que en el futuro colabora con el robot para pulir superficies. ¿Cuál de las cuatro configuraciones preferiría y por qué?\n  2. ¿Cuáles son las principales ventajas y desventajas de cada una de las cuatro condiciones?\n  3. Si pudiera cambiar la posición y las funciones de los dispositivos en el puesto de trabajo, ¿cómo sería esta quinta configuración?',
+            'Encuestas y entrevista:\n- **Encuesta previa:** afinidad por la interacción con la tecnología (ATI; [Franke et al., 2019](https://ati-scale.org/)), experiencia previa con maquinaria industrial (12 tipos de robots, adaptado de Schomakers et al., 2021), y *ansiedad ante los robots* e *implicaciones éticas* de TAM Reloaded (TAM-R; [Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Encuesta después de cada condición:** carga de trabajo (NASA-TLX; Hart & Staveland, 1988), experiencia de usuario (UX; UEQ-S; Schrepp et al., 2017), aceptación tecnológica (12 factores de TAM-R) y *confianza en la automatización* (un ítem adaptado de Beller et al., 2013). Para controlar la habituación, invertí los puntos de anclaje de algunos ítems entre condiciones.\n- **Entrevista semiestructurada:** una conversación final de unos 15 minutos en torno a tres preguntas:\n  1. Imagine que en el futuro colabora con el robot para pulir superficies. ¿Cuál de las cuatro configuraciones preferiría y por qué?\n  2. ¿Cuáles son las principales ventajas y desventajas de cada una de las cuatro condiciones?\n  3. Si pudiera cambiar la posición y las funciones de los dispositivos en el puesto de trabajo, ¿cómo sería esta quinta configuración?',
           ],
         },
         {
@@ -314,14 +314,14 @@ export default {
                 ],
               },
               {
-                title: 'Ansiedad ante los robots (TAM Reloaded, 1–7)',
+                title: 'Ansiedad ante los robots (TAM-R, 1–7)',
                 items: [
                   { label: 'Submuestra de fábrica (N = 5)' },
                   { label: 'Submuestra de laboratorio (N = 23)' },
                 ],
               },
               {
-                title: 'Implicaciones éticas (TAM Reloaded, 1–7)',
+                title: 'Implicaciones éticas (TAM-R, 1–7)',
                 items: [
                   { label: 'Submuestra de fábrica (N = 5)' },
                   { label: 'Submuestra de laboratorio (N = 23)' },
@@ -399,7 +399,8 @@ export default {
           title: 'Directrices de diseño',
           short: 'Formulé directrices de diseño para la interfaz final, que implementó el socio industrial [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/).',
           paragraphs: [
-            'A partir de ahí formulé cuatro directrices de diseño para la siguiente versión:\n- Evitar el movimiento y la interacción distribuida.\n- Mantener una interfaz personalizable.\n- Usar un monitor móvil con zoom y brillo ajustable, para tener una visión general de la zona a pulir y controlar el robot a distancia.\n- Usar el lavabo como referencia para marcar los defectos y comprobarlo después al tacto.',
+            'Derivé 4 directrices de diseño para orientar la configuración final de la interfaz:\n- Evitar el movimiento y la interacción distribuida.\n- Mantener una interfaz personalizable.\n- Usar un monitor móvil con zoom y brillo ajustable, para tener una visión general de la zona a pulir y controlar el robot a distancia.\n- Usar el lavabo como referencia para marcar los defectos y comprobarlo después al tacto.',
+            'Finalmente, [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) implementó la solución en un prototipo interactivo tangible.',
           ],
         },
       ],

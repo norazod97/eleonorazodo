@@ -189,7 +189,7 @@ export default {
             ],
           },
           paragraphs: [
-            'Zur Triangulation habe ich über die Partner des COROB-Konsortiums eine Online-Umfrage auf Englisch, kastilischem Spanisch und Griechisch verteilt. Die 12 Befragten waren Ingenieure, Schweißer und Techniker aus der Fertigung, alle Männer zwischen 21 und 41 Jahren mit bis zu über 10 Jahren Erfahrung. Sie stellten sich vor, eine Mehrroboter-Schweißzelle zu bedienen, und füllten die Skalen Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM-Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) und HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) aus, dazu offene Fragen zu Interaktion und Datenvisualisierung. Ich habe die Skalen kombiniert, um **übergeordnete UX-Dimensionen** zu messen, und sich überschneidende Konstrukte ausgeschlossen. Alle drei sind validierte **psychometrische Skalen**.',
+            'Zur Triangulation habe ich über die Partner des COROB-Konsortiums eine Online-Umfrage auf Englisch, kastilischem Spanisch und Griechisch verteilt. Die 12 Befragten waren Ingenieure, Schweißer und Techniker aus der Fertigung, alle Männer zwischen 21 und 41 Jahren mit bis zu über 10 Jahren Erfahrung. Sie stellten sich vor, eine Mehrroboter-Schweißzelle zu bedienen, und füllten die Skalen Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM Reloaded (TAM-R; [Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) und HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) aus, dazu offene Fragen zu Interaktion und Datenvisualisierung. Ich habe die Skalen kombiniert, um **übergeordnete UX-Dimensionen** zu messen, und sich überschneidende Konstrukte ausgeschlossen. Alle drei sind validierte **psychometrische Skalen**.',
             'Die Befragten erwarteten **hohe Zufriedenheit**, d. h. *Freude an der Arbeit neben den Robotern* (M = 5,67/7), und **gute Erlernbarkeit**, d. h. *das System gleich beim ersten Kontakt nutzen und mit Übung sicher beherrschen zu können* (5,13). **Niedriger** fielen die **Kontrollierbarkeit** aus, d. h. *das Gefühl, die Roboter im Griff zu haben* (4,92), und besonders das **Vertrauen**, d. h. *die Überzeugung, dass die Roboter wie vorgesehen arbeiten, ohne jemandem zu schaden* (4,38). Die deutlichste **Sorge** betraf den **Datenschutz**, d. h. *den Wunsch, dass der Roboter keine persönlichen Informationen aufzeichnet* (2,38).',
           ],
         },
@@ -289,7 +289,7 @@ export default {
             'Die Teilnehmenden prüften und polierten in VR innerhalb von 10 Minuten pro Bedingung so viele Waschbecken wie möglich. Die Studie folgte einem Within-Subject-Design mit randomisierter Reihenfolge der Bedingungen, und die Teilnehmenden dachten durchgehend laut. Vor den Versuchsbedingungen absolvierte jede Person eine einführende Demo, um sich an die VR-Umgebung zu gewöhnen.',
             'Von 30 Teilnehmenden nahm ich 28 gültige Fälle in die Auswertung auf und schloss 2 wegen unvollständiger Sitzungen aus:\n- **Pilotstudie:** 5 Fachkräfte von Lottmann, in ihrem Werk in Oberösterreich.\n- **Hauptstudie:** 23 Personen mit technischem Hintergrund, rekrutiert über den Teilnehmerpool des AIT und unter Studierenden der TU Wien, im Extended Reality Lab des AIT in Wien.',
             'Leistungsmaße (pro Bedingung):\n- **Bearbeitungszeit:** die durchschnittliche Zeit (in Sekunden), um ein Werkstück zu polieren und abzugeben.\n- **Abgegebene Becken:** die Anzahl der Werkstücke, die innerhalb der 10 Minuten poliert und abgegeben wurden.\n- **Anteil übersehener Fehler:** die Anzahl der nicht markierten Fehler geteilt durch die Gesamtzahl der erzeugten Fehler (d. h. der Anteil übersehener Stellen) als Maß für die Genauigkeit.',
-            'Befragungen und Interview:\n- **Vorab-Befragung:** Technikaffinität (ATI; [Franke et al., 2019](https://ati-scale.org/)), Vorerfahrung mit Industriemaschinen (12 Robotertypen, adaptiert nach Schomakers et al., 2021) sowie *Angst vor Robotern* und *ethische Implikationen* aus TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Befragung nach jeder Bedingung:** Beanspruchung (NASA-TLX; Hart & Staveland, 1988), User Experience (UX; UEQ-S; Schrepp et al., 2017), Technologieakzeptanz (12 Faktoren aus TAM Reloaded) und *Vertrauen in die Automatisierung* (ein Item, adaptiert nach Beller et al., 2013). Um Gewöhnungseffekte zu kontrollieren, kehrte ich die Ankerpunkte ausgewählter Items zwischen den Bedingungen um.\n- **Halbstrukturiertes Interview:** ein etwa 15-minütiges Abschlussgespräch zu drei Fragen:\n  1. Stellen Sie sich vor, Sie arbeiten in Zukunft mit dem Roboter zusammen, um Oberflächen zu polieren. Welche der vier Konfigurationen würden Sie bevorzugen, und warum?\n  2. Was sind die wichtigsten Vor- und Nachteile jeder der vier Bedingungen?\n  3. Wenn Sie die Position und die Funktionen der Geräte am Arbeitsplatz ändern könnten, wie würde diese fünfte Konfiguration aussehen?',
+            'Befragungen und Interview:\n- **Vorab-Befragung:** Technikaffinität (ATI; [Franke et al., 2019](https://ati-scale.org/)), Vorerfahrung mit Industriemaschinen (12 Robotertypen, adaptiert nach Schomakers et al., 2021) sowie *Angst vor Robotern* und *ethische Implikationen* aus TAM Reloaded (TAM-R; [Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Befragung nach jeder Bedingung:** Beanspruchung (NASA-TLX; Hart & Staveland, 1988), User Experience (UX; UEQ-S; Schrepp et al., 2017), Technologieakzeptanz (12 Faktoren aus TAM-R) und *Vertrauen in die Automatisierung* (ein Item, adaptiert nach Beller et al., 2013). Um Gewöhnungseffekte zu kontrollieren, kehrte ich die Ankerpunkte ausgewählter Items zwischen den Bedingungen um.\n- **Halbstrukturiertes Interview:** ein etwa 15-minütiges Abschlussgespräch zu drei Fragen:\n  1. Stellen Sie sich vor, Sie arbeiten in Zukunft mit dem Roboter zusammen, um Oberflächen zu polieren. Welche der vier Konfigurationen würden Sie bevorzugen, und warum?\n  2. Was sind die wichtigsten Vor- und Nachteile jeder der vier Bedingungen?\n  3. Wenn Sie die Position und die Funktionen der Geräte am Arbeitsplatz ändern könnten, wie würde diese fünfte Konfiguration aussehen?',
           ],
         },
         {
@@ -314,14 +314,14 @@ export default {
                 ],
               },
               {
-                title: 'Angst vor Robotern (TAM Reloaded, 1–7)',
+                title: 'Angst vor Robotern (TAM-R, 1–7)',
                 items: [
                   { label: 'Teilstichprobe Werk (N = 5)' },
                   { label: 'Teilstichprobe Labor (N = 23)' },
                 ],
               },
               {
-                title: 'Ethische Implikationen (TAM Reloaded, 1–7)',
+                title: 'Ethische Implikationen (TAM-R, 1–7)',
                 items: [
                   { label: 'Teilstichprobe Werk (N = 5)' },
                   { label: 'Teilstichprobe Labor (N = 23)' },
@@ -399,7 +399,8 @@ export default {
           title: 'Gestaltungsrichtlinien',
           short: 'Ich formulierte Gestaltungsrichtlinien für die finale Benutzeroberfläche, die der Industriepartner [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) umsetzte.',
           paragraphs: [
-            'Daraus leitete ich vier Gestaltungsrichtlinien für die nächste Version ab:\n- Bewegung und verteilte Interaktion vermeiden.\n- Bei einer anpassbaren Benutzeroberfläche bleiben.\n- Einen mobilen Monitor mit Zoom und einstellbarer Helligkeit verwenden, für den Überblick über die zu polierende Fläche und die Fernsteuerung des Roboters.\n- Das Waschbecken als Referenz zum Markieren der Fehler nutzen und es später durch Ertasten prüfen.',
+            'Ich leitete 4 Gestaltungsrichtlinien ab, um die finale Konfiguration der Benutzeroberfläche zu bestimmen:\n- Bewegung und verteilte Interaktion vermeiden.\n- Bei einer anpassbaren Benutzeroberfläche bleiben.\n- Einen mobilen Monitor mit Zoom und einstellbarer Helligkeit verwenden, für den Überblick über die zu polierende Fläche und die Fernsteuerung des Roboters.\n- Das Waschbecken als Referenz zum Markieren der Fehler nutzen und es später durch Ertasten prüfen.',
+            'Die Lösung wurde schließlich von [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) in einem greifbaren interaktiven Prototyp umgesetzt.',
           ],
         },
       ],

@@ -189,7 +189,7 @@ export default {
             ],
           },
           paragraphs: [
-            'Per triangolare, ho distribuito un questionario online tramite i partner del consorzio COROB, in inglese, spagnolo castigliano e greco. I 12 rispondenti erano ingegneri, saldatori e tecnici del manifatturiero, tutti uomini tra i 21 e i 41 anni con fino a oltre 10 anni di esperienza. Si sono immaginati alla guida di una cella di saldatura multi-robot e hanno compilato le scale Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM-Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) e HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)), oltre a domande aperte su interazione e visualizzazione dei dati. Ho combinato le scale per misurare **dimensioni UX di livello superiore**, escludendo i costrutti sovrapposti. Sono tutte e tre **scale psicometriche** validate.',
+            'Per triangolare, ho distribuito un questionario online tramite i partner del consorzio COROB, in inglese, spagnolo castigliano e greco. I 12 rispondenti erano ingegneri, saldatori e tecnici del manifatturiero, tutti uomini tra i 21 e i 41 anni con fino a oltre 10 anni di esperienza. Si sono immaginati alla guida di una cella di saldatura multi-robot e hanno compilato le scale Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM Reloaded (TAM-R; [Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) e HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)), oltre a domande aperte su interazione e visualizzazione dei dati. Ho combinato le scale per misurare **dimensioni UX di livello superiore**, escludendo i costrutti sovrapposti. Sono tutte e tre **scale psicometriche** validate.',
             'I partecipanti si aspettavano un’**alta soddisfazione**, cioè *trovarsi bene a lavorare accanto ai robot* (M = 5,67/7), e una **buona facilità di apprendimento**, cioè *poter usare il sistema fin dal primo contatto e padroneggiarlo con la pratica* (5,13). **Punteggi più bassi** per la **controllabilità**, cioè *sentirsi in controllo dei robot* (4,92), e soprattutto per la **fiducia**, cioè *credere che i robot funzionino come previsto senza fare del male a nessuno* (4,38). La **preoccupazione** più netta riguardava la **protezione dei dati**, cioè *non volere che il robot registri informazioni personali* (2,38).',
           ],
         },
@@ -289,7 +289,7 @@ export default {
             'I partecipanti hanno ispezionato e lucidato in VR quanti più lavabi possibile in 10 minuti per condizione. Lo studio ha seguito un disegno within-subject con l’ordine delle condizioni randomizzato, e i partecipanti hanno pensato ad alta voce per tutto il tempo. Prima delle condizioni sperimentali, ogni partecipante ha svolto una demo introduttiva per abituarsi all’ambiente VR.',
             'Su 30 partecipanti, ho incluso 28 casi validi nell’analisi ed escluso 2 per sessioni incomplete:\n- **Studio pilota:** 5 operai specializzati di Lottmann, nella loro fabbrica in Alta Austria.\n- **Studio principale:** 23 persone con un profilo tecnico, reclutate tramite il panel di partecipanti dell’AIT e tra gli studenti della TU Wien, nell’Extended Reality Lab dell’AIT a Vienna.',
             'Misure di prestazione (per condizione):\n- **Tempo di completamento:** il tempo medio (in secondi) necessario per lucidare e consegnare un pezzo.\n- **Lavabi consegnati:** il numero di pezzi lucidati e consegnati entro i 10 minuti.\n- **Tasso di mancato rilevamento:** il numero di difetti non marcati diviso per il numero totale di difetti generati (cioè la proporzione di punti mancati) come misura di accuratezza nel compito.',
-            'Questionari e intervista:\n- **Questionario iniziale:** affinità per l’interazione con la tecnologia (ATI; [Franke et al., 2019](https://ati-scale.org/)), esperienza pregressa con macchinari industriali (12 tipi di robot, adattato da Schomakers et al., 2021), e *ansia verso i robot* e *implicazioni etiche* da TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Questionario dopo ogni condizione:** carico di lavoro (NASA-TLX; Hart & Staveland, 1988), user experience (UX; UEQ-S; Schrepp et al., 2017), accettazione tecnologica (12 fattori di TAM Reloaded) e *fiducia nell’automazione* (un item adattato da Beller et al., 2013). Per controllare l’abituazione, ho invertito i punti di ancoraggio di alcuni item tra una condizione e l’altra.\n- **Intervista semi-strutturata:** un debriefing di circa 15 minuti, incentrato su tre domande:\n  1. Immagini di collaborare in futuro con il robot per lucidare superfici. Quale delle quattro configurazioni preferirebbe, e perché?\n  2. Quali sono i principali vantaggi e svantaggi di ciascuna delle quattro condizioni?\n  3. Se potesse cambiare la posizione e le funzionalità dei dispositivi nella postazione di lavoro, come sarebbe questa quinta configurazione?',
+            'Questionari e intervista:\n- **Questionario iniziale:** affinità per l’interazione con la tecnologia (ATI; [Franke et al., 2019](https://ati-scale.org/)), esperienza pregressa con macchinari industriali (12 tipi di robot, adattato da Schomakers et al., 2021), e *ansia verso i robot* e *implicazioni etiche* da TAM Reloaded (TAM-R; [Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Questionario dopo ogni condizione:** carico di lavoro (NASA-TLX; Hart & Staveland, 1988), user experience (UX; UEQ-S; Schrepp et al., 2017), accettazione tecnologica (12 fattori di TAM-R) e *fiducia nell’automazione* (un item adattato da Beller et al., 2013). Per controllare l’abituazione, ho invertito i punti di ancoraggio di alcuni item tra una condizione e l’altra.\n- **Intervista semi-strutturata:** un debriefing di circa 15 minuti, incentrato su tre domande:\n  1. Immagini di collaborare in futuro con il robot per lucidare superfici. Quale delle quattro configurazioni preferirebbe, e perché?\n  2. Quali sono i principali vantaggi e svantaggi di ciascuna delle quattro condizioni?\n  3. Se potesse cambiare la posizione e le funzionalità dei dispositivi nella postazione di lavoro, come sarebbe questa quinta configurazione?',
           ],
         },
         {
@@ -314,14 +314,14 @@ export default {
                 ],
               },
               {
-                title: 'Ansia verso i robot (TAM Reloaded, 1–7)',
+                title: 'Ansia verso i robot (TAM-R, 1–7)',
                 items: [
                   { label: 'Sottocampione in fabbrica (N = 5)' },
                   { label: 'Sottocampione in laboratorio (N = 23)' },
                 ],
               },
               {
-                title: 'Implicazioni etiche (TAM Reloaded, 1–7)',
+                title: 'Implicazioni etiche (TAM-R, 1–7)',
                 items: [
                   { label: 'Sottocampione in fabbrica (N = 5)' },
                   { label: 'Sottocampione in laboratorio (N = 23)' },
@@ -399,7 +399,8 @@ export default {
           title: 'Linee guida di design',
           short: 'Ho formulato linee guida di design per l’interfaccia finale, implementata dal partner industriale [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/).',
           paragraphs: [
-            'Ho formulato quattro linee guida di design per la versione successiva:\n- Evitare gli spostamenti e l’interazione distribuita.\n- Mantenere un’interfaccia personalizzabile.\n- Usare un monitor mobile con zoom e luminosità regolabile, per avere una panoramica dell’area da lucidare e controllare il robot a distanza.\n- Usare il lavabo come riferimento per segnare i difetti e verificarlo poi al tatto.',
+            'Ho ricavato 4 linee guida di design per orientare la configurazione finale dell’interfaccia:\n- Evitare gli spostamenti e l’interazione distribuita.\n- Mantenere un’interfaccia personalizzabile.\n- Usare un monitor mobile con zoom e luminosità regolabile, per avere una panoramica dell’area da lucidare e controllare il robot a distanza.\n- Usare il lavabo come riferimento per segnare i difetti e verificarlo poi al tatto.',
+            'La soluzione è stata infine implementata da [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) in un prototipo interattivo tangibile.',
           ],
         },
       ],

@@ -189,7 +189,7 @@ export default {
             ],
           },
           paragraphs: [
-            'Om te trianguleren verspreidde ik een online enquête via de partners van het COROB-consortium, in het Engels, Castiliaans Spaans en Grieks. De 12 respondenten waren ingenieurs, lassers en technici uit de maakindustrie, allemaal mannen van 21 tot 41 jaar met tot meer dan 10 jaar ervaring. Ze stelden zich voor dat ze een lascel met meerdere robots bedienden en vulden de schalen Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM-Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) en HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) in, plus open vragen over interactie en datavisualisatie. Ik combineerde de schalen om **UX-dimensies op hoger niveau** te meten, zonder overlappende constructen. Alle drie zijn gevalideerde **psychometrische schalen**.',
+            'Om te trianguleren verspreidde ik een online enquête via de partners van het COROB-consortium, in het Engels, Castiliaans Spaans en Grieks. De 12 respondenten waren ingenieurs, lassers en technici uit de maakindustrie, allemaal mannen van 21 tot 41 jaar met tot meer dan 10 jaar ervaring. Ze stelden zich voor dat ze een lascel met meerdere robots bedienden en vulden de schalen Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM Reloaded (TAM-R; [Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) en HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) in, plus open vragen over interactie en datavisualisatie. Ik combineerde de schalen om **UX-dimensies op hoger niveau** te meten, zonder overlappende constructen. Alle drie zijn gevalideerde **psychometrische schalen**.',
             'Respondenten verwachtten een **hoge tevredenheid**, d.w.z. *met plezier naast de robots werken* (M = 5,67/7), en een **goede leerbaarheid**, d.w.z. *het systeem vanaf het eerste gebruik kunnen bedienen en met oefening beheersen* (5,13). **Lager** scoorden **bestuurbaarheid**, d.w.z. *het gevoel de robots onder controle te hebben* (4,92), en vooral **vertrouwen**, d.w.z. *geloven dat de robots werken zoals bedoeld zonder iemand schade te doen* (4,38). De duidelijkste **zorg** was **gegevensbescherming**, d.w.z. *niet willen dat de robot persoonlijke informatie vastlegt* (2,38).',
           ],
         },
@@ -289,7 +289,7 @@ export default {
             'Deelnemers inspecteerden en polijstten in VR binnen 10 minuten per conditie zoveel mogelijk wastafels. De studie had een within-subjects opzet met een gerandomiseerde volgorde van de condities, en deelnemers dachten de hele tijd hardop. Vóór de experimentele condities doorliep elke deelnemer een introductiedemo om te wennen aan de VR-omgeving.',
             'Van de 30 deelnemers nam ik 28 geldige cases op in de analyse en sloot ik er 2 uit wegens onvolledige sessies:\n- **Pilotstudie:** 5 vakmensen van Lottmann, in hun fabriek in Opper-Oostenrijk.\n- **Hoofdstudie:** 23 mensen met een technische achtergrond, geworven via de deelnemerspool van AIT en onder studenten van de TU Wien, in het Extended Reality Lab van AIT in Wenen.',
             'Prestatiematen (per conditie):\n- **Voltooiingstijd:** de gemiddelde tijd (in seconden) die nodig was om één werkstuk te polijsten en af te leveren.\n- **Afgeleverde wastafels:** het aantal werkstukken dat binnen de 10 minuten werd gepolijst en afgeleverd.\n- **Aandeel gemiste defecten:** het aantal niet-gemarkeerde defecten gedeeld door het totale aantal gegenereerde defecten (d.w.z. het aandeel gemiste plekken) als maat voor de taaknauwkeurigheid.',
-            'Vragenlijsten en interview:\n- **Vragenlijst vooraf:** affiniteit met technologie-interactie (ATI; [Franke et al., 2019](https://ati-scale.org/)), eerdere ervaring met industriële machines (12 soorten robots, bewerkt naar Schomakers et al., 2021), en *angst voor robots* en *ethische implicaties* uit TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Vragenlijst na elke conditie:** werkbelasting (NASA-TLX; Hart & Staveland, 1988), gebruikerservaring (UX; UEQ-S; Schrepp et al., 2017), technologieacceptatie (12 factoren uit TAM Reloaded) en *vertrouwen in automatisering* (één item, bewerkt naar Beller et al., 2013). Om te controleren voor gewenning keerde ik de ankerpunten van geselecteerde items tussen de condities om.\n- **Semigestructureerd interview:** een nagesprek van ongeveer 15 minuten rond drie vragen:\n  1. Stel u voor dat u in de toekomst met de robot samenwerkt om oppervlakken te polijsten. Welke van de vier configuraties zou u verkiezen, en waarom?\n  2. Wat zijn de belangrijkste voor- en nadelen van elk van de vier condities?\n  3. Als u de positie en functies van de apparaten op de werkplek kon veranderen, hoe zou deze vijfde configuratie er dan uitzien?',
+            'Vragenlijsten en interview:\n- **Vragenlijst vooraf:** affiniteit met technologie-interactie (ATI; [Franke et al., 2019](https://ati-scale.org/)), eerdere ervaring met industriële machines (12 soorten robots, bewerkt naar Schomakers et al., 2021), en *angst voor robots* en *ethische implicaties* uit TAM Reloaded (TAM-R; [Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Vragenlijst na elke conditie:** werkbelasting (NASA-TLX; Hart & Staveland, 1988), gebruikerservaring (UX; UEQ-S; Schrepp et al., 2017), technologieacceptatie (12 factoren uit TAM-R) en *vertrouwen in automatisering* (één item, bewerkt naar Beller et al., 2013). Om te controleren voor gewenning keerde ik de ankerpunten van geselecteerde items tussen de condities om.\n- **Semigestructureerd interview:** een nagesprek van ongeveer 15 minuten rond drie vragen:\n  1. Stel u voor dat u in de toekomst met de robot samenwerkt om oppervlakken te polijsten. Welke van de vier configuraties zou u verkiezen, en waarom?\n  2. Wat zijn de belangrijkste voor- en nadelen van elk van de vier condities?\n  3. Als u de positie en functies van de apparaten op de werkplek kon veranderen, hoe zou deze vijfde configuratie er dan uitzien?',
           ],
         },
         {
@@ -314,14 +314,14 @@ export default {
                 ],
               },
               {
-                title: 'Angst voor robots (TAM Reloaded, 1–7)',
+                title: 'Angst voor robots (TAM-R, 1–7)',
                 items: [
                   { label: 'Deelsteekproef fabriek (N = 5)' },
                   { label: 'Deelsteekproef laboratorium (N = 23)' },
                 ],
               },
               {
-                title: 'Ethische implicaties (TAM Reloaded, 1–7)',
+                title: 'Ethische implicaties (TAM-R, 1–7)',
                 items: [
                   { label: 'Deelsteekproef fabriek (N = 5)' },
                   { label: 'Deelsteekproef laboratorium (N = 23)' },
@@ -399,7 +399,8 @@ export default {
           title: 'Ontwerprichtlijnen',
           short: 'Ik formuleerde ontwerprichtlijnen voor de definitieve interface, die de industriële partner [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) implementeerde.',
           paragraphs: [
-            'Daaruit formuleerde ik vier ontwerprichtlijnen voor de volgende versie:\n- Vermijd beweging en verspreide interactie.\n- Houd vast aan een aanpasbare interface.\n- Gebruik een mobiele monitor met zoom en instelbare helderheid, voor overzicht van het te polijsten gebied en bediening van de robot op afstand.\n- Gebruik de wastafel als referentie om defecten te markeren en controleer die later op de tast.',
+            'Ik leidde 4 ontwerprichtlijnen af om de definitieve configuratie van de interface te bepalen:\n- Vermijd beweging en verspreide interactie.\n- Houd vast aan een aanpasbare interface.\n- Gebruik een mobiele monitor met zoom en instelbare helderheid, voor overzicht van het te polijsten gebied en bediening van de robot op afstand.\n- Gebruik de wastafel als referentie om defecten te markeren en controleer die later op de tast.',
+            'De oplossing werd uiteindelijk door [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) geïmplementeerd in een tastbaar interactief prototype.',
           ],
         },
       ],

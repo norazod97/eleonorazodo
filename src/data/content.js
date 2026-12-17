@@ -287,7 +287,7 @@ export const projects = [
           ],
         },
         paragraphs: [
-          'To triangulate, I distributed an online survey via COROB consortium partners, in English, Castilian Spanish and Greek. The 12 respondents were engineers, welders and technicians employed in manufacturing, all men aged 21–41 with up to over 10 years of experience. They imagined operating a multi-robot welding cell and completed the Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM-Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) and HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) scales, plus open questions on interaction and data visualisation. I combined the scales to measure **higher-level UX dimensions**, excluding overlapping constructs. All three are validated **psychometric scales**.',
+          'To triangulate, I distributed an online survey via COROB consortium partners, in English, Castilian Spanish and Greek. The 12 respondents were engineers, welders and technicians employed in manufacturing, all men aged 21–41 with up to over 10 years of experience. They imagined operating a multi-robot welding cell and completed the Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM Reloaded (TAM-R; [Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) and HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) scales, plus open questions on interaction and data visualisation. I combined the scales to measure **higher-level UX dimensions**, excluding overlapping constructs. All three are validated **psychometric scales**.',
           'Respondents expected **high satisfaction**, i.e., *being pleased with working alongside the robots* (M = 5.67/7), and **good learnability**, i.e., *being able to use the system from the first encounter and become proficient with practice* (5.13). **Lower scores** went to **controllability**, i.e., *feeling in control of the robots* (4.92), and especially **trust**, i.e., *believing the robots will work as intended without harming anyone* (4.38). The clearest **concern** was **data protection**, i.e., *not wanting the robot to record personal information* (2.38).',
         ],
       },
@@ -430,7 +430,7 @@ export const projects = [
           'Participants inspected and polished as many washbasins as possible in VR within 10 minutes per condition. The study used a within-subject design with the order of conditions randomized, and participants thought aloud throughout. Before the experimental conditions, each participant completed an introductory demo to get used to the VR setting.',
           'Of 30 participants, I included 28 valid cases in the analysis and excluded 2 due to incomplete sessions:\n- **Pilot study:** 5 skilled workers from Lottmann, at their factory in Upper Austria.\n- **Main study:** 23 people with a technical background, recruited via the AIT participant pool and among TU Wien students, at the AIT Extended Reality Lab in Vienna.',
           'Performance measures (per condition):\n- **Completion time:** the average time (in seconds) needed to polish and deliver one workpiece.\n- **Basins delivered:** the number of workpieces polished and delivered within the 10-minute timeframe.\n- **Missed detection ratio:** the number of unmarked defects divided by the total number of generated defects (i.e., the proportion of missed spots) as a measure of task accuracy.',
-          'Surveys and interview:\n- **Pre-survey:** Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), prior experience with industrial machinery (12 robot types, adapted from Schomakers et al., 2021), and *robot anxiety* and *ethical implications* from TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Post-task survey after each condition:** workload (NASA-TLX; Hart & Staveland, 1988), user experience (UX; UEQ-S; Schrepp et al., 2017), technology acceptance (12 TAM Reloaded factors), and *trust in automation* (one item adapted from Beller et al., 2013). To control for habituation, I reversed the anchor points of selected items between conditions.\n- **Semi-structured interview:** a debrief of about 15 minutes, addressing three questions:\n  1. Imagine collaborating with the robot to polish surfaces in the future. Which of the four configurations would you prefer, and why?\n  2. What are the main advantages and disadvantages of each of the four conditions?\n  3. If you could change the position and features of the devices at the workstation, what would this fifth configuration look like?',
+          'Surveys and interview:\n- **Pre-survey:** Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), prior experience with industrial machinery (12 robot types, adapted from Schomakers et al., 2021), and *robot anxiety* and *ethical implications* from TAM Reloaded (TAM-R; [Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Post-task survey after each condition:** workload (NASA-TLX; Hart & Staveland, 1988), user experience (UX; UEQ-S; Schrepp et al., 2017), technology acceptance (12 TAM-R factors), and *trust in automation* (one item adapted from Beller et al., 2013). To control for habituation, I reversed the anchor points of selected items between conditions.\n- **Semi-structured interview:** a debrief of about 15 minutes, addressing three questions:\n  1. Imagine collaborating with the robot to polish surfaces in the future. Which of the four configurations would you prefer, and why?\n  2. What are the main advantages and disadvantages of each of the four conditions?\n  3. If you could change the position and features of the devices at the workstation, what would this fifth configuration look like?',
         ],
       },
       {
@@ -461,7 +461,7 @@ export const projects = [
               ],
             },
             {
-              title: 'Robot anxiety (TAM Reloaded, 1–7)',
+              title: 'Robot anxiety (TAM-R, 1–7)',
               max: 7, score: 2.25, sd: 1,
               items: [
                 { label: 'Factory subsample (N = 5)', value: 2, sd: 0.71, level: 'high' },
@@ -469,7 +469,7 @@ export const projects = [
               ],
             },
             {
-              title: 'Ethical implications (TAM Reloaded, 1–7)',
+              title: 'Ethical implications (TAM-R, 1–7)',
               max: 7, score: 2.25, sd: 1.88,
               items: [
                 { label: 'Factory subsample (N = 5)', value: 2.2, sd: 1.64, level: 'high' },
@@ -555,7 +555,8 @@ export const projects = [
         title: 'Design guidelines',
         short: 'I formulated design guidelines for the final interface, which was implemented by the industry partner [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/).',
         paragraphs: [
-          'I formulated four design guidelines for the next version:\n- Avoid movement and distributed interaction.\n- Stick to a customizable interface.\n- Use a mobile monitor with zoom and adjustable brightness, for an overview of the area to polish and remote control of the robot.\n- Use the washbasin as the reference to mark defects, and check it later by touch.',
+          'I derived 4 design guidelines to direct the final configuration of the interface:\n- Avoid movement and distributed interaction.\n- Stick to a customizable interface.\n- Use a mobile monitor with zoom and adjustable brightness, for an overview of the area to polish and remote control of the robot.\n- Use the washbasin as the reference to mark defects, and check it later by touch.',
+          'The solution was finally implemented by [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) in a tangible interactive prototype.',
         ],
       },
     ],
