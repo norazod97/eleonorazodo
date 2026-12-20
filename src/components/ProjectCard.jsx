@@ -149,6 +149,17 @@ function FullCard({ project }) {
         </CardContent>
       </CardActionArea>
 
+      {/* Credit for a stock cover photo, outside the card link so its own links work */}
+      {project.coverCredit && (
+        <Typography variant="caption" color="text.secondary" sx={{ display: 'block', px: { xs: 3, md: 5 }, py: 1, borderTop: '1px solid', borderColor: 'divider' }}>
+          {t('story.photoBy').split(/(\{author\}|\{source\})/).map((p, i) => {
+            if (p === '{author}') return <Link key={i} href={project.coverCredit.authorUrl} target="_blank" rel="noopener" color="inherit">{project.coverCredit.author}</Link>;
+            if (p === '{source}') return <Link key={i} href={project.coverCredit.sourceUrl} target="_blank" rel="noopener" color="inherit">Unsplash</Link>;
+            return p;
+          })}
+        </Typography>
+      )}
+
       {/* UX overview */}
       <Box sx={{ px: { xs: 3, md: 5 }, py: 4, borderTop: '1px solid', borderColor: 'divider', bgcolor: 'rgba(42,140,130,0.04)' }}>
         <Grid container spacing={{ xs: 3, md: 5 }}>

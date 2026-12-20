@@ -346,7 +346,12 @@ export const projects = [
     organisation: 'Queensland University of Technology (QUT) — Australian Cobotics Centre',
     organisationUrl: 'https://www.australiancobotics.com/',
     location: 'Brisbane, Australia',
-    cover: 'images/acc-mako-or.jpg',
+    cover: 'images/acc-surgery.jpg',
+    coverCredit: {
+      author: 'Navy Medicine',
+      authorUrl: 'https://unsplash.com/@navymedicine?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+      sourceUrl: 'https://unsplash.com/photos/surgeon-in-mask-operating-robotic-surgical-equipment-in-operating-room-L2R8hKBXFak?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+    },
     summary:
       'The first year of a PhD on how collaborative robots can convey their status and intentions to the teams who work with them, in orthopaedic surgery and medical device manufacturing.',
     role: 'PhD Candidate',
