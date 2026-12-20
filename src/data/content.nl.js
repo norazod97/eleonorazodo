@@ -238,7 +238,7 @@ export default {
       "role": "Promovendus",
       "methods": "Literatuuronderzoek, contextual inquiry",
       "results": [
-        "Ik heb mijn promotievoorstel geschreven, rond de onderzoeksvraag: *Hoe kan een collaboratieve robot zijn intenties overbrengen, zodat gebruikers zich beter bewust zijn van de huidige status en de volgende acties van het systeem?*",
+        "Ik heb mijn promotievoorstel geschreven, rond de onderzoeksvraag: *Hoe kan een robot die in een collaboratieve toepassing wordt gebruikt, zijn intenties overbrengen, zodat gebruikers zich beter bewust zijn van de huidige status en de volgende acties van het systeem?*",
         "Ik heb mijn eerste mijlpaal, de confirmation of candidature, behaald en mijn onderzoeksvoorstel werd goedgekeurd."
       ],
       "tags": [
@@ -247,7 +247,7 @@ export default {
         "Literatuuronderzoek",
         "Contextual inquiry"
       ],
-      "problem": "Robots spelen een steeds grotere rol in teamwerk waarbij veel op het spel staat, zoals orthopedische chirurgie. Toch vertrekt onderzoek naar hoe robots hun status en intenties overbrengen zelden vanuit de behoeften van gebruikers of de echte gebruikscontext.\nHoe kan een collaboratieve robot zijn intenties overbrengen, zodat gebruikers zich beter bewust zijn van de huidige status en de volgende acties van het systeem?",
+      "problem": "Robots spelen een steeds grotere rol in teamwerk waarbij veel op het spel staat, zoals orthopedische chirurgie. Toch vertrekt onderzoek naar hoe robots hun status en intenties overbrengen zelden vanuit de behoeften van gebruikers of de echte gebruikscontext.\nHoe kan een robot die in een collaboratieve toepassing wordt gebruikt, zijn intenties overbrengen, zodat gebruikers zich beter bewust zijn van de huidige status en de volgende acties van het systeem?",
       "roleDetail": [
         "Ik heb literatuuronderzoek gedaan naar mens-robotsamenwerking in de operatiekamer en in de fabriek.",
         "Ik heb een contextual inquiry uitgevoerd in de operatiekamer om het gebruik van de Mako-robot tijdens artroplastieken te observeren."

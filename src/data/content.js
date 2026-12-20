@@ -352,12 +352,12 @@ export const projects = [
     role: 'PhD Candidate',
     methods: 'Literature review, contextual inquiry',
     results: [
-      'I wrote my PhD research proposal, around the research question: *How can a collaborative robot convey its intentions to enhance users’ awareness of the current status and future actions of the system?*',
+      'I wrote my PhD research proposal, around the research question: *How can a robot used in a collaborative application convey its intentions to enhance users’ awareness of the current status and future actions of the system?*',
       'I passed my first milestone, the confirmation of candidature, and my research proposal was accepted.',
     ],
     tags: ['Human-robot collaboration', 'Robotic-assisted surgery', 'Literature review', 'Contextual inquiry'],
     problem:
-      'Robots increasingly mediate high-stakes teamwork, such as orthopaedic surgery. Yet research on how robots convey their status and intentions rarely starts from users’ needs or from the real context of use.\nHow can a collaborative robot convey its intentions to enhance users’ awareness of the current status and future actions of the system?',
+      'Robots increasingly mediate high-stakes teamwork, such as orthopaedic surgery. Yet research on how robots convey their status and intentions rarely starts from users’ needs or from the real context of use.\nHow can a robot used in a collaborative application convey its intentions to enhance users’ awareness of the current status and future actions of the system?',
     roleDetail: [
       'I reviewed the literature on human-robot collaboration in the operating room and in the factory.',
       'I conducted a contextual inquiry in the operating theatre to observe the use of the Mako robot during arthroplasty.',

@@ -238,7 +238,7 @@ export default {
       "role": "Doctoranda",
       "methods": "Revisión de la literatura, indagación contextual",
       "results": [
-        "Redacté mi propuesta de investigación doctoral, en torno a la pregunta de investigación: *¿Cómo puede un robot colaborativo comunicar sus intenciones para aumentar la conciencia de los usuarios sobre el estado actual y las acciones futuras del sistema?*",
+        "Redacté mi propuesta de investigación doctoral, en torno a la pregunta de investigación: *¿Cómo puede un robot utilizado en una aplicación colaborativa comunicar sus intenciones para aumentar la conciencia de los usuarios sobre el estado actual y las acciones futuras del sistema?*",
         "Superé mi primer hito, la confirmación de candidatura, y mi propuesta de investigación fue aceptada."
       ],
       "tags": [
@@ -247,7 +247,7 @@ export default {
         "Revisión de la literatura",
         "Indagación contextual"
       ],
-      "problem": "Los robots median cada vez más el trabajo en equipo de alto riesgo, como la cirugía ortopédica. Sin embargo, la investigación sobre cómo los robots comunican su estado y sus intenciones rara vez parte de las necesidades de los usuarios o del contexto de uso real.\n¿Cómo puede un robot colaborativo comunicar sus intenciones para aumentar la conciencia de los usuarios sobre el estado actual y las acciones futuras del sistema?",
+      "problem": "Los robots median cada vez más el trabajo en equipo de alto riesgo, como la cirugía ortopédica. Sin embargo, la investigación sobre cómo los robots comunican su estado y sus intenciones rara vez parte de las necesidades de los usuarios o del contexto de uso real.\n¿Cómo puede un robot utilizado en una aplicación colaborativa comunicar sus intenciones para aumentar la conciencia de los usuarios sobre el estado actual y las acciones futuras del sistema?",
       "roleDetail": [
         "Realicé una revisión de la literatura sobre la colaboración humano-robot en el quirófano y en la fábrica.",
         "Realicé una indagación contextual en el quirófano para observar el uso del robot Mako durante artroplastias."

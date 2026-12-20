@@ -238,7 +238,7 @@ export default {
       "role": "Doktorandin",
       "methods": "Literaturrecherche, Contextual Inquiry",
       "results": [
-        "Ich habe mein Promotionsexposé verfasst, ausgehend von der Forschungsfrage: *Wie kann ein kollaborativer Roboter seine Absichten vermitteln, damit Nutzer den aktuellen Zustand und die nächsten Aktionen des Systems besser wahrnehmen?*",
+        "Ich habe mein Promotionsexposé verfasst, ausgehend von der Forschungsfrage: *Wie kann ein Roboter, der in einer kollaborativen Anwendung eingesetzt wird, seine Absichten vermitteln, damit Nutzer den aktuellen Zustand und die nächsten Aktionen des Systems besser wahrnehmen?*",
         "Ich habe meinen ersten Meilenstein, die Confirmation of Candidature, bestanden, und mein Forschungsexposé wurde angenommen."
       ],
       "tags": [
@@ -247,7 +247,7 @@ export default {
         "Literaturrecherche",
         "Contextual Inquiry"
       ],
-      "problem": "Roboter vermitteln zunehmend Teamarbeit mit hohem Risiko, etwa in der orthopädischen Chirurgie. Doch die Forschung dazu, wie Roboter ihren Zustand und ihre Absichten vermitteln, geht selten von den Bedürfnissen der Nutzer oder vom realen Nutzungskontext aus.\nWie kann ein kollaborativer Roboter seine Absichten vermitteln, damit Nutzer den aktuellen Zustand und die nächsten Aktionen des Systems besser wahrnehmen?",
+      "problem": "Roboter vermitteln zunehmend Teamarbeit mit hohem Risiko, etwa in der orthopädischen Chirurgie. Doch die Forschung dazu, wie Roboter ihren Zustand und ihre Absichten vermitteln, geht selten von den Bedürfnissen der Nutzer oder vom realen Nutzungskontext aus.\nWie kann ein Roboter, der in einer kollaborativen Anwendung eingesetzt wird, seine Absichten vermitteln, damit Nutzer den aktuellen Zustand und die nächsten Aktionen des Systems besser wahrnehmen?",
       "roleDetail": [
         "Ich habe die Literatur zur Mensch-Roboter-Kollaboration im Operationssaal und in der Fabrik aufgearbeitet.",
         "Ich habe eine Contextual Inquiry im Operationssaal durchgeführt, um den Einsatz des Mako-Roboters bei Arthroplastiken zu beobachten."

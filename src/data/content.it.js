@@ -238,7 +238,7 @@ export default {
       "role": "Dottoranda",
       "methods": "Revisione della letteratura, contextual inquiry",
       "results": [
-        "Ho redatto la mia proposta di ricerca di dottorato, incentrata sulla domanda di ricerca: *Come può un robot collaborativo comunicare le proprie intenzioni per aumentare la consapevolezza degli utenti sullo stato attuale e sulle azioni future del sistema?*",
+        "Ho redatto la mia proposta di ricerca di dottorato, incentrata sulla domanda di ricerca: *Come può un robot impiegato in un’applicazione collaborativa comunicare le proprie intenzioni per aumentare la consapevolezza degli utenti sullo stato attuale e sulle azioni future del sistema?*",
         "Ho superato la mia prima milestone, la confirmation of candidature, e la mia proposta di ricerca è stata accettata."
       ],
       "tags": [
@@ -247,7 +247,7 @@ export default {
         "Revisione della letteratura",
         "Contextual inquiry"
       ],
-      "problem": "I robot mediano sempre più spesso lavori di squadra ad alto rischio, come la chirurgia ortopedica. Eppure la ricerca su come i robot comunicano il proprio stato e le proprie intenzioni raramente parte dai bisogni degli utenti o dal contesto d’uso reale.\nCome può un robot collaborativo comunicare le proprie intenzioni per aumentare la consapevolezza degli utenti sullo stato attuale e sulle azioni future del sistema?",
+      "problem": "I robot mediano sempre più spesso lavori di squadra ad alto rischio, come la chirurgia ortopedica. Eppure la ricerca su come i robot comunicano il proprio stato e le proprie intenzioni raramente parte dai bisogni degli utenti o dal contesto d’uso reale.\nCome può un robot impiegato in un’applicazione collaborativa comunicare le proprie intenzioni per aumentare la consapevolezza degli utenti sullo stato attuale e sulle azioni future del sistema?",
       "roleDetail": [
         "Ho condotto una revisione della letteratura sulla collaborazione umano-robot in sala operatoria e in fabbrica.",
         "Ho condotto una contextual inquiry in sala operatoria per osservare l’uso del robot Mako durante interventi di artroplastica."

@@ -239,7 +239,7 @@ export default {
       "role": "Doctorante",
       "methods": "Revue de la littérature, enquête contextuelle",
       "results": [
-        "J’ai rédigé ma proposition de recherche doctorale, autour de la question de recherche : *Comment un robot collaboratif peut-il communiquer ses intentions pour renforcer la conscience qu’ont les utilisateurs de l’état actuel et des actions futures du système ?*",
+        "J’ai rédigé ma proposition de recherche doctorale, autour de la question de recherche : *Comment un robot utilisé dans une application collaborative peut-il communiquer ses intentions pour renforcer la conscience qu’ont les utilisateurs de l’état actuel et des actions futures du système ?*",
         "J’ai franchi ma première étape clé, la confirmation de candidature, et ma proposition de recherche a été acceptée."
       ],
       "tags": [
@@ -248,7 +248,7 @@ export default {
         "Revue de la littérature",
         "Enquête contextuelle"
       ],
-      "problem": "Les robots interviennent de plus en plus dans un travail d’équipe à fort enjeu, comme la chirurgie orthopédique. Pourtant, la recherche sur la manière dont les robots communiquent leur état et leurs intentions part rarement des besoins des utilisateurs ou du contexte d’usage réel.\nComment un robot collaboratif peut-il communiquer ses intentions pour renforcer la conscience qu’ont les utilisateurs de l’état actuel et des actions futures du système ?",
+      "problem": "Les robots interviennent de plus en plus dans un travail d’équipe à fort enjeu, comme la chirurgie orthopédique. Pourtant, la recherche sur la manière dont les robots communiquent leur état et leurs intentions part rarement des besoins des utilisateurs ou du contexte d’usage réel.\nComment un robot utilisé dans une application collaborative peut-il communiquer ses intentions pour renforcer la conscience qu’ont les utilisateurs de l’état actuel et des actions futures du système ?",
       "roleDetail": [
         "J’ai mené une revue de la littérature sur la collaboration humain-robot au bloc opératoire et en usine.",
         "J’ai mené une enquête contextuelle au bloc opératoire pour observer l’utilisation du robot Mako lors d’arthroplasties."
