@@ -237,6 +237,7 @@ export default {
       "summary": "El primer año de un doctorado sobre cómo los robots colaborativos pueden comunicar su estado y sus intenciones a los equipos que trabajan con ellos, en la cirugía ortopédica y en la fabricación de dispositivos médicos.",
       "role": "Doctoranda",
       "methods": "Revisión de la literatura, observación no participante",
+      "outcomes": ["El borrador de mi propuesta de investigación doctoral, aceptado en la confirmación de candidatura."],
       "results": [
         "Redacté mi propuesta de investigación doctoral, en torno a la pregunta de investigación: *¿Cómo puede un robot utilizado en una aplicación colaborativa comunicar sus intenciones para aumentar la conciencia de los usuarios sobre el estado actual y las acciones futuras del sistema?*",
         "Superé mi primer hito, la confirmación de candidatura, y mi propuesta de investigación fue aceptada."
@@ -250,7 +251,7 @@ export default {
       "problem": "Los robots median cada vez más el trabajo en equipo de alto riesgo, como la cirugía ortopédica. Sin embargo, la investigación sobre cómo los robots comunican su estado y sus intenciones rara vez parte de las necesidades de los usuarios o del contexto de uso real.\n¿Cómo puede un robot utilizado en una aplicación colaborativa comunicar sus intenciones para aumentar la conciencia de los usuarios sobre el estado actual y las acciones futuras del sistema?",
       "roleDetail": [
         "Realicé una revisión de la literatura sobre la colaboración humano-robot en el quirófano y en la fábrica.",
-        "Realicé una observación no participante en el quirófano para estudiar el uso del robot Mako durante artroplastias."
+        "Realicé una observación no participante en el quirófano para estudiar el uso de [Mako SmartRobotics](https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html) en cirugía ortopédica (colocación de implantes)."
       ],
       "background": [
         {
@@ -278,10 +279,11 @@ export default {
         },
         {
           "title": "Observación no participante",
-          "short": "Observar el robot Mako en el quirófano.",
+          "imageCaptions": ["Visualización de la colocación preoperatoria del implante femoral en la interfaz gráfica de Mako SmartRobotics™, adaptada de Roche (2021).","Visualización de los límites virtuales que guían la resección ósea intraoperatoria en la interfaz gráfica de Mako SmartRobotics™, adaptada de Roche (2021)."],
+          "short": "Observar Mako SmartRobotics en cirugía ortopédica (colocación de implantes) en el quirófano.",
           "paragraphs": [
             "La suite Mako SmartRobotics™ incluye una interfaz gráfica que muestra el plan intraoperatorio, con la precisión de la resección ósea y del posicionamiento del implante en tiempo real. Los cirujanos solo pueden mirar la pantalla de vez en cuando, ya que deben mantener la vista en la anatomía del paciente, y dependen de sus asistentes para que les lean en voz alta los datos del monitor.",
-            "Observé el uso del robot Mako durante artroplastias en el quirófano, analizando cómo la tecnología influye en la coordinación, la comunicación y la distribución de tareas dentro del equipo quirúrgico."
+            "Observé el uso de Mako SmartRobotics durante artroplastias en el quirófano, analizando cómo la tecnología influye en la coordinación, la comunicación y la distribución de tareas dentro del equipo quirúrgico."
           ]
         },
         {

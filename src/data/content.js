@@ -351,6 +351,7 @@ export const projects = [
       'The first year of a PhD on how collaborative robots can convey their status and intentions to the teams who work with them, in orthopaedic surgery and medical device manufacturing.',
     role: 'PhD Candidate',
     methods: 'Literature review, non-participant observation',
+    outcomes: ['The draft of my PhD research proposal, accepted at the confirmation of candidature.'],
     results: [
       'I wrote my PhD research proposal, around the research question: *How can a robot used in a collaborative application convey its intentions to enhance users’ awareness of the current status and future actions of the system?*',
       'I passed my first milestone, the confirmation of candidature, and my research proposal was accepted.',
@@ -360,7 +361,7 @@ export const projects = [
       'Robots increasingly mediate high-stakes teamwork, such as orthopaedic surgery. Yet research on how robots convey their status and intentions rarely starts from users’ needs or from the real context of use.\nHow can a robot used in a collaborative application convey its intentions to enhance users’ awareness of the current status and future actions of the system?',
     roleDetail: [
       'I reviewed the literature on human-robot collaboration in the operating room and in the factory.',
-      'I conducted non-participant observation in the operating theatre to study the use of the Mako robot during arthroplasty.',
+      'I conducted non-participant observation in the operating theatre to study the use of [Mako SmartRobotics](https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html) for orthopaedic surgery (implant placement).',
     ],
     background: [
       {
@@ -385,10 +386,13 @@ export const projects = [
       },
       {
         title: 'Non-participant observation',
-        short: 'Observing the Mako robot in the operating theatre.',
+        stack: true,
+        images: ['images/acc-mako-implant.jpg', 'images/acc-mako-resection.jpg'],
+        imageCaptions: ['Display of pre-operative femoral implant placement on the Mako SmartRobotics™ graphical user interface, adapted from Roche (2021).', 'Display of virtual fixtures to guide intraoperative bone resection on the Mako SmartRobotics™ graphical user interface, adapted from Roche (2021).'],
+        short: 'Observing Mako SmartRobotics for orthopaedic surgery (implant placement) in the operating theatre.',
         paragraphs: [
           'The Mako SmartRobotics™ suite includes a graphical user interface that displays the intraoperative plan, showing the accuracy of bone resection and implant positioning in real time. Surgeons can only glance at the display now and then, as they need to keep their eyes on the patient’s anatomy, and rely on their assistants to read out the data on the monitor.',
-          'I observed the use of the Mako robot during arthroplasty in the operating theatre, looking at how the technology affects coordination, communication and the allocation of tasks within the surgical team.',
+          'I observed the use of Mako SmartRobotics during arthroplasty in the operating theatre, looking at how the technology affects coordination, communication and the allocation of tasks within the surgical team.',
         ],
       },
       {

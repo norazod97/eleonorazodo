@@ -237,6 +237,7 @@ export default {
       "summary": "Das erste Jahr einer Promotion darüber, wie kollaborative Roboter ihren Zustand und ihre Absichten den Teams vermitteln können, die mit ihnen arbeiten – in der orthopädischen Chirurgie und in der Herstellung von Medizinprodukten.",
       "role": "Doktorandin",
       "methods": "Literaturrecherche, nicht-teilnehmende Beobachtung",
+      "outcomes": ["Der Entwurf meines Promotionsexposés, angenommen bei der Confirmation of Candidature."],
       "results": [
         "Ich habe mein Promotionsexposé verfasst, ausgehend von der Forschungsfrage: *Wie kann ein Roboter, der in einer kollaborativen Anwendung eingesetzt wird, seine Absichten vermitteln, damit Nutzer den aktuellen Zustand und die nächsten Aktionen des Systems besser wahrnehmen?*",
         "Ich habe meinen ersten Meilenstein, die Confirmation of Candidature, bestanden, und mein Forschungsexposé wurde angenommen."
@@ -250,7 +251,7 @@ export default {
       "problem": "Roboter vermitteln zunehmend Teamarbeit mit hohem Risiko, etwa in der orthopädischen Chirurgie. Doch die Forschung dazu, wie Roboter ihren Zustand und ihre Absichten vermitteln, geht selten von den Bedürfnissen der Nutzer oder vom realen Nutzungskontext aus.\nWie kann ein Roboter, der in einer kollaborativen Anwendung eingesetzt wird, seine Absichten vermitteln, damit Nutzer den aktuellen Zustand und die nächsten Aktionen des Systems besser wahrnehmen?",
       "roleDetail": [
         "Ich habe die Literatur zur Mensch-Roboter-Kollaboration im Operationssaal und in der Fabrik aufgearbeitet.",
-        "Ich habe eine nicht-teilnehmende Beobachtung im Operationssaal durchgeführt, um den Einsatz des Mako-Roboters bei Arthroplastiken zu untersuchen."
+        "Ich habe eine nicht-teilnehmende Beobachtung im Operationssaal durchgeführt, um den Einsatz von [Mako SmartRobotics](https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html) in der orthopädischen Chirurgie (Implantatpositionierung) zu untersuchen."
       ],
       "background": [
         {
@@ -278,10 +279,11 @@ export default {
         },
         {
           "title": "Nicht-teilnehmende Beobachtung",
-          "short": "Den Mako-Roboter im Operationssaal beobachten.",
+          "imageCaptions": ["Anzeige der präoperativen Positionierung des Femurimplantats auf der grafischen Benutzeroberfläche von Mako SmartRobotics™, adaptiert nach Roche (2021).","Anzeige virtueller Begrenzungen zur Führung der intraoperativen Knochenresektion auf der grafischen Benutzeroberfläche von Mako SmartRobotics™, adaptiert nach Roche (2021)."],
+          "short": "Mako SmartRobotics in der orthopädischen Chirurgie (Implantatpositionierung) im Operationssaal beobachten.",
           "paragraphs": [
             "Die Mako-SmartRobotics™-Suite umfasst eine grafische Benutzeroberfläche, die den intraoperativen Plan anzeigt und die Genauigkeit der Knochenresektion und der Implantatpositionierung in Echtzeit darstellt. Chirurgen können nur gelegentlich auf den Bildschirm schauen, da sie den Blick auf die Anatomie des Patienten richten müssen, und verlassen sich darauf, dass ihre Assistenten ihnen die Daten auf dem Monitor vorlesen.",
-            "Ich habe den Einsatz des Mako-Roboters bei Arthroplastiken im Operationssaal beobachtet und dabei untersucht, wie die Technologie die Koordination, die Kommunikation und die Aufgabenverteilung im OP-Team beeinflusst."
+            "Ich habe den Einsatz von Mako SmartRobotics bei Arthroplastiken im Operationssaal beobachtet und dabei untersucht, wie die Technologie die Koordination, die Kommunikation und die Aufgabenverteilung im OP-Team beeinflusst."
           ]
         },
         {

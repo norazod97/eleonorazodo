@@ -237,6 +237,7 @@ export default {
       "summary": "Het eerste jaar van een promotieonderzoek naar hoe collaboratieve robots hun status en intenties kunnen overbrengen aan de teams die met hen werken, in de orthopedische chirurgie en de productie van medische hulpmiddelen.",
       "role": "Promovendus",
       "methods": "Literatuuronderzoek, niet-participerende observatie",
+      "outcomes": ["Het concept van mijn promotievoorstel, goedgekeurd bij de confirmation of candidature."],
       "results": [
         "Ik heb mijn promotievoorstel geschreven, rond de onderzoeksvraag: *Hoe kan een robot die in een collaboratieve toepassing wordt gebruikt, zijn intenties overbrengen, zodat gebruikers zich beter bewust zijn van de huidige status en de volgende acties van het systeem?*",
         "Ik heb mijn eerste mijlpaal, de confirmation of candidature, behaald en mijn onderzoeksvoorstel werd goedgekeurd."
@@ -250,7 +251,7 @@ export default {
       "problem": "Robots spelen een steeds grotere rol in teamwerk waarbij veel op het spel staat, zoals orthopedische chirurgie. Toch vertrekt onderzoek naar hoe robots hun status en intenties overbrengen zelden vanuit de behoeften van gebruikers of de echte gebruikscontext.\nHoe kan een robot die in een collaboratieve toepassing wordt gebruikt, zijn intenties overbrengen, zodat gebruikers zich beter bewust zijn van de huidige status en de volgende acties van het systeem?",
       "roleDetail": [
         "Ik heb literatuuronderzoek gedaan naar mens-robotsamenwerking in de operatiekamer en in de fabriek.",
-        "Ik heb een niet-participerende observatie uitgevoerd in de operatiekamer om het gebruik van de Mako-robot tijdens artroplastieken te bestuderen."
+        "Ik heb een niet-participerende observatie uitgevoerd in de operatiekamer om het gebruik van [Mako SmartRobotics](https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html) bij orthopedische chirurgie (implantaatplaatsing) te bestuderen."
       ],
       "background": [
         {
@@ -278,10 +279,11 @@ export default {
         },
         {
           "title": "Niet-participerende observatie",
-          "short": "De Mako-robot observeren in de operatiekamer.",
+          "imageCaptions": ["Weergave van de preoperatieve plaatsing van het femurimplantaat in de grafische gebruikersinterface van Mako SmartRobotics™, aangepast uit Roche (2021).","Weergave van virtuele begrenzingen die de intraoperatieve botresectie sturen in de grafische gebruikersinterface van Mako SmartRobotics™, aangepast uit Roche (2021)."],
+          "short": "Mako SmartRobotics bij orthopedische chirurgie (implantaatplaatsing) observeren in de operatiekamer.",
           "paragraphs": [
             "De Mako SmartRobotics™-suite bevat een grafische gebruikersinterface die het intraoperatieve plan toont, met de nauwkeurigheid van de botresectie en de implantaatpositionering in realtime. Chirurgen kunnen maar af en toe naar het scherm kijken, omdat ze hun ogen op de anatomie van de patiënt moeten houden, en vertrouwen op hun assistenten om de gegevens op de monitor hardop voor te lezen.",
-            "Ik heb het gebruik van de Mako-robot tijdens artroplastieken in de operatiekamer geobserveerd en onderzocht hoe de technologie de coördinatie, de communicatie en de taakverdeling binnen het chirurgische team beïnvloedt."
+            "Ik heb het gebruik van Mako SmartRobotics tijdens artroplastieken in de operatiekamer geobserveerd en onderzocht hoe de technologie de coördinatie, de communicatie en de taakverdeling binnen het chirurgische team beïnvloedt."
           ]
         },
         {
