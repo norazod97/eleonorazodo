@@ -353,7 +353,7 @@ export const projects = [
       sourceUrl: 'https://unsplash.com/photos/surgeon-in-mask-operating-robotic-surgical-equipment-in-operating-room-L2R8hKBXFak?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
     },
     summary:
-      'The first year of a PhD on how collaborative robots can convey their status and intentions to the teams who work with them, in orthopaedic surgery and medical device manufacturing. In particular, I focused on the use case of robotic-assisted orthopaedic surgery.',
+      'The first year of a PhD on how robots can convey their status and intentions to the teams who work with them, in orthopaedic surgery and medical device manufacturing. In particular, I focused on the use case of robotic-assisted orthopaedic surgery.',
     role: 'PhD Candidate',
     methods: 'Literature review, non-participant observation',
     outcomes: ['The draft of my PhD research proposal, accepted at the confirmation of candidature.'],

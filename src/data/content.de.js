@@ -234,7 +234,7 @@ export default {
       "title": "Die Gedanken des Roboters lesen",
       "subtitle": "Die Visualisierung von Roboterabsichten in der Mensch-Roboter-Kollaboration untersuchen",
       "location": "Brisbane, Australien",
-      "summary": "Das erste Jahr einer Promotion darüber, wie kollaborative Roboter ihren Zustand und ihre Absichten den Teams vermitteln können, die mit ihnen arbeiten – in der orthopädischen Chirurgie und in der Herstellung von Medizinprodukten. Insbesondere habe ich mich auf den Anwendungsfall der robotergestützten orthopädischen Chirurgie konzentriert.",
+      "summary": "Das erste Jahr einer Promotion darüber, wie Roboter ihren Zustand und ihre Absichten den Teams vermitteln können, die mit ihnen arbeiten – in der orthopädischen Chirurgie und in der Herstellung von Medizinprodukten. Insbesondere habe ich mich auf den Anwendungsfall der robotergestützten orthopädischen Chirurgie konzentriert.",
       "role": "Doktorandin",
       "methods": "Literaturrecherche, nicht-teilnehmende Beobachtung",
       "outcomes": ["Der Entwurf meines Promotionsexposés, angenommen bei der Confirmation of Candidature."],

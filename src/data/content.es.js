@@ -234,7 +234,7 @@ export default {
       "title": "Leer la mente del robot",
       "subtitle": "Investigar la visualización de las intenciones del robot en la colaboración humano-robot",
       "location": "Brisbane, Australia",
-      "summary": "El primer año de un doctorado sobre cómo los robots colaborativos pueden comunicar su estado y sus intenciones a los equipos que trabajan con ellos, en la cirugía ortopédica y en la fabricación de dispositivos médicos. En particular, me centré en el caso de uso de la cirugía ortopédica asistida por robot.",
+      "summary": "El primer año de un doctorado sobre cómo los robots pueden comunicar su estado y sus intenciones a los equipos que trabajan con ellos, en la cirugía ortopédica y en la fabricación de dispositivos médicos. En particular, me centré en el caso de uso de la cirugía ortopédica asistida por robot.",
       "role": "Doctoranda",
       "methods": "Revisión de la literatura, observación no participante",
       "outcomes": ["El borrador de mi propuesta de investigación doctoral, aceptado en la confirmación de candidatura."],

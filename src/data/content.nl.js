@@ -234,7 +234,7 @@ export default {
       "title": "De gedachten van de robot lezen",
       "subtitle": "Onderzoek naar de visualisatie van robotintenties in mens-robotsamenwerking",
       "location": "Brisbane, Australië",
-      "summary": "Het eerste jaar van een promotieonderzoek naar hoe collaboratieve robots hun status en intenties kunnen overbrengen aan de teams die met hen werken, in de orthopedische chirurgie en de productie van medische hulpmiddelen. In het bijzonder richtte ik me op de use case van robotgeassisteerde orthopedische chirurgie.",
+      "summary": "Het eerste jaar van een promotieonderzoek naar hoe robots hun status en intenties kunnen overbrengen aan de teams die met hen werken, in de orthopedische chirurgie en de productie van medische hulpmiddelen. In het bijzonder richtte ik me op de use case van robotgeassisteerde orthopedische chirurgie.",
       "role": "Promovendus",
       "methods": "Literatuuronderzoek, niet-participerende observatie",
       "outcomes": ["Het concept van mijn promotievoorstel, goedgekeurd bij de confirmation of candidature."],

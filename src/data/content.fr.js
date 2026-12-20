@@ -235,7 +235,7 @@ export default {
       "title": "Lire dans l’esprit du robot",
       "subtitle": "Étudier la visualisation des intentions du robot dans la collaboration humain-robot",
       "location": "Brisbane, Australie",
-      "summary": "La première année d’un doctorat sur la manière dont les robots collaboratifs peuvent communiquer leur état et leurs intentions aux équipes qui travaillent avec eux, en chirurgie orthopédique et dans la fabrication de dispositifs médicaux. Je me suis concentrée en particulier sur le cas d’usage de la chirurgie orthopédique assistée par robot.",
+      "summary": "La première année d’un doctorat sur la manière dont les robots peuvent communiquer leur état et leurs intentions aux équipes qui travaillent avec eux, en chirurgie orthopédique et dans la fabrication de dispositifs médicaux. Je me suis concentrée en particulier sur le cas d’usage de la chirurgie orthopédique assistée par robot.",
       "role": "Doctorante",
       "methods": "Revue de la littérature, observation non participante",
       "outcomes": ["Le projet de ma proposition de recherche doctorale, accepté lors de la confirmation de candidature."],
