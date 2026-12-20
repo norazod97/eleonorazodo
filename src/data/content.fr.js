@@ -232,6 +232,52 @@ export default {
       ],
     },
     {
+      "title": "Lire dans l’esprit du robot",
+      "subtitle": "Étudier la visualisation des intentions du robot dans la collaboration humain-robot",
+      "location": "Brisbane, Australie",
+      "summary": "La première année d’un doctorat sur la manière dont les robots collaboratifs peuvent communiquer leur état et leurs intentions aux équipes qui travaillent avec eux, en chirurgie orthopédique et dans la fabrication de dispositifs médicaux.",
+      "role": "Doctorante",
+      "methods": "Revue de la littérature, enquête contextuelle",
+      "tags": [
+        "Collaboration humain-robot",
+        "Chirurgie assistée par robot",
+        "Revue de la littérature",
+        "Enquête contextuelle"
+      ],
+      "problem": "Les robots interviennent de plus en plus dans un travail d’équipe à fort enjeu, comme la chirurgie orthopédique. Pourtant, la recherche sur la manière dont les robots communiquent leur état et leurs intentions part rarement des besoins des utilisateurs ou du contexte d’usage réel.\nComment un robot collaboratif peut-il communiquer ses intentions pour renforcer la conscience qu’ont les utilisateurs de l’état actuel et des actions futures du système ?",
+      "roleDetail": [
+        "J’ai mené une revue de la littérature sur la collaboration humain-robot au bloc opératoire et en usine.",
+        "J’ai mené une enquête contextuelle au bloc opératoire pour observer l’utilisation du robot Mako lors d’arthroplasties."
+      ],
+      "background": [
+        {
+          "label": "Contexte",
+          "text": "Doctorat à l’[Australian Cobotics Centre](https://www.australiancobotics.com/), au sein de la School of Design de la QUT, en partenariat avec Stryker et Cook Medical."
+        },
+        {
+          "label": "Méthode",
+          "text": "Conception participative dans une démarche de Research through Design."
+        }
+      ],
+      "process": [
+        {
+          "title": "Revue de la littérature",
+          "short": "La collaboration humain-robot au bloc opératoire et en usine.",
+          "paragraphs": [
+            "J’ai analysé les études sur l’interaction humain-robot au bloc opératoire et dans les ateliers de production, ainsi que sur la manière dont les robots communiquent leurs intentions.",
+            "La recherche sur les intentions des robots s’est surtout concentrée sur les robots compagnons, les véhicules sans pilote et les manipulateurs industriels, généralement en laboratoire. Peu d’études ont adopté une approche centrée sur l’utilisateur dès le départ, et peu sont allées au-delà de l’interaction entre une personne et un robot."
+          ]
+        },
+        {
+          "title": "Enquête contextuelle",
+          "short": "Observer le robot Mako au bloc opératoire.",
+          "paragraphs": [
+            "J’ai observé l’utilisation du robot Mako lors d’arthroplasties au bloc opératoire, en examinant comment la technologie influe sur la coordination, la communication et la répartition des tâches au sein de l’équipe chirurgicale."
+          ]
+        }
+      ]
+    },
+    {
       subtitle: 'Conception d’une interface par projection pour la collaboration humain-robot dans l’inspection qualité et la finition semi-automatisées de surfaces polies',
       tags: ['Collaboration humain-robot', 'Tests utilisateurs en RV', 'Fabrication centrée sur l’humain', 'Recherche utilisateur à méthodes mixtes'],
       location: 'Vienne, Autriche',

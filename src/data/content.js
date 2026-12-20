@@ -339,6 +339,51 @@ export const projects = [
     ],
   },
   {
+    slug: 'acc-robot-intentions',
+    earlyStage: true,
+    title: 'Reading the Robot Mind',
+    subtitle: 'Investigating the visualisation of robot intentions in human-robot collaboration',
+    organisation: 'Queensland University of Technology (QUT) — Australian Cobotics Centre',
+    organisationUrl: 'https://www.australiancobotics.com/',
+    location: 'Brisbane, Australia',
+    cover: 'images/acc-team.jpg',
+    summary:
+      'The first year of a PhD on how collaborative robots can convey their status and intentions to the teams who work with them, in orthopaedic surgery and medical device manufacturing.',
+    role: 'PhD Candidate',
+    methods: 'Literature review, contextual inquiry',
+    tags: ['Human-robot collaboration', 'Robotic-assisted surgery', 'Literature review', 'Contextual inquiry'],
+    problem:
+      'Robots increasingly mediate high-stakes teamwork, such as orthopaedic surgery. Yet research on how robots convey their status and intentions rarely starts from users’ needs or from the real context of use.\nHow can a collaborative robot convey its intentions to enhance users’ awareness of the current status and future actions of the system?',
+    roleDetail: [
+      'I reviewed the literature on human-robot collaboration in the operating room and in the factory.',
+      'I conducted a contextual inquiry in the operating theatre to observe the use of the Mako robot during arthroplasty.',
+    ],
+    background: [
+      {
+        label: 'Context',
+        text: 'PhD at the [Australian Cobotics Centre](https://www.australiancobotics.com/), within the School of Design of QUT, in partnership with Stryker and Cook Medical.',
+      },
+      { label: 'Method', text: 'Participatory Design within a Research through Design approach.' },
+    ],
+    process: [
+      {
+        title: 'Literature review',
+        short: 'Human-robot collaboration in the operating room and in the factory.',
+        paragraphs: [
+          'I reviewed studies on human-robot interaction in the operating room and in factory workshops, and on how robots convey their intentions.',
+          'Research on robot intentions has mostly focused on companion robots, unmanned vehicles and industrial manipulators, typically in the lab. Few studies adopted a user-centred approach from the start, and few looked beyond the interaction between one person and one robot.',
+        ],
+      },
+      {
+        title: 'Contextual inquiry',
+        short: 'Observing the Mako robot in the operating theatre.',
+        paragraphs: [
+          'I observed the use of the Mako robot during arthroplasty in the operating theatre, looking at how the technology affects coordination, communication and the allocation of tasks within the surgical team.',
+        ],
+      },
+    ],
+  },
+  {
     slug: 'polishing-5-0',
     masterThesis: true,
     title: 'Polishing 5.0',

@@ -231,6 +231,52 @@ export default {
       ],
     },
     {
+      "title": "Leggere la mente del robot",
+      "subtitle": "Indagare la visualizzazione delle intenzioni del robot nella collaborazione umano-robot",
+      "location": "Brisbane, Australia",
+      "summary": "Il primo anno di un dottorato su come i robot collaborativi possano comunicare il proprio stato e le proprie intenzioni ai team che lavorano con loro, nella chirurgia ortopedica e nella produzione di dispositivi medici.",
+      "role": "Dottoranda",
+      "methods": "Revisione della letteratura, contextual inquiry",
+      "tags": [
+        "Collaborazione umano-robot",
+        "Chirurgia robot-assistita",
+        "Revisione della letteratura",
+        "Contextual inquiry"
+      ],
+      "problem": "I robot mediano sempre più spesso lavori di squadra ad alto rischio, come la chirurgia ortopedica. Eppure la ricerca su come i robot comunicano il proprio stato e le proprie intenzioni raramente parte dai bisogni degli utenti o dal contesto d’uso reale.\nCome può un robot collaborativo comunicare le proprie intenzioni per aumentare la consapevolezza degli utenti sullo stato attuale e sulle azioni future del sistema?",
+      "roleDetail": [
+        "Ho condotto una revisione della letteratura sulla collaborazione umano-robot in sala operatoria e in fabbrica.",
+        "Ho condotto una contextual inquiry in sala operatoria per osservare l’uso del robot Mako durante interventi di artroplastica."
+      ],
+      "background": [
+        {
+          "label": "Contesto",
+          "text": "Dottorato presso l’[Australian Cobotics Centre](https://www.australiancobotics.com/), all’interno della School of Design della QUT, in partnership con Stryker e Cook Medical."
+        },
+        {
+          "label": "Metodo",
+          "text": "Participatory Design all’interno di un approccio di Research through Design."
+        }
+      ],
+      "process": [
+        {
+          "title": "Revisione della letteratura",
+          "short": "La collaborazione umano-robot in sala operatoria e in fabbrica.",
+          "paragraphs": [
+            "Ho analizzato gli studi sull’interazione umano-robot in sala operatoria e nei reparti di produzione, e su come i robot comunicano le proprie intenzioni.",
+            "La ricerca sulle intenzioni dei robot si è concentrata soprattutto su robot da compagnia, veicoli senza pilota e manipolatori industriali, di solito in laboratorio. Pochi studi hanno adottato un approccio centrato sull’utente fin dall’inizio, e pochi sono andati oltre l’interazione tra una persona e un robot."
+          ]
+        },
+        {
+          "title": "Contextual inquiry",
+          "short": "Osservare il robot Mako in sala operatoria.",
+          "paragraphs": [
+            "Ho osservato l’uso del robot Mako durante interventi di artroplastica in sala operatoria, analizzando come la tecnologia influisce sul coordinamento, sulla comunicazione e sulla distribuzione dei compiti all’interno dell’équipe chirurgica."
+          ]
+        }
+      ]
+    },
+    {
       subtitle: 'Design di un’interfaccia basata su proiezione per la collaborazione umano-robot nell’ispezione di qualità e nella finitura semi-automatizzate di superfici lucidate',
       tags: ['Collaborazione umano-robot', 'Test con utenti in VR', 'Manifattura centrata sulla persona', 'Ricerca sugli utenti a metodi misti'],
       location: 'Vienna, Austria',

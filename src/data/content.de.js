@@ -231,6 +231,52 @@ export default {
       ],
     },
     {
+      "title": "Die Gedanken des Roboters lesen",
+      "subtitle": "Die Visualisierung von Roboterabsichten in der Mensch-Roboter-Kollaboration untersuchen",
+      "location": "Brisbane, Australien",
+      "summary": "Das erste Jahr einer Promotion darüber, wie kollaborative Roboter ihren Zustand und ihre Absichten den Teams vermitteln können, die mit ihnen arbeiten – in der orthopädischen Chirurgie und in der Herstellung von Medizinprodukten.",
+      "role": "Doktorandin",
+      "methods": "Literaturrecherche, Contextual Inquiry",
+      "tags": [
+        "Mensch-Roboter-Kollaboration",
+        "Robotergestützte Chirurgie",
+        "Literaturrecherche",
+        "Contextual Inquiry"
+      ],
+      "problem": "Roboter vermitteln zunehmend Teamarbeit mit hohem Risiko, etwa in der orthopädischen Chirurgie. Doch die Forschung dazu, wie Roboter ihren Zustand und ihre Absichten vermitteln, geht selten von den Bedürfnissen der Nutzer oder vom realen Nutzungskontext aus.\nWie kann ein kollaborativer Roboter seine Absichten vermitteln, damit Nutzer den aktuellen Zustand und die nächsten Aktionen des Systems besser wahrnehmen?",
+      "roleDetail": [
+        "Ich habe die Literatur zur Mensch-Roboter-Kollaboration im Operationssaal und in der Fabrik aufgearbeitet.",
+        "Ich habe eine Contextual Inquiry im Operationssaal durchgeführt, um den Einsatz des Mako-Roboters bei Arthroplastiken zu beobachten."
+      ],
+      "background": [
+        {
+          "label": "Kontext",
+          "text": "Promotion am [Australian Cobotics Centre](https://www.australiancobotics.com/), an der School of Design der QUT, in Partnerschaft mit Stryker und Cook Medical."
+        },
+        {
+          "label": "Methode",
+          "text": "Participatory Design im Rahmen eines Research-through-Design-Ansatzes."
+        }
+      ],
+      "process": [
+        {
+          "title": "Literaturrecherche",
+          "short": "Mensch-Roboter-Kollaboration im Operationssaal und in der Fabrik.",
+          "paragraphs": [
+            "Ich habe Studien zur Mensch-Roboter-Interaktion im Operationssaal und in Fertigungswerkstätten ausgewertet, sowie dazu, wie Roboter ihre Absichten vermitteln.",
+            "Die Forschung zu Roboterabsichten hat sich bisher vor allem auf Begleitroboter, unbemannte Fahrzeuge und Industriemanipulatoren konzentriert, meist im Labor. Nur wenige Studien verfolgten von Anfang an einen nutzerzentrierten Ansatz, und nur wenige gingen über die Interaktion zwischen einem Menschen und einem Roboter hinaus."
+          ]
+        },
+        {
+          "title": "Contextual Inquiry",
+          "short": "Den Mako-Roboter im Operationssaal beobachten.",
+          "paragraphs": [
+            "Ich habe den Einsatz des Mako-Roboters bei Arthroplastiken im Operationssaal beobachtet und dabei untersucht, wie die Technologie die Koordination, die Kommunikation und die Aufgabenverteilung im OP-Team beeinflusst."
+          ]
+        }
+      ]
+    },
+    {
       subtitle: 'Design einer projektionsbasierten Schnittstelle für die Mensch-Roboter-Kollaboration bei der teilautomatisierten Qualitätsprüfung und Nachbearbeitung polierter Oberflächen',
       tags: ['Mensch-Roboter-Kollaboration', 'Nutzertests in VR', 'Menschzentrierte Fertigung', 'Nutzerforschung mit gemischten Methoden'],
       location: 'Wien, Österreich',

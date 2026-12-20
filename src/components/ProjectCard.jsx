@@ -115,6 +115,8 @@ function FullCard({ project }) {
   const [open, setOpen] = useState(false);
   const { t } = useLang();
   const to = `/projects/${project.slug}`;
+  // Two overview columns when a project has no outcomes yet
+  const cols = project.outcomes?.length ? 4 : 6;
 
   return (
     <Card sx={hoverSx}>
@@ -135,6 +137,9 @@ function FullCard({ project }) {
           {project.ongoing && (
             <Chip label={t('card.ongoing')} color="primary" size="small" sx={{ alignSelf: 'flex-start', height: 'auto', minHeight: 24, '& .MuiChip-label': { whiteSpace: 'normal' } }} />
           )}
+          {project.earlyStage && (
+            <Chip label={t('card.earlyStage')} color="primary" size="small" sx={{ alignSelf: 'flex-start', height: 'auto', minHeight: 24, '& .MuiChip-label': { whiteSpace: 'normal' } }} />
+          )}
           {project.masterThesis && (
             <Chip label={t('card.masterThesis')} color="primary" size="small" sx={{ alignSelf: 'flex-start', height: 'auto', minHeight: 24, '& .MuiChip-label': { whiteSpace: 'normal' } }} />
           )}
@@ -147,7 +152,7 @@ function FullCard({ project }) {
       {/* UX overview */}
       <Box sx={{ px: { xs: 3, md: 5 }, py: 4, borderTop: '1px solid', borderColor: 'divider', bgcolor: 'rgba(42,140,130,0.04)' }}>
         <Grid container spacing={{ xs: 3, md: 5 }}>
-          <Grid size={{ xs: 12, md: 4 }}>
+          <Grid size={{ xs: 12, md: cols }}>
             <OverviewColumn icon={<FlagOutlinedIcon fontSize="small" />} label={t('card.problem')}>
               {/* A second line in the problem text is the research question, shown under its own heading */}
               {project.problem.split('\n').map((part, k) => (
@@ -162,7 +167,7 @@ function FullCard({ project }) {
               ))}
             </OverviewColumn>
           </Grid>
-          <Grid size={{ xs: 12, md: 4 }}>
+          <Grid size={{ xs: 12, md: cols }}>
             <OverviewColumn icon={<PersonOutlineIcon fontSize="small" />} label={t('card.role')}>
               <Typography variant="body2" sx={{ fontWeight: 600, mb: 1 }}>
                 {project.role}
@@ -175,11 +180,13 @@ function FullCard({ project }) {
               <Bullets items={project.roleDetail} />
             </OverviewColumn>
           </Grid>
-          <Grid size={{ xs: 12, md: 4 }}>
+          {project.outcomes?.length > 0 && (
+          <Grid size={{ xs: 12, md: cols }}>
             <OverviewColumn icon={<AutoAwesomeOutlinedIcon fontSize="small" />} label={t('card.outcomes')}>
               <Bullets items={project.outcomes} />
             </OverviewColumn>
           </Grid>
+          )}
         </Grid>
       </Box>
 

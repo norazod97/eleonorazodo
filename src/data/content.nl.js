@@ -231,6 +231,52 @@ export default {
       ],
     },
     {
+      "title": "De gedachten van de robot lezen",
+      "subtitle": "Onderzoek naar de visualisatie van robotintenties in mens-robotsamenwerking",
+      "location": "Brisbane, Australië",
+      "summary": "Het eerste jaar van een promotieonderzoek naar hoe collaboratieve robots hun status en intenties kunnen overbrengen aan de teams die met hen werken, in de orthopedische chirurgie en de productie van medische hulpmiddelen.",
+      "role": "Promovendus",
+      "methods": "Literatuuronderzoek, contextual inquiry",
+      "tags": [
+        "Mens-robotsamenwerking",
+        "Robotgeassisteerde chirurgie",
+        "Literatuuronderzoek",
+        "Contextual inquiry"
+      ],
+      "problem": "Robots spelen een steeds grotere rol in teamwerk waarbij veel op het spel staat, zoals orthopedische chirurgie. Toch vertrekt onderzoek naar hoe robots hun status en intenties overbrengen zelden vanuit de behoeften van gebruikers of de echte gebruikscontext.\nHoe kan een collaboratieve robot zijn intenties overbrengen, zodat gebruikers zich beter bewust zijn van de huidige status en de volgende acties van het systeem?",
+      "roleDetail": [
+        "Ik heb literatuuronderzoek gedaan naar mens-robotsamenwerking in de operatiekamer en in de fabriek.",
+        "Ik heb een contextual inquiry uitgevoerd in de operatiekamer om het gebruik van de Mako-robot tijdens artroplastieken te observeren."
+      ],
+      "background": [
+        {
+          "label": "Context",
+          "text": "Promotieonderzoek bij het [Australian Cobotics Centre](https://www.australiancobotics.com/), binnen de School of Design van QUT, in samenwerking met Stryker en Cook Medical."
+        },
+        {
+          "label": "Methode",
+          "text": "Participatory Design binnen een Research through Design-aanpak."
+        }
+      ],
+      "process": [
+        {
+          "title": "Literatuuronderzoek",
+          "short": "Mens-robotsamenwerking in de operatiekamer en in de fabriek.",
+          "paragraphs": [
+            "Ik heb studies geanalyseerd over mens-robotinteractie in de operatiekamer en in productiewerkplaatsen, en over hoe robots hun intenties overbrengen.",
+            "Onderzoek naar robotintenties richtte zich vooral op gezelschapsrobots, onbemande voertuigen en industriële manipulatoren, meestal in het lab. Weinig studies kozen vanaf het begin voor een gebruikersgerichte aanpak, en weinig keken verder dan de interactie tussen één persoon en één robot."
+          ]
+        },
+        {
+          "title": "Contextual inquiry",
+          "short": "De Mako-robot observeren in de operatiekamer.",
+          "paragraphs": [
+            "Ik heb het gebruik van de Mako-robot tijdens artroplastieken in de operatiekamer geobserveerd en onderzocht hoe de technologie de coördinatie, de communicatie en de taakverdeling binnen het chirurgische team beïnvloedt."
+          ]
+        }
+      ]
+    },
+    {
       subtitle: 'Ontwerp van een projectiegebaseerde interface voor mens-robotsamenwerking bij semi-geautomatiseerde kwaliteitsinspectie en afwerking van gepolijste oppervlakken',
       tags: ['Mens-robotsamenwerking', 'Gebruikerstests in VR', 'Mensgerichte productie', 'Gebruikersonderzoek met gemengde methoden'],
       location: 'Wenen, Oostenrijk',
