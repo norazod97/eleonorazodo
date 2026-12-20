@@ -237,6 +237,10 @@ export default {
       "summary": "Das erste Jahr einer Promotion darüber, wie kollaborative Roboter ihren Zustand und ihre Absichten den Teams vermitteln können, die mit ihnen arbeiten – in der orthopädischen Chirurgie und in der Herstellung von Medizinprodukten.",
       "role": "Doktorandin",
       "methods": "Literaturrecherche, Contextual Inquiry",
+      "results": [
+        "Ich habe mein Promotionsexposé verfasst, ausgehend von der Forschungsfrage: *Wie kann ein kollaborativer Roboter seine Absichten vermitteln, damit Nutzer den aktuellen Zustand und die nächsten Aktionen des Systems besser wahrnehmen?*",
+        "Ich habe meinen ersten Meilenstein, die Confirmation of Candidature, bestanden, und mein Forschungsexposé wurde angenommen."
+      ],
       "tags": [
         "Mensch-Roboter-Kollaboration",
         "Robotergestützte Chirurgie",

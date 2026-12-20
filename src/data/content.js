@@ -351,6 +351,10 @@ export const projects = [
       'The first year of a PhD on how collaborative robots can convey their status and intentions to the teams who work with them, in orthopaedic surgery and medical device manufacturing.',
     role: 'PhD Candidate',
     methods: 'Literature review, contextual inquiry',
+    results: [
+      'I wrote my PhD research proposal, around the research question: *How can a collaborative robot convey its intentions to enhance users’ awareness of the current status and future actions of the system?*',
+      'I passed my first milestone, the confirmation of candidature, and my research proposal was accepted.',
+    ],
     tags: ['Human-robot collaboration', 'Robotic-assisted surgery', 'Literature review', 'Contextual inquiry'],
     problem:
       'Robots increasingly mediate high-stakes teamwork, such as orthopaedic surgery. Yet research on how robots convey their status and intentions rarely starts from users’ needs or from the real context of use.\nHow can a collaborative robot convey its intentions to enhance users’ awareness of the current status and future actions of the system?',

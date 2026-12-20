@@ -237,6 +237,10 @@ export default {
       "summary": "Het eerste jaar van een promotieonderzoek naar hoe collaboratieve robots hun status en intenties kunnen overbrengen aan de teams die met hen werken, in de orthopedische chirurgie en de productie van medische hulpmiddelen.",
       "role": "Promovendus",
       "methods": "Literatuuronderzoek, contextual inquiry",
+      "results": [
+        "Ik heb mijn promotievoorstel geschreven, rond de onderzoeksvraag: *Hoe kan een collaboratieve robot zijn intenties overbrengen, zodat gebruikers zich beter bewust zijn van de huidige status en de volgende acties van het systeem?*",
+        "Ik heb mijn eerste mijlpaal, de confirmation of candidature, behaald en mijn onderzoeksvoorstel werd goedgekeurd."
+      ],
       "tags": [
         "Mens-robotsamenwerking",
         "Robotgeassisteerde chirurgie",

@@ -237,6 +237,10 @@ export default {
       "summary": "Il primo anno di un dottorato su come i robot collaborativi possano comunicare il proprio stato e le proprie intenzioni ai team che lavorano con loro, nella chirurgia ortopedica e nella produzione di dispositivi medici.",
       "role": "Dottoranda",
       "methods": "Revisione della letteratura, contextual inquiry",
+      "results": [
+        "Ho redatto la mia proposta di ricerca di dottorato, incentrata sulla domanda di ricerca: *Come può un robot collaborativo comunicare le proprie intenzioni per aumentare la consapevolezza degli utenti sullo stato attuale e sulle azioni future del sistema?*",
+        "Ho superato la mia prima milestone, la confirmation of candidature, e la mia proposta di ricerca è stata accettata."
+      ],
       "tags": [
         "Collaborazione umano-robot",
         "Chirurgia robot-assistita",

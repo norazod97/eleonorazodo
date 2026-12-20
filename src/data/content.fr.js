@@ -238,6 +238,10 @@ export default {
       "summary": "La première année d’un doctorat sur la manière dont les robots collaboratifs peuvent communiquer leur état et leurs intentions aux équipes qui travaillent avec eux, en chirurgie orthopédique et dans la fabrication de dispositifs médicaux.",
       "role": "Doctorante",
       "methods": "Revue de la littérature, enquête contextuelle",
+      "results": [
+        "J’ai rédigé ma proposition de recherche doctorale, autour de la question de recherche : *Comment un robot collaboratif peut-il communiquer ses intentions pour renforcer la conscience qu’ont les utilisateurs de l’état actuel et des actions futures du système ?*",
+        "J’ai franchi ma première étape clé, la confirmation de candidature, et ma proposition de recherche a été acceptée."
+      ],
       "tags": [
         "Collaboration humain-robot",
         "Chirurgie assistée par robot",
