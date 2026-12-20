@@ -277,6 +277,13 @@ export default {
           "paragraphs": [
             "Ho osservato l’uso del robot Mako durante interventi di artroplastica in sala operatoria, analizzando come la tecnologia influisce sul coordinamento, sulla comunicazione e sulla distribuzione dei compiti all’interno dell’équipe chirurgica."
           ]
+        },
+        {
+          "title": "Proposta di ricerca",
+          "short": "La redazione della mia proposta di ricerca di dottorato.",
+          "paragraphs": [
+            "Ho redatto la mia proposta di ricerca di dottorato, definendo la domanda di ricerca e un piano di Participatory Design in tre fasi: esplorare, creare e valutare. La proposta è stata accettata alla confirmation of candidature, la mia prima milestone."
+          ]
         }
       ]
     },

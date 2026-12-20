@@ -277,6 +277,13 @@ export default {
           "paragraphs": [
             "Ik heb het gebruik van de Mako-robot tijdens artroplastieken in de operatiekamer geobserveerd en onderzocht hoe de technologie de coördinatie, de communicatie en de taakverdeling binnen het chirurgische team beïnvloedt."
           ]
+        },
+        {
+          "title": "Onderzoeksvoorstel",
+          "short": "Het schrijven van mijn promotievoorstel.",
+          "paragraphs": [
+            "Ik heb mijn promotievoorstel geschreven, met de onderzoeksvraag en een Participatory Design-plan in drie fasen: verkennen, creëren en evalueren. Het werd goedgekeurd bij de confirmation of candidature, mijn eerste mijlpaal."
+          ]
         }
       ]
     },

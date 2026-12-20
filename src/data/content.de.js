@@ -277,6 +277,13 @@ export default {
           "paragraphs": [
             "Ich habe den Einsatz des Mako-Roboters bei Arthroplastiken im Operationssaal beobachtet und dabei untersucht, wie die Technologie die Koordination, die Kommunikation und die Aufgabenverteilung im OP-Team beeinflusst."
           ]
+        },
+        {
+          "title": "Forschungsexposé",
+          "short": "Das Verfassen meines Promotionsexposés.",
+          "paragraphs": [
+            "Ich habe mein Promotionsexposé verfasst und darin die Forschungsfrage sowie einen Participatory-Design-Plan in drei Phasen festgelegt: erkunden, gestalten und bewerten. Es wurde bei der Confirmation of Candidature, meinem ersten Meilenstein, angenommen."
+          ]
         }
       ]
     },

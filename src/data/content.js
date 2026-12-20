@@ -385,6 +385,13 @@ export const projects = [
           'I observed the use of the Mako robot during arthroplasty in the operating theatre, looking at how the technology affects coordination, communication and the allocation of tasks within the surgical team.',
         ],
       },
+      {
+        title: 'Research proposal',
+        short: 'Writing my PhD research proposal.',
+        paragraphs: [
+          'I wrote my PhD research proposal, defining the research question and a Participatory Design plan in three phases: explore, create and assess. It was accepted at the confirmation of candidature, my first milestone.',
+        ],
+      },
     ],
   },
   {

@@ -278,6 +278,13 @@ export default {
           "paragraphs": [
             "J’ai observé l’utilisation du robot Mako lors d’arthroplasties au bloc opératoire, en examinant comment la technologie influe sur la coordination, la communication et la répartition des tâches au sein de l’équipe chirurgicale."
           ]
+        },
+        {
+          "title": "Proposition de recherche",
+          "short": "La rédaction de ma proposition de recherche doctorale.",
+          "paragraphs": [
+            "J’ai rédigé ma proposition de recherche doctorale, en définissant la question de recherche et un plan de conception participative en trois phases : explorer, créer et évaluer. Elle a été acceptée lors de la confirmation de candidature, ma première étape clé."
+          ]
         }
       ]
     },

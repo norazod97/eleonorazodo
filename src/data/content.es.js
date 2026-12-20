@@ -277,6 +277,13 @@ export default {
           "paragraphs": [
             "Observé el uso del robot Mako durante artroplastias en el quirófano, analizando cómo la tecnología influye en la coordinación, la comunicación y la distribución de tareas dentro del equipo quirúrgico."
           ]
+        },
+        {
+          "title": "Propuesta de investigación",
+          "short": "La redacción de mi propuesta de investigación doctoral.",
+          "paragraphs": [
+            "Redacté mi propuesta de investigación doctoral, definiendo la pregunta de investigación y un plan de diseño participativo en tres fases: explorar, crear y evaluar. Fue aceptada en la confirmación de candidatura, mi primer hito."
+          ]
         }
       ]
     },
