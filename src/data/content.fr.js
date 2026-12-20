@@ -237,7 +237,7 @@ export default {
       "location": "Brisbane, Australie",
       "summary": "La première année d’un doctorat sur la manière dont les robots collaboratifs peuvent communiquer leur état et leurs intentions aux équipes qui travaillent avec eux, en chirurgie orthopédique et dans la fabrication de dispositifs médicaux.",
       "role": "Doctorante",
-      "methods": "Revue de la littérature, enquête contextuelle",
+      "methods": "Revue de la littérature, observation non participante",
       "results": [
         "J’ai rédigé ma proposition de recherche doctorale, autour de la question de recherche : *Comment un robot utilisé dans une application collaborative peut-il communiquer ses intentions pour renforcer la conscience qu’ont les utilisateurs de l’état actuel et des actions futures du système ?*",
         "J’ai franchi ma première étape clé, la confirmation de candidature, et ma proposition de recherche a été acceptée."
@@ -246,12 +246,12 @@ export default {
         "Collaboration humain-robot",
         "Chirurgie assistée par robot",
         "Revue de la littérature",
-        "Enquête contextuelle"
+        "Observation non participante"
       ],
       "problem": "Les robots interviennent de plus en plus dans un travail d’équipe à fort enjeu, comme la chirurgie orthopédique. Pourtant, la recherche sur la manière dont les robots communiquent leur état et leurs intentions part rarement des besoins des utilisateurs ou du contexte d’usage réel.\nComment un robot utilisé dans une application collaborative peut-il communiquer ses intentions pour renforcer la conscience qu’ont les utilisateurs de l’état actuel et des actions futures du système ?",
       "roleDetail": [
         "J’ai mené une revue de la littérature sur la collaboration humain-robot au bloc opératoire et en usine.",
-        "J’ai mené une enquête contextuelle au bloc opératoire pour observer l’utilisation du robot Mako lors d’arthroplasties."
+        "J’ai mené une observation non participante au bloc opératoire pour étudier l’utilisation du robot Mako lors d’arthroplasties."
       ],
       "background": [
         {
@@ -269,13 +269,19 @@ export default {
           "short": "La collaboration humain-robot au bloc opératoire et en usine.",
           "paragraphs": [
             "J’ai analysé les études sur l’interaction humain-robot au bloc opératoire et dans les ateliers de production, ainsi que sur la manière dont les robots communiquent leurs intentions.",
-            "La recherche sur les intentions des robots s’est surtout concentrée sur les robots compagnons, les véhicules sans pilote et les manipulateurs industriels, généralement en laboratoire. Peu d’études ont adopté une approche centrée sur l’utilisateur dès le départ, et peu sont allées au-delà de l’interaction entre une personne et un robot."
+            "Les chercheurs en HRC appellent à davantage d’études de terrain longitudinales, qui impliquent toutes les parties prenantes concernées par l’adoption de la technologie et tiennent compte du contexte d’usage réel, au-delà de l’interaction dyadique humain-robot. À mesure que des personnes sans expertise en ingénierie robotique dépendent des robots pour leur pratique professionnelle, étudier les robots en tant que technologie interactive devient essentiel.",
+            "En chirurgie assistée par robot, la recherche a à peine exploré comment la communication des intentions du robot par une ou plusieurs modalités influe sur la conscience qu’ont les utilisateurs de l’état et du comportement du système. Cela tient probablement à l’autonomie limitée des robots chirurgicaux actuels : ils exigent la co-présence de la technologie et du chirurgien, et leurs effecteurs doivent être manœuvrés ou téléopérés par le chirurgien pour respecter les mesures de sécurité et les règles de responsabilité. Opie (2020) les décrit avec la métaphore de l’« Artiste-Instrument » : des outils intelligents qui exigent encore la dextérité manuelle de chirurgiens expérimentés. Pourtant, l’étude de la manière dont les données cliniques sont transmises du robot à l’équipe chirurgicale gagne en importance à mesure que les robots chirurgicaux deviennent plus autonomes.",
+            "Dans l’industrie manufacturière, peu d’études ont adopté une approche centrée sur l’humain pour concevoir les IHM des robots collaboratifs. Elles n’ont pas impliqué les utilisateurs finaux à toutes les étapes de la conception de l’IHM (idéation, co-conception et tests d’utilisabilité), ou elles se sont limitées au laboratoire plutôt qu’au contexte d’usage réel.",
+            "La recherche sur les intentions des robots s’est surtout concentrée sur les robots compagnons, les véhicules sans pilote et les manipulateurs industriels, généralement en laboratoire. Peu d’études ont adopté une approche centrée sur l’utilisateur dès le début du développement de la technologie, et la plupart se sont concentrées sur les aspects pragmatiques plutôt qu’hédoniques de l’expérience utilisateur et sur l’interaction entre une personne et un robot.",
+            "Ce sont les utilisateurs humains qui anthropomorphisent les robots et leur attribuent une intentionnalité : des études avec des humanoïdes indiquent qu’attribuer une posture intentionnelle à un robot peut favoriser l’adoption de la technologie (Parenti et al., 2022).",
+            "Pascher et al. (2023) ont passé en revue les études sur la manière dont les robots montrent leurs intentions aux humains, surtout en milieu professionnel. Ils distinguent l’intention de mouvement, l’intention d’attention (signaux qui captent l’attention humaine), l’intention d’état (signaux qui montrent l’état interne du robot) et l’intention d’instruction (signaux qui adressent une demande à l’utilisateur). La plupart des études transmettent ces signaux de façon visuelle, par exemple en les projetant dans l’environnement (Andersen et al., 2016). Les signaux visuels peuvent être combinés à des retours vibrotactiles ou à des sons pour garantir que le message soit reçu rapidement. Les auteurs appellent à davantage d’études empiriques testant des combinaisons de types d’intention transmises de manière multimodale. [Holthaus et al. (2023)](https://doi.org/10.1145/3568162.3578631) ont proposé une typologie des signaux de communication des robots."
           ]
         },
         {
-          "title": "Enquête contextuelle",
+          "title": "Observation non participante",
           "short": "Observer le robot Mako au bloc opératoire.",
           "paragraphs": [
+            "La suite Mako SmartRobotics™ comprend une interface graphique qui affiche le plan peropératoire, avec la précision de la résection osseuse et du positionnement de l’implant en temps réel. Les chirurgiens ne peuvent regarder l’écran que de temps en temps, car ils doivent garder les yeux sur l’anatomie du patient, et comptent sur leurs assistants pour leur lire à voix haute les données affichées.",
             "J’ai observé l’utilisation du robot Mako lors d’arthroplasties au bloc opératoire, en examinant comment la technologie influe sur la coordination, la communication et la répartition des tâches au sein de l’équipe chirurgicale."
           ]
         },

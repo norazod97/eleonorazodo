@@ -350,17 +350,17 @@ export const projects = [
     summary:
       'The first year of a PhD on how collaborative robots can convey their status and intentions to the teams who work with them, in orthopaedic surgery and medical device manufacturing.',
     role: 'PhD Candidate',
-    methods: 'Literature review, contextual inquiry',
+    methods: 'Literature review, non-participant observation',
     results: [
       'I wrote my PhD research proposal, around the research question: *How can a robot used in a collaborative application convey its intentions to enhance users’ awareness of the current status and future actions of the system?*',
       'I passed my first milestone, the confirmation of candidature, and my research proposal was accepted.',
     ],
-    tags: ['Human-robot collaboration', 'Robotic-assisted surgery', 'Literature review', 'Contextual inquiry'],
+    tags: ['Human-robot collaboration', 'Robotic-assisted surgery', 'Literature review', 'Non-participant observation'],
     problem:
       'Robots increasingly mediate high-stakes teamwork, such as orthopaedic surgery. Yet research on how robots convey their status and intentions rarely starts from users’ needs or from the real context of use.\nHow can a robot used in a collaborative application convey its intentions to enhance users’ awareness of the current status and future actions of the system?',
     roleDetail: [
       'I reviewed the literature on human-robot collaboration in the operating room and in the factory.',
-      'I conducted a contextual inquiry in the operating theatre to observe the use of the Mako robot during arthroplasty.',
+      'I conducted non-participant observation in the operating theatre to study the use of the Mako robot during arthroplasty.',
     ],
     background: [
       {
@@ -375,13 +375,19 @@ export const projects = [
         short: 'Human-robot collaboration in the operating room and in the factory.',
         paragraphs: [
           'I reviewed studies on human-robot interaction in the operating room and in factory workshops, and on how robots convey their intentions.',
-          'Research on robot intentions has mostly focused on companion robots, unmanned vehicles and industrial manipulators, typically in the lab. Few studies adopted a user-centred approach from the start, and few looked beyond the interaction between one person and one robot.',
+          'HRC scholars call for more longitudinal field studies that engage all the stakeholders involved in the adoption of the technology and consider the original context of use, going beyond dyadic human-robot interaction. As people without expertise in robotic engineering come to rely on robots for their professional practice, studying robots as an interactive technology becomes crucial.',
+          'In robotic-assisted surgery, research has barely explored how conveying robot intentions through one or more modalities affects users’ awareness of the system’s state and behaviour. This is presumably due to the limited autonomy of current surgical robots: they require the co-location of the technology and the surgeon, and their end-effectors must be manoeuvred or teleoperated by the surgeon to comply with safety measures and liability regulations. Opie (2020) describes them with the metaphor of the “Artist-Instrument”: clever tools that still require the manual deftness of senior surgeons. Still, the study of how clinical data is transmitted from the robot to the surgical team gains relevance as surgical robots become more autonomous.',
+          'In manufacturing, few studies adopted a human-centred approach to design HMIs for collaborative robots. They did not involve end users in all the stages of HMI design (ideation, co-design and usability testing), or they limited their research to the lab instead of the original context of use.',
+          'Research on robot intentions has mostly focused on companion robots, unmanned vehicles and industrial manipulators, typically in the lab. Few studies adopted a user-centred approach from the start of the technology development, and most focused on pragmatic rather than hedonic aspects of the user experience and on the interaction between one person and one robot.',
+          'It is human users who anthropomorphise robots and attribute intentionality to them: studies with humanoids indicate that attributing an intentional stance to a robot can favour the adoption of the technology (Parenti et al., 2022).',
+          'Pascher et al. (2023) reviewed studies on how robots display their intent to humans, mainly in the workplace. They distinguish motion intent, attention intent (signals that capture human attention), state intent (signals that show the robot’s internal state) and instruction intent (signals that send a request to the user). Most studies convey these signals visually, for example by projecting them into the environment (Andersen et al., 2016). Visual signals can be combined with vibro-tactile feedback or sounds to make sure the message is promptly received. The authors call for more empirical studies that test combinations of intent types conveyed in a multimodal way. [Holthaus et al. (2023)](https://doi.org/10.1145/3568162.3578631) proposed a typology of communicative robot signals.',
         ],
       },
       {
-        title: 'Contextual inquiry',
+        title: 'Non-participant observation',
         short: 'Observing the Mako robot in the operating theatre.',
         paragraphs: [
+          'The Mako SmartRobotics™ suite includes a graphical user interface that displays the intraoperative plan, showing the accuracy of bone resection and implant positioning in real time. Surgeons can only glance at the display now and then, as they need to keep their eyes on the patient’s anatomy, and rely on their assistants to read out the data on the monitor.',
           'I observed the use of the Mako robot during arthroplasty in the operating theatre, looking at how the technology affects coordination, communication and the allocation of tasks within the surgical team.',
         ],
       },
