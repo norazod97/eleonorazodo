@@ -348,7 +348,8 @@ export default function ProjectDetail() {
             if (step.wide || images.length !== 1) {
               return (
                 <Box key={step.title} id={phaseId(nums[i])} data-index={nums[i]} component="section" sx={sectionSx}>
-                  <Box sx={{ maxWidth: 760 }}>{text}</Box>
+                  {/* fullWidth: a text-only phase that uses the whole page width */}
+                  <Box sx={step.fullWidth ? { maxWidth: 'none', '& p, & li': { maxWidth: 'none' } } : { maxWidth: 760 }}>{text}</Box>
                   {images.length === 1 && <Box sx={{ mt: 3 }}><Figure src={images[0]} alt={step.title} /></Box>}
                   {images.length > 1 && (
                     <Grid container spacing={2} sx={{ mt: 3 }}>

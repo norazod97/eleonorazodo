@@ -380,9 +380,11 @@ export const projects = [
       {
         title: 'Literature review',
         short: 'Human-robot collaboration in the operating room and in the factory.',
+        fullWidth: true,
         paragraphs: [
           'I reviewed up-to-date scientific literature on human-robot interaction in the operating room and in factory workshops. I focused on studies investigating how robots display their intentions.',
           'I adopted the categorisation of intent by Pascher et al. (2023):\n1. Motion intent: signals that inform about the next movement of the robot.\n2. Attention intent: signals that capture human attention.\n3. State intent: signals that show the robot’s internal state.\n4. Instruction intent: signals that send a request to the user.',
+          'My literature review revealed three main findings:\n1. In robotic-assisted surgery, research on how conveying robot intentions affects the team’s awareness of the system’s state and behaviour is scarce. Surgical robots currently on the market have limited autonomy: they are manoeuvred or teleoperated by surgeons in the operating theatre due to safety regulations and liability. As surgical robots become more autonomous, there is a need to explore how clinical data is transmitted from the robot to the surgical team.\n2. Research on robot intention signalling primarily involves anthropomorphic or zoomorphic robots for companionship and self-driving vehicles, with a minor body of studies involving robotic manipulators in manufacturing.\n3. There is a lack of studies adopting a participatory and human-centred design approach: human-robot interaction solutions are developed in a techno-centric way, overlooking the end-user perspective.',
         ],
       },
       {
