@@ -251,7 +251,7 @@ export default {
       "problem": "Roboter vermitteln zunehmend Teamarbeit mit hohem Risiko, etwa in der orthopädischen Chirurgie. Doch die Forschung dazu, wie Roboter ihren Zustand und ihre Absichten vermitteln, geht selten von den Bedürfnissen der Nutzer oder vom realen Nutzungskontext aus.\nWie kann ein Roboter, der in einer kollaborativen Anwendung eingesetzt wird, seine Absichten vermitteln, damit Nutzer den aktuellen Zustand und die nächsten Aktionen des Systems besser wahrnehmen?",
       "roleDetail": [
         "Ich habe die Literatur zur Mensch-Roboter-Kollaboration im Operationssaal und in der Fabrik aufgearbeitet.",
-        "Ich habe eine nicht-teilnehmende Beobachtung im Operationssaal durchgeführt, um den Einsatz von [Mako SmartRobotics](https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html) in der orthopädischen Chirurgie (Implantatpositionierung) zu untersuchen."
+        "Ich habe eine nicht-teilnehmende Beobachtung im Operationssaal durchgeführt, um den Einsatz von [Mako SmartRobotics™](https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html) in der orthopädischen Chirurgie (Implantatpositionierung) zu untersuchen."
       ],
       "background": [
         {
@@ -268,22 +268,17 @@ export default {
           "title": "Literaturrecherche",
           "short": "Mensch-Roboter-Kollaboration im Operationssaal und in der Fabrik.",
           "paragraphs": [
-            "Ich habe Studien zur Mensch-Roboter-Interaktion im Operationssaal und in Fertigungswerkstätten ausgewertet, sowie dazu, wie Roboter ihre Absichten vermitteln.",
-            "HRC-Forschende fordern mehr longitudinale Feldstudien, die alle an der Einführung der Technologie beteiligten Stakeholder einbeziehen und den realen Nutzungskontext berücksichtigen, über die dyadische Mensch-Roboter-Interaktion hinaus. Je mehr Menschen ohne Fachwissen in Robotik für ihre berufliche Praxis auf Roboter angewiesen sind, desto wichtiger wird es, Roboter als interaktive Technologie zu untersuchen.",
-            "In der robotergestützten Chirurgie wurde kaum erforscht, wie die Vermittlung von Roboterabsichten über eine oder mehrere Modalitäten die Wahrnehmung des Systemzustands und -verhaltens durch die Nutzer beeinflusst. Grund dafür ist vermutlich die begrenzte Autonomie heutiger Chirurgieroboter: Sie erfordern die gemeinsame Anwesenheit von Technologie und Chirurg, und ihre Endeffektoren müssen vom Chirurgen geführt oder ferngesteuert werden, um Sicherheits- und Haftungsvorschriften einzuhalten. Opie (2020) beschreibt sie mit der Metapher „Künstler-Instrument“: kluge Werkzeuge, die weiterhin die Fingerfertigkeit erfahrener Chirurgen erfordern. Mit zunehmender Autonomie der Chirurgieroboter gewinnt jedoch die Frage an Bedeutung, wie klinische Daten vom Roboter an das OP-Team übermittelt werden.",
-            "In der Fertigung verfolgten nur wenige Studien einen menschzentrierten Ansatz bei der Gestaltung von HMIs für kollaborative Roboter. Sie bezogen die Endnutzer nicht in alle Phasen der HMI-Gestaltung ein (Ideenfindung, Co-Design und Usability-Tests) oder beschränkten sich auf das Labor statt auf den realen Nutzungskontext.",
-            "Die Forschung zu Roboterabsichten hat sich bisher vor allem auf Begleitroboter, unbemannte Fahrzeuge und Industriemanipulatoren konzentriert, meist im Labor. Nur wenige Studien verfolgten von Beginn der Technologieentwicklung an einen nutzerzentrierten Ansatz, und die meisten konzentrierten sich auf pragmatische statt hedonische Aspekte der User Experience und auf die Interaktion zwischen einem Menschen und einem Roboter.",
-            "Es sind die menschlichen Nutzer, die Roboter vermenschlichen und ihnen Intentionalität zuschreiben: Studien mit humanoiden Robotern zeigen, dass die Zuschreibung einer intentionalen Haltung die Akzeptanz der Technologie fördern kann (Parenti et al., 2022).",
-            "Pascher et al. (2023) haben Studien dazu ausgewertet, wie Roboter Menschen ihre Absichten zeigen, vor allem im Arbeitsumfeld. Sie unterscheiden Bewegungsabsicht, Aufmerksamkeitsabsicht (Signale, die menschliche Aufmerksamkeit wecken), Zustandsabsicht (Signale, die den inneren Zustand des Roboters zeigen) und Anweisungsabsicht (Signale, die eine Aufforderung an den Nutzer richten). Die meisten Studien vermitteln diese Signale visuell, etwa durch Projektionen in die Umgebung (Andersen et al., 2016). Visuelle Signale lassen sich mit vibrotaktilem Feedback oder Tönen kombinieren, damit die Botschaft sofort ankommt. Die Autoren fordern mehr empirische Studien, die Kombinationen von Absichtstypen in multimodaler Form testen. [Holthaus et al. (2023)](https://doi.org/10.1145/3568162.3578631) schlugen eine Typologie kommunikativer Robotersignale vor."
+            "Ich habe aktuelle wissenschaftliche Literatur zur Mensch-Roboter-Interaktion im Operationssaal und in Fertigungswerkstätten ausgewertet. Dabei habe ich mich auf Studien konzentriert, die untersuchen, wie Roboter ihre Absichten zeigen.",
+            "Ich habe die Kategorisierung von Absichten nach Pascher et al. (2023) übernommen:\n1. Bewegungsabsicht.\n2. Aufmerksamkeitsabsicht: Signale, die menschliche Aufmerksamkeit wecken.\n3. Zustandsabsicht: Signale, die den inneren Zustand des Roboters zeigen.\n4. Anweisungsabsicht: Signale, die eine Aufforderung an den Nutzer richten."
           ]
         },
         {
           "title": "Nicht-teilnehmende Beobachtung",
           "imageCaptions": ["Anzeige der präoperativen Positionierung des Femurimplantats auf der grafischen Benutzeroberfläche von Mako SmartRobotics™, adaptiert nach Roche (2021).","Anzeige virtueller Begrenzungen zur Führung der intraoperativen Knochenresektion auf der grafischen Benutzeroberfläche von Mako SmartRobotics™, adaptiert nach Roche (2021)."],
-          "short": "Mako SmartRobotics in der orthopädischen Chirurgie (Implantatpositionierung) im Operationssaal beobachten.",
+          "short": "Mako SmartRobotics™ in der orthopädischen Chirurgie (Implantatpositionierung) im Operationssaal beobachten.",
           "paragraphs": [
             "Die Mako-SmartRobotics™-Suite umfasst eine grafische Benutzeroberfläche, die den intraoperativen Plan anzeigt und die Genauigkeit der Knochenresektion und der Implantatpositionierung in Echtzeit darstellt. Chirurgen können nur gelegentlich auf den Bildschirm schauen, da sie den Blick auf die Anatomie des Patienten richten müssen, und verlassen sich darauf, dass ihre Assistenten ihnen die Daten auf dem Monitor vorlesen.",
-            "Ich habe den Einsatz von Mako SmartRobotics bei Arthroplastiken im Operationssaal beobachtet und dabei untersucht, wie die Technologie die Koordination, die Kommunikation und die Aufgabenverteilung im OP-Team beeinflusst."
+            "Ich habe den Einsatz von Mako SmartRobotics™ bei Arthroplastiken im Operationssaal beobachtet und dabei untersucht, wie die Technologie die Koordination, die Kommunikation und die Aufgabenverteilung im OP-Team beeinflusst."
           ]
         },
         {

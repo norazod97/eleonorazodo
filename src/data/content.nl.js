@@ -251,7 +251,7 @@ export default {
       "problem": "Robots spelen een steeds grotere rol in teamwerk waarbij veel op het spel staat, zoals orthopedische chirurgie. Toch vertrekt onderzoek naar hoe robots hun status en intenties overbrengen zelden vanuit de behoeften van gebruikers of de echte gebruikscontext.\nHoe kan een robot die in een collaboratieve toepassing wordt gebruikt, zijn intenties overbrengen, zodat gebruikers zich beter bewust zijn van de huidige status en de volgende acties van het systeem?",
       "roleDetail": [
         "Ik heb literatuuronderzoek gedaan naar mens-robotsamenwerking in de operatiekamer en in de fabriek.",
-        "Ik heb een niet-participerende observatie uitgevoerd in de operatiekamer om het gebruik van [Mako SmartRobotics](https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html) bij orthopedische chirurgie (implantaatplaatsing) te bestuderen."
+        "Ik heb een niet-participerende observatie uitgevoerd in de operatiekamer om het gebruik van [Mako SmartRobotics™](https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html) bij orthopedische chirurgie (implantaatplaatsing) te bestuderen."
       ],
       "background": [
         {
@@ -268,22 +268,17 @@ export default {
           "title": "Literatuuronderzoek",
           "short": "Mens-robotsamenwerking in de operatiekamer en in de fabriek.",
           "paragraphs": [
-            "Ik heb studies geanalyseerd over mens-robotinteractie in de operatiekamer en in productiewerkplaatsen, en over hoe robots hun intenties overbrengen.",
-            "HRC-onderzoekers pleiten voor meer longitudinaal veldonderzoek dat alle belanghebbenden bij de invoering van de technologie betrekt en rekening houdt met de echte gebruikscontext, verder dan de dyadische mens-robotinteractie. Nu mensen zonder expertise in robotica voor hun beroepspraktijk afhankelijk worden van robots, wordt het cruciaal om robots als interactieve technologie te bestuderen.",
-            "In de robotgeassisteerde chirurgie is nauwelijks onderzocht hoe het overbrengen van robotintenties via een of meer modaliteiten het bewustzijn van gebruikers van de status en het gedrag van het systeem beïnvloedt. Dat komt vermoedelijk door de beperkte autonomie van huidige chirurgische robots: ze vereisen de gelijktijdige aanwezigheid van de technologie en de chirurg, en hun end-effectors moeten door de chirurg worden bediend of op afstand bestuurd om aan veiligheidsmaatregelen en aansprakelijkheidsregels te voldoen. Opie (2020) beschrijft ze met de metafoor van de ‘Kunstenaar-Instrument’: slimme hulpmiddelen die nog altijd de handvaardigheid van ervaren chirurgen vereisen. Toch wint het onderzoek naar hoe klinische gegevens van de robot naar het chirurgische team worden overgedragen aan belang, naarmate chirurgische robots autonomer worden.",
-            "In de productie kozen weinig studies voor een mensgerichte aanpak bij het ontwerpen van HMI’s voor collaboratieve robots. Ze betrokken eindgebruikers niet bij alle fasen van het HMI-ontwerp (ideevorming, co-design en bruikbaarheidstests), of ze beperkten hun onderzoek tot het lab in plaats van de echte gebruikscontext.",
-            "Onderzoek naar robotintenties richtte zich vooral op gezelschapsrobots, onbemande voertuigen en industriële manipulatoren, meestal in het lab. Weinig studies kozen vanaf het begin van de technologieontwikkeling voor een gebruikersgerichte aanpak, en de meeste richtten zich op pragmatische in plaats van hedonische aspecten van de gebruikerservaring en op de interactie tussen één persoon en één robot.",
-            "Het zijn de menselijke gebruikers die robots vermenselijken en hun intentionaliteit toeschrijven: studies met humanoïde robots wijzen erop dat het toeschrijven van een intentionele houding aan een robot de acceptatie van de technologie kan bevorderen (Parenti et al., 2022).",
-            "Pascher et al. (2023) bespraken studies over hoe robots hun intenties aan mensen tonen, vooral op de werkplek. Ze onderscheiden bewegingsintentie, aandachtsintentie (signalen die menselijke aandacht trekken), statusintentie (signalen die de interne toestand van de robot tonen) en instructie-intentie (signalen die een verzoek aan de gebruiker sturen). De meeste studies brengen deze signalen visueel over, bijvoorbeeld door ze in de omgeving te projecteren (Andersen et al., 2016). Visuele signalen kunnen worden gecombineerd met vibrotactiele feedback of geluiden, zodat de boodschap meteen aankomt. De auteurs pleiten voor meer empirisch onderzoek dat combinaties van intentietypen in multimodale vorm test. [Holthaus et al. (2023)](https://doi.org/10.1145/3568162.3578631) stelden een typologie van communicatieve robotsignalen voor."
+            "Ik heb actuele wetenschappelijke literatuur geanalyseerd over mens-robotinteractie in de operatiekamer en in productiewerkplaatsen. Ik richtte me op studies die onderzoeken hoe robots hun intenties tonen.",
+            "Ik heb de indeling van intenties van Pascher et al. (2023) overgenomen:\n1. Bewegingsintentie.\n2. Aandachtsintentie: signalen die menselijke aandacht trekken.\n3. Statusintentie: signalen die de interne toestand van de robot tonen.\n4. Instructie-intentie: signalen die een verzoek aan de gebruiker sturen."
           ]
         },
         {
           "title": "Niet-participerende observatie",
           "imageCaptions": ["Weergave van de preoperatieve plaatsing van het femurimplantaat in de grafische gebruikersinterface van Mako SmartRobotics™, aangepast uit Roche (2021).","Weergave van virtuele begrenzingen die de intraoperatieve botresectie sturen in de grafische gebruikersinterface van Mako SmartRobotics™, aangepast uit Roche (2021)."],
-          "short": "Mako SmartRobotics bij orthopedische chirurgie (implantaatplaatsing) observeren in de operatiekamer.",
+          "short": "Mako SmartRobotics™ bij orthopedische chirurgie (implantaatplaatsing) observeren in de operatiekamer.",
           "paragraphs": [
             "De Mako SmartRobotics™-suite bevat een grafische gebruikersinterface die het intraoperatieve plan toont, met de nauwkeurigheid van de botresectie en de implantaatpositionering in realtime. Chirurgen kunnen maar af en toe naar het scherm kijken, omdat ze hun ogen op de anatomie van de patiënt moeten houden, en vertrouwen op hun assistenten om de gegevens op de monitor hardop voor te lezen.",
-            "Ik heb het gebruik van Mako SmartRobotics tijdens artroplastieken in de operatiekamer geobserveerd en onderzocht hoe de technologie de coördinatie, de communicatie en de taakverdeling binnen het chirurgische team beïnvloedt."
+            "Ik heb het gebruik van Mako SmartRobotics™ tijdens artroplastieken in de operatiekamer geobserveerd en onderzocht hoe de technologie de coördinatie, de communicatie en de taakverdeling binnen het chirurgische team beïnvloedt."
           ]
         },
         {

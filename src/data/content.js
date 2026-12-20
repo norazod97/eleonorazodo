@@ -361,7 +361,7 @@ export const projects = [
       'Robots increasingly mediate high-stakes teamwork, such as orthopaedic surgery. Yet research on how robots convey their status and intentions rarely starts from users’ needs or from the real context of use.\nHow can a robot used in a collaborative application convey its intentions to enhance users’ awareness of the current status and future actions of the system?',
     roleDetail: [
       'I reviewed the literature on human-robot collaboration in the operating room and in the factory.',
-      'I conducted non-participant observation in the operating theatre to study the use of [Mako SmartRobotics](https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html) for orthopaedic surgery (implant placement).',
+      'I conducted non-participant observation in the operating theatre to study the use of [Mako SmartRobotics™](https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html) for orthopaedic surgery (implant placement).',
     ],
     background: [
       {
@@ -375,13 +375,8 @@ export const projects = [
         title: 'Literature review',
         short: 'Human-robot collaboration in the operating room and in the factory.',
         paragraphs: [
-          'I reviewed studies on human-robot interaction in the operating room and in factory workshops, and on how robots convey their intentions.',
-          'HRC scholars call for more longitudinal field studies that engage all the stakeholders involved in the adoption of the technology and consider the original context of use, going beyond dyadic human-robot interaction. As people without expertise in robotic engineering come to rely on robots for their professional practice, studying robots as an interactive technology becomes crucial.',
-          'In robotic-assisted surgery, research has barely explored how conveying robot intentions through one or more modalities affects users’ awareness of the system’s state and behaviour. This is presumably due to the limited autonomy of current surgical robots: they require the co-location of the technology and the surgeon, and their end-effectors must be manoeuvred or teleoperated by the surgeon to comply with safety measures and liability regulations. Opie (2020) describes them with the metaphor of the “Artist-Instrument”: clever tools that still require the manual deftness of senior surgeons. Still, the study of how clinical data is transmitted from the robot to the surgical team gains relevance as surgical robots become more autonomous.',
-          'In manufacturing, few studies adopted a human-centred approach to design HMIs for collaborative robots. They did not involve end users in all the stages of HMI design (ideation, co-design and usability testing), or they limited their research to the lab instead of the original context of use.',
-          'Research on robot intentions has mostly focused on companion robots, unmanned vehicles and industrial manipulators, typically in the lab. Few studies adopted a user-centred approach from the start of the technology development, and most focused on pragmatic rather than hedonic aspects of the user experience and on the interaction between one person and one robot.',
-          'It is human users who anthropomorphise robots and attribute intentionality to them: studies with humanoids indicate that attributing an intentional stance to a robot can favour the adoption of the technology (Parenti et al., 2022).',
-          'Pascher et al. (2023) reviewed studies on how robots display their intent to humans, mainly in the workplace. They distinguish motion intent, attention intent (signals that capture human attention), state intent (signals that show the robot’s internal state) and instruction intent (signals that send a request to the user). Most studies convey these signals visually, for example by projecting them into the environment (Andersen et al., 2016). Visual signals can be combined with vibro-tactile feedback or sounds to make sure the message is promptly received. The authors call for more empirical studies that test combinations of intent types conveyed in a multimodal way. [Holthaus et al. (2023)](https://doi.org/10.1145/3568162.3578631) proposed a typology of communicative robot signals.',
+          'I reviewed up-to-date scientific literature on human-robot interaction in the operating room and in factory workshops. I focused on studies investigating how robots display their intentions.',
+          'I adopted the categorisation of intent by Pascher et al. (2023):\n1. Motion intent.\n2. Attention intent: signals that capture human attention.\n3. State intent: signals that show the robot’s internal state.\n4. Instruction intent: signals that send a request to the user.',
         ],
       },
       {
@@ -389,10 +384,10 @@ export const projects = [
         stack: true,
         images: ['images/acc-mako-implant.jpg', 'images/acc-mako-resection.jpg'],
         imageCaptions: ['Display of pre-operative femoral implant placement on the Mako SmartRobotics™ graphical user interface, adapted from Roche (2021).', 'Display of virtual fixtures to guide intraoperative bone resection on the Mako SmartRobotics™ graphical user interface, adapted from Roche (2021).'],
-        short: 'Observing Mako SmartRobotics for orthopaedic surgery (implant placement) in the operating theatre.',
+        short: 'Observing Mako SmartRobotics™ for orthopaedic surgery (implant placement) in the operating theatre.',
         paragraphs: [
           'The Mako SmartRobotics™ suite includes a graphical user interface that displays the intraoperative plan, showing the accuracy of bone resection and implant positioning in real time. Surgeons can only glance at the display now and then, as they need to keep their eyes on the patient’s anatomy, and rely on their assistants to read out the data on the monitor.',
-          'I observed the use of Mako SmartRobotics during arthroplasty in the operating theatre, looking at how the technology affects coordination, communication and the allocation of tasks within the surgical team.',
+          'I observed the use of Mako SmartRobotics™ during arthroplasty in the operating theatre, looking at how the technology affects coordination, communication and the allocation of tasks within the surgical team.',
         ],
       },
       {

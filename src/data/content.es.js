@@ -251,7 +251,7 @@ export default {
       "problem": "Los robots median cada vez más el trabajo en equipo de alto riesgo, como la cirugía ortopédica. Sin embargo, la investigación sobre cómo los robots comunican su estado y sus intenciones rara vez parte de las necesidades de los usuarios o del contexto de uso real.\n¿Cómo puede un robot utilizado en una aplicación colaborativa comunicar sus intenciones para aumentar la conciencia de los usuarios sobre el estado actual y las acciones futuras del sistema?",
       "roleDetail": [
         "Realicé una revisión de la literatura sobre la colaboración humano-robot en el quirófano y en la fábrica.",
-        "Realicé una observación no participante en el quirófano para estudiar el uso de [Mako SmartRobotics](https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html) en cirugía ortopédica (colocación de implantes)."
+        "Realicé una observación no participante en el quirófano para estudiar el uso de [Mako SmartRobotics™](https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html) en cirugía ortopédica (colocación de implantes)."
       ],
       "background": [
         {
@@ -268,22 +268,17 @@ export default {
           "title": "Revisión de la literatura",
           "short": "La colaboración humano-robot en el quirófano y en la fábrica.",
           "paragraphs": [
-            "Analicé estudios sobre la interacción humano-robot en el quirófano y en los talleres de producción, y sobre cómo los robots comunican sus intenciones.",
-            "Los investigadores en HRC piden más estudios de campo longitudinales que impliquen a todas las partes interesadas en la adopción de la tecnología y tengan en cuenta el contexto de uso real, más allá de la interacción diádica humano-robot. A medida que personas sin conocimientos de ingeniería robótica dependen de los robots para su práctica profesional, estudiar los robots como tecnología interactiva se vuelve fundamental.",
-            "En la cirugía asistida por robot, la investigación apenas ha explorado cómo la comunicación de las intenciones del robot mediante una o varias modalidades influye en la conciencia de los usuarios sobre el estado y el comportamiento del sistema. Probablemente se debe a la autonomía limitada de los robots quirúrgicos actuales: requieren la presencia conjunta de la tecnología y del cirujano, y sus efectores finales deben ser manejados o teleoperados por el cirujano para cumplir las medidas de seguridad y las normas de responsabilidad. Opie (2020) los describe con la metáfora del “Artista-Instrumento”: herramientas inteligentes que aún requieren la destreza manual de cirujanos expertos. Aun así, el estudio de cómo se transmiten los datos clínicos del robot al equipo quirúrgico cobra relevancia a medida que los robots quirúrgicos se vuelven más autónomos.",
-            "En la fabricación, pocos estudios adoptaron un enfoque centrado en las personas para diseñar las HMI de los robots colaborativos. No implicaron a los usuarios finales en todas las fases del diseño de la HMI (ideación, codiseño y pruebas de usabilidad), o limitaron su investigación al laboratorio en lugar del contexto de uso real.",
-            "La investigación sobre las intenciones de los robots se ha centrado sobre todo en robots de compañía, vehículos no tripulados y manipuladores industriales, normalmente en el laboratorio. Pocos estudios adoptaron un enfoque centrado en el usuario desde el inicio del desarrollo de la tecnología, y la mayoría se centró en los aspectos pragmáticos más que hedónicos de la experiencia de usuario y en la interacción entre una persona y un robot.",
-            "Son los usuarios humanos quienes antropomorfizan a los robots y les atribuyen intencionalidad: estudios con humanoides indican que atribuir una postura intencional a un robot puede favorecer la adopción de la tecnología (Parenti et al., 2022).",
-            "Pascher et al. (2023) revisaron los estudios sobre cómo los robots muestran sus intenciones a las personas, sobre todo en el entorno laboral. Distinguen entre intención de movimiento, intención de atención (señales que captan la atención humana), intención de estado (señales que muestran el estado interno del robot) e intención de instrucción (señales que envían una petición al usuario). La mayoría de los estudios transmite estas señales de forma visual, por ejemplo proyectándolas en el entorno (Andersen et al., 2016). Las señales visuales pueden combinarse con retroalimentación vibrotáctil o sonidos para asegurar que el mensaje se reciba enseguida. Los autores piden más estudios empíricos que pongan a prueba combinaciones de tipos de intención transmitidas de forma multimodal. [Holthaus et al. (2023)](https://doi.org/10.1145/3568162.3578631) propusieron una tipología de las señales comunicativas de los robots."
+            "Analicé literatura científica actualizada sobre la interacción humano-robot en el quirófano y en los talleres de producción. Me centré en los estudios que investigan cómo los robots muestran sus intenciones.",
+            "Adopté la categorización de intenciones de Pascher et al. (2023):\n1. Intención de movimiento.\n2. Intención de atención: señales que captan la atención humana.\n3. Intención de estado: señales que muestran el estado interno del robot.\n4. Intención de instrucción: señales que envían una petición al usuario."
           ]
         },
         {
           "title": "Observación no participante",
           "imageCaptions": ["Visualización de la colocación preoperatoria del implante femoral en la interfaz gráfica de Mako SmartRobotics™, adaptada de Roche (2021).","Visualización de los límites virtuales que guían la resección ósea intraoperatoria en la interfaz gráfica de Mako SmartRobotics™, adaptada de Roche (2021)."],
-          "short": "Observar Mako SmartRobotics en cirugía ortopédica (colocación de implantes) en el quirófano.",
+          "short": "Observar Mako SmartRobotics™ en cirugía ortopédica (colocación de implantes) en el quirófano.",
           "paragraphs": [
             "La suite Mako SmartRobotics™ incluye una interfaz gráfica que muestra el plan intraoperatorio, con la precisión de la resección ósea y del posicionamiento del implante en tiempo real. Los cirujanos solo pueden mirar la pantalla de vez en cuando, ya que deben mantener la vista en la anatomía del paciente, y dependen de sus asistentes para que les lean en voz alta los datos del monitor.",
-            "Observé el uso de Mako SmartRobotics durante artroplastias en el quirófano, analizando cómo la tecnología influye en la coordinación, la comunicación y la distribución de tareas dentro del equipo quirúrgico."
+            "Observé el uso de Mako SmartRobotics™ durante artroplastias en el quirófano, analizando cómo la tecnología influye en la coordinación, la comunicación y la distribución de tareas dentro del equipo quirúrgico."
           ]
         },
         {
