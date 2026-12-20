@@ -120,45 +120,46 @@ function FullCard({ project }) {
 
   return (
     <Card sx={hoverSx}>
-      <CardActionArea component={RouterLink} to={to} sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, alignItems: 'stretch' }}>
-        <Box sx={{ width: { xs: '100%', md: '42%' }, flexShrink: 0 }}>
-          <Media project={project} height={{ xs: 220, md: '100%' }} minHeight={{ md: 300 }} />
-        </Box>
-        <CardContent sx={{ p: { xs: 3, md: 5 }, display: 'flex', flexDirection: 'column', gap: 1.5 }}>
-          <Typography variant="overline" color="primary" sx={{ ...sentenceCase, lineHeight: 1.5 }}>{project.organisation}</Typography>
-          <Typography variant="h4" component="h2">{project.title}{project.emoji && <span aria-hidden="true"> {project.emoji}</span>}</Typography>
-          <Typography variant="subtitle1" color="text.secondary">{project.subtitle}</Typography>
-          {project.publication && (
-            <Chip label={t('card.published', { label: project.publication.label })} color="primary" size="small" sx={{ alignSelf: 'flex-start' }} />
-          )}
-          {project.confidential && (
-            <Chip label={t('card.confidential')} size="small" sx={{ alignSelf: 'flex-start' }} />
-          )}
-          {project.ongoing && (
-            <Chip label={t('card.ongoing')} color="primary" size="small" sx={{ alignSelf: 'flex-start', height: 'auto', minHeight: 24, '& .MuiChip-label': { whiteSpace: 'normal' } }} />
-          )}
-          {project.earlyStage && (
-            <Chip label={t('card.earlyStage')} color="primary" size="small" sx={{ alignSelf: 'flex-start', height: 'auto', minHeight: 24, '& .MuiChip-label': { whiteSpace: 'normal' } }} />
-          )}
-          {project.masterThesis && (
-            <Chip label={t('card.masterThesis')} color="primary" size="small" sx={{ alignSelf: 'flex-start', height: 'auto', minHeight: 24, '& .MuiChip-label': { whiteSpace: 'normal' } }} />
-          )}
-          <Stack direction="row" spacing={1} useFlexGap flexWrap="wrap" sx={{ mt: 1 }}>
-            {project.tags.map((t) => <Chip key={t} label={t} size="small" variant="outlined" />)}
-          </Stack>
-        </CardContent>
-      </CardActionArea>
-
-      {/* Credit for a stock cover photo, outside the card link so its own links work */}
-      {project.coverCredit && (
-        <Typography variant="caption" color="text.secondary" sx={{ display: 'block', px: { xs: 3, md: 5 }, py: 1, borderTop: '1px solid', borderColor: 'divider' }}>
-          {t('story.photoBy').split(/(\{author\}|\{source\})/).map((p, i) => {
-            if (p === '{author}') return <Link key={i} href={project.coverCredit.authorUrl} target="_blank" rel="noopener" color="inherit">{project.coverCredit.author}</Link>;
-            if (p === '{source}') return <Link key={i} href={project.coverCredit.sourceUrl} target="_blank" rel="noopener" color="inherit">Unsplash</Link>;
-            return p;
-          })}
-        </Typography>
-      )}
+      <Box sx={{ position: 'relative' }}>
+        <CardActionArea component={RouterLink} to={to} sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, alignItems: 'stretch' }}>
+          <Box sx={{ width: { xs: '100%', md: '42%' }, flexShrink: 0 }}>
+            <Media project={project} height={{ xs: 220, md: '100%' }} minHeight={{ md: 300 }} />
+          </Box>
+          <CardContent sx={{ p: { xs: 3, md: 5 }, display: 'flex', flexDirection: 'column', gap: 1.5 }}>
+            <Typography variant="overline" color="primary" sx={{ ...sentenceCase, lineHeight: 1.5 }}>{project.organisation}</Typography>
+            <Typography variant="h4" component="h2">{project.title}{project.emoji && <span aria-hidden="true"> {project.emoji}</span>}</Typography>
+            <Typography variant="subtitle1" color="text.secondary">{project.subtitle}</Typography>
+            {project.publication && (
+              <Chip label={t('card.published', { label: project.publication.label })} color="primary" size="small" sx={{ alignSelf: 'flex-start' }} />
+            )}
+            {project.confidential && (
+              <Chip label={t('card.confidential')} size="small" sx={{ alignSelf: 'flex-start' }} />
+            )}
+            {project.ongoing && (
+              <Chip label={t('card.ongoing')} color="primary" size="small" sx={{ alignSelf: 'flex-start', height: 'auto', minHeight: 24, '& .MuiChip-label': { whiteSpace: 'normal' } }} />
+            )}
+            {project.earlyStage && (
+              <Chip label={t('card.earlyStage')} color="primary" size="small" sx={{ alignSelf: 'flex-start', height: 'auto', minHeight: 24, '& .MuiChip-label': { whiteSpace: 'normal' } }} />
+            )}
+            {project.masterThesis && (
+              <Chip label={t('card.masterThesis')} color="primary" size="small" sx={{ alignSelf: 'flex-start', height: 'auto', minHeight: 24, '& .MuiChip-label': { whiteSpace: 'normal' } }} />
+            )}
+            <Stack direction="row" spacing={1} useFlexGap flexWrap="wrap" sx={{ mt: 1 }}>
+              {project.tags.map((t) => <Chip key={t} label={t} size="small" variant="outlined" />)}
+            </Stack>
+          </CardContent>
+        </CardActionArea>
+        {/* Credit for a stock cover photo, over the bottom edge of the image; outside the card link so its own links work */}
+        {project.coverCredit && (
+          <Typography variant="caption" sx={{ position: 'absolute', zIndex: 1, right: { xs: 0, md: '58%' }, top: { xs: 220, md: 'auto' }, bottom: { md: 0 }, transform: { xs: 'translateY(-100%)', md: 'none' }, px: 1, py: 0.25, lineHeight: 1.5, fontSize: '0.6875rem', color: '#fff', bgcolor: 'rgba(0,0,0,0.55)', borderTopLeftRadius: 4 }}>
+            {t('story.photoBy').split(/(\{author\}|\{source\})/).map((p, i) => {
+              if (p === '{author}') return <Link key={i} href={project.coverCredit.authorUrl} target="_blank" rel="noopener" color="inherit">{project.coverCredit.author}</Link>;
+              if (p === '{source}') return <Link key={i} href={project.coverCredit.sourceUrl} target="_blank" rel="noopener" color="inherit">Unsplash</Link>;
+              return p;
+            })}
+          </Typography>
+        )}
+      </Box>
 
       {/* UX overview */}
       <Box sx={{ px: { xs: 3, md: 5 }, py: 4, borderTop: '1px solid', borderColor: 'divider', bgcolor: 'rgba(42,140,130,0.04)' }}>

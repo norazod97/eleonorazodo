@@ -234,7 +234,7 @@ export default {
       "title": "Leggere la mente del robot",
       "subtitle": "Indagare la visualizzazione delle intenzioni del robot nella collaborazione umano-robot",
       "location": "Brisbane, Australia",
-      "summary": "Il primo anno di un dottorato su come i robot collaborativi possano comunicare il proprio stato e le proprie intenzioni ai team che lavorano con loro, nella chirurgia ortopedica e nella produzione di dispositivi medici.",
+      "summary": "Il primo anno di un dottorato su come i robot collaborativi possano comunicare il proprio stato e le proprie intenzioni ai team che lavorano con loro, nella chirurgia ortopedica e nella produzione di dispositivi medici. In particolare, mi sono concentrata sul caso d’uso della chirurgia ortopedica robot-assistita.",
       "role": "Dottoranda",
       "methods": "Revisione della letteratura, osservazione non partecipante",
       "outcomes": ["La bozza della mia proposta di ricerca di dottorato, accettata alla confirmation of candidature."],
@@ -260,7 +260,7 @@ export default {
         },
         {
           "label": "Ambito del progetto",
-          "text": "Esplorare come i robot collaborativi possano mostrare le proprie intenzioni nella chirurgia ortopedica e nella produzione di dispositivi medici, dove team di lavoratori qualificati usano insieme la tecnologia per svolgere compiti complessi."
+          "text": "Esplorare come i robot collaborativi possano mostrare le proprie intenzioni nella chirurgia ortopedica e nella produzione di dispositivi medici, dove team di lavoratori qualificati usano insieme la tecnologia per svolgere compiti ad alto rischio."
         },
         {
           "label": "Metodo",
@@ -273,7 +273,7 @@ export default {
           "short": "La collaborazione umano-robot in sala operatoria e in fabbrica.",
           "paragraphs": [
             "Ho analizzato la letteratura scientifica aggiornata sull’interazione umano-robot in sala operatoria e nei reparti di produzione. Mi sono concentrata sugli studi che indagano come i robot mostrano le proprie intenzioni.",
-            "Ho adottato la categorizzazione delle intenzioni di Pascher et al. (2023):\n1. Intenzione di movimento.\n2. Intenzione di attenzione: segnali che catturano l’attenzione umana.\n3. Intenzione di stato: segnali che mostrano lo stato interno del robot.\n4. Intenzione di istruzione: segnali che inviano una richiesta all’utente."
+            "Ho adottato la categorizzazione delle intenzioni di Pascher et al. (2023):\n1. Intenzione di movimento: segnali che informano sul prossimo movimento del robot.\n2. Intenzione di attenzione: segnali che catturano l’attenzione umana.\n3. Intenzione di stato: segnali che mostrano lo stato interno del robot.\n4. Intenzione di istruzione: segnali che inviano una richiesta all’utente."
           ]
         },
         {
@@ -296,7 +296,7 @@ export default {
     },
     {
       subtitle: 'Design di un’interfaccia basata su proiezione per la collaborazione umano-robot nell’ispezione di qualità e nella finitura semi-automatizzate di superfici lucidate',
-      tags: ['Collaborazione umano-robot', 'Test con utenti in VR', 'Manifattura centrata sulla persona', 'Ricerca sugli utenti a metodi misti'],
+      tags: ['Collaborazione umano-robot', 'Test di usabilità', 'Manifattura centrata sulla persona', 'Ricerca sugli utenti a metodi misti'],
       location: 'Vienna, Austria',
       summary:
         'Sviluppo di una soluzione Human-in-the-Loop per semi-automatizzare l’ispezione di qualità e la lucidatura di lavabi in ceramica, progettata con e per gli operai e valutata in una simulazione in realtà virtuale.',

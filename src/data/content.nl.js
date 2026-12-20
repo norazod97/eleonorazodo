@@ -234,7 +234,7 @@ export default {
       "title": "De gedachten van de robot lezen",
       "subtitle": "Onderzoek naar de visualisatie van robotintenties in mens-robotsamenwerking",
       "location": "Brisbane, Australië",
-      "summary": "Het eerste jaar van een promotieonderzoek naar hoe collaboratieve robots hun status en intenties kunnen overbrengen aan de teams die met hen werken, in de orthopedische chirurgie en de productie van medische hulpmiddelen.",
+      "summary": "Het eerste jaar van een promotieonderzoek naar hoe collaboratieve robots hun status en intenties kunnen overbrengen aan de teams die met hen werken, in de orthopedische chirurgie en de productie van medische hulpmiddelen. In het bijzonder richtte ik me op de use case van robotgeassisteerde orthopedische chirurgie.",
       "role": "Promovendus",
       "methods": "Literatuuronderzoek, niet-participerende observatie",
       "outcomes": ["Het concept van mijn promotievoorstel, goedgekeurd bij de confirmation of candidature."],
@@ -260,7 +260,7 @@ export default {
         },
         {
           "label": "Projectscope",
-          "text": "Onderzoeken hoe collaboratieve robots hun intenties kunnen tonen in de orthopedische chirurgie en de productie van medische hulpmiddelen, waar teams van geschoolde vakmensen de technologie samen gebruiken voor complexe taken."
+          "text": "Onderzoeken hoe collaboratieve robots hun intenties kunnen tonen in de orthopedische chirurgie en de productie van medische hulpmiddelen, waar teams van geschoolde vakmensen de technologie samen gebruiken voor taken waarbij veel op het spel staat."
         },
         {
           "label": "Methode",
@@ -273,7 +273,7 @@ export default {
           "short": "Mens-robotsamenwerking in de operatiekamer en in de fabriek.",
           "paragraphs": [
             "Ik heb actuele wetenschappelijke literatuur geanalyseerd over mens-robotinteractie in de operatiekamer en in productiewerkplaatsen. Ik richtte me op studies die onderzoeken hoe robots hun intenties tonen.",
-            "Ik heb de indeling van intenties van Pascher et al. (2023) overgenomen:\n1. Bewegingsintentie.\n2. Aandachtsintentie: signalen die menselijke aandacht trekken.\n3. Statusintentie: signalen die de interne toestand van de robot tonen.\n4. Instructie-intentie: signalen die een verzoek aan de gebruiker sturen."
+            "Ik heb de indeling van intenties van Pascher et al. (2023) overgenomen:\n1. Bewegingsintentie: signalen die informeren over de volgende beweging van de robot.\n2. Aandachtsintentie: signalen die menselijke aandacht trekken.\n3. Statusintentie: signalen die de interne toestand van de robot tonen.\n4. Instructie-intentie: signalen die een verzoek aan de gebruiker sturen."
           ]
         },
         {
@@ -296,7 +296,7 @@ export default {
     },
     {
       subtitle: 'Ontwerp van een projectiegebaseerde interface voor mens-robotsamenwerking bij semi-geautomatiseerde kwaliteitsinspectie en afwerking van gepolijste oppervlakken',
-      tags: ['Mens-robotsamenwerking', 'Gebruikerstests in VR', 'Mensgerichte productie', 'Gebruikersonderzoek met gemengde methoden'],
+      tags: ['Mens-robotsamenwerking', 'Bruikbaarheidstests', 'Mensgerichte productie', 'Gebruikersonderzoek met gemengde methoden'],
       location: 'Wenen, Oostenrijk',
       summary:
         'Een Human-in-the-Loop-oplossing om de kwaliteitsinspectie en het polijsten van keramische wastafels semi-automatisch te maken, ontworpen met en voor werknemers op de werkvloer en geëvalueerd in een VR-simulatie.',

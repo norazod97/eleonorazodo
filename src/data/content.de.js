@@ -234,7 +234,7 @@ export default {
       "title": "Die Gedanken des Roboters lesen",
       "subtitle": "Die Visualisierung von Roboterabsichten in der Mensch-Roboter-Kollaboration untersuchen",
       "location": "Brisbane, Australien",
-      "summary": "Das erste Jahr einer Promotion darüber, wie kollaborative Roboter ihren Zustand und ihre Absichten den Teams vermitteln können, die mit ihnen arbeiten – in der orthopädischen Chirurgie und in der Herstellung von Medizinprodukten.",
+      "summary": "Das erste Jahr einer Promotion darüber, wie kollaborative Roboter ihren Zustand und ihre Absichten den Teams vermitteln können, die mit ihnen arbeiten – in der orthopädischen Chirurgie und in der Herstellung von Medizinprodukten. Insbesondere habe ich mich auf den Anwendungsfall der robotergestützten orthopädischen Chirurgie konzentriert.",
       "role": "Doktorandin",
       "methods": "Literaturrecherche, nicht-teilnehmende Beobachtung",
       "outcomes": ["Der Entwurf meines Promotionsexposés, angenommen bei der Confirmation of Candidature."],
@@ -260,7 +260,7 @@ export default {
         },
         {
           "label": "Projektumfang",
-          "text": "Untersuchen, wie kollaborative Roboter ihre Absichten in der orthopädischen Chirurgie und in der Herstellung von Medizinprodukten zeigen können, wo Teams von Fachkräften die Technologie gemeinsam für komplexe Aufgaben nutzen."
+          "text": "Untersuchen, wie kollaborative Roboter ihre Absichten in der orthopädischen Chirurgie und in der Herstellung von Medizinprodukten zeigen können, wo Teams von Fachkräften die Technologie gemeinsam für Aufgaben mit hohem Risiko nutzen."
         },
         {
           "label": "Methode",
@@ -273,7 +273,7 @@ export default {
           "short": "Mensch-Roboter-Kollaboration im Operationssaal und in der Fabrik.",
           "paragraphs": [
             "Ich habe aktuelle wissenschaftliche Literatur zur Mensch-Roboter-Interaktion im Operationssaal und in Fertigungswerkstätten ausgewertet. Dabei habe ich mich auf Studien konzentriert, die untersuchen, wie Roboter ihre Absichten zeigen.",
-            "Ich habe die Kategorisierung von Absichten nach Pascher et al. (2023) übernommen:\n1. Bewegungsabsicht.\n2. Aufmerksamkeitsabsicht: Signale, die menschliche Aufmerksamkeit wecken.\n3. Zustandsabsicht: Signale, die den inneren Zustand des Roboters zeigen.\n4. Anweisungsabsicht: Signale, die eine Aufforderung an den Nutzer richten."
+            "Ich habe die Kategorisierung von Absichten nach Pascher et al. (2023) übernommen:\n1. Bewegungsabsicht: Signale, die über die nächste Bewegung des Roboters informieren.\n2. Aufmerksamkeitsabsicht: Signale, die menschliche Aufmerksamkeit wecken.\n3. Zustandsabsicht: Signale, die den inneren Zustand des Roboters zeigen.\n4. Anweisungsabsicht: Signale, die eine Aufforderung an den Nutzer richten."
           ]
         },
         {
@@ -296,7 +296,7 @@ export default {
     },
     {
       subtitle: 'Design einer projektionsbasierten Schnittstelle für die Mensch-Roboter-Kollaboration bei der teilautomatisierten Qualitätsprüfung und Nachbearbeitung polierter Oberflächen',
-      tags: ['Mensch-Roboter-Kollaboration', 'Nutzertests in VR', 'Menschzentrierte Fertigung', 'Nutzerforschung mit gemischten Methoden'],
+      tags: ['Mensch-Roboter-Kollaboration', 'Usability-Tests', 'Menschzentrierte Fertigung', 'Nutzerforschung mit gemischten Methoden'],
       location: 'Wien, Österreich',
       summary:
         'Eine Human-in-the-Loop-Lösung zur Teilautomatisierung von Qualitätsprüfung und Polieren keramischer Waschbecken, mit und für Beschäftigte in der Fertigung gestaltet und in einer VR-Simulation evaluiert.',

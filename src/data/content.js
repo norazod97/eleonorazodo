@@ -353,7 +353,7 @@ export const projects = [
       sourceUrl: 'https://unsplash.com/photos/surgeon-in-mask-operating-robotic-surgical-equipment-in-operating-room-L2R8hKBXFak?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
     },
     summary:
-      'The first year of a PhD on how collaborative robots can convey their status and intentions to the teams who work with them, in orthopaedic surgery and medical device manufacturing.',
+      'The first year of a PhD on how collaborative robots can convey their status and intentions to the teams who work with them, in orthopaedic surgery and medical device manufacturing. In particular, I focused on the use case of robotic-assisted orthopaedic surgery.',
     role: 'PhD Candidate',
     methods: 'Literature review, non-participant observation',
     outcomes: ['The draft of my PhD research proposal, accepted at the confirmation of candidature.'],
@@ -373,7 +373,7 @@ export const projects = [
         label: 'Context',
         text: 'PhD at the [Australian Cobotics Centre](https://www.australiancobotics.com/), within the School of Design of QUT, in partnership with Stryker and Cook Medical.',
       },
-      { label: 'Project scope', text: 'Exploring how collaborative robots can display their intentions in orthopaedic surgery and medical device manufacturing, where teams of skilled workers jointly use the technology to perform complex tasks.' },
+      { label: 'Project scope', text: 'Exploring how collaborative robots can display their intentions in orthopaedic surgery and medical device manufacturing, where teams of skilled workers jointly use the technology to perform high-stakes tasks.' },
       { label: 'Method', text: 'Participatory Design within a Research through Design approach.' },
     ],
     process: [
@@ -382,7 +382,7 @@ export const projects = [
         short: 'Human-robot collaboration in the operating room and in the factory.',
         paragraphs: [
           'I reviewed up-to-date scientific literature on human-robot interaction in the operating room and in factory workshops. I focused on studies investigating how robots display their intentions.',
-          'I adopted the categorisation of intent by Pascher et al. (2023):\n1. Motion intent.\n2. Attention intent: signals that capture human attention.\n3. State intent: signals that show the robot’s internal state.\n4. Instruction intent: signals that send a request to the user.',
+          'I adopted the categorisation of intent by Pascher et al. (2023):\n1. Motion intent: signals that inform about the next movement of the robot.\n2. Attention intent: signals that capture human attention.\n3. State intent: signals that show the robot’s internal state.\n4. Instruction intent: signals that send a request to the user.',
         ],
       },
       {
@@ -437,7 +437,7 @@ export const projects = [
       'Four interface configurations to mediate human-robot collaboration, compared as four conditions in a within-subject experiment in VR (N = 28).',
       'Analysis of findings to identify the most optimal interface configuration and guide its future development.',
     ],
-    tags: ['Human-robot collaboration', 'VR user testing', 'Human-centric manufacturing', 'Mixed methods user research'],
+    tags: ['Human-robot collaboration', 'Usability testing', 'Human-centric manufacturing', 'Mixed methods user research'],
     background: [
       {
         label: 'Context',
