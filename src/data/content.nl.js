@@ -240,7 +240,7 @@ export default {
       "outcomes": ["Het concept van mijn promotievoorstel, goedgekeurd bij de confirmation of candidature."],
       "results": [
         "Ik heb mijn promotievoorstel geschreven, rond de onderzoeksvraag: *Hoe kan een robot die in een collaboratieve toepassing wordt gebruikt, zijn intenties overbrengen, zodat gebruikers zich beter bewust zijn van de huidige status en de volgende acties van het systeem?*",
-        "Ik heb mijn eerste mijlpaal, de confirmation of candidature, behaald en mijn onderzoeksvoorstel werd goedgekeurd."
+        "Ik heb mijn eerste mijlpaal, de confirmation of candidature, behaald: mijn onderzoeksvoorstel werd goedgekeurd."
       ],
       "tags": [
         "Mens-robotsamenwerking",
@@ -257,6 +257,10 @@ export default {
         {
           "label": "Context",
           "text": "Promotieonderzoek bij het [Australian Cobotics Centre](https://www.australiancobotics.com/), binnen de School of Design van QUT, in samenwerking met Stryker en Cook Medical."
+        },
+        {
+          "label": "Projectscope",
+          "text": "Onderzoeken hoe collaboratieve robots hun intenties kunnen tonen in de orthopedische chirurgie en de productie van medische hulpmiddelen, waar teams van geschoolde vakmensen de technologie samen gebruiken voor complexe taken."
         },
         {
           "label": "Methode",

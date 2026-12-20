@@ -240,7 +240,7 @@ export default {
       "outcomes": ["El borrador de mi propuesta de investigación doctoral, aceptado en la confirmación de candidatura."],
       "results": [
         "Redacté mi propuesta de investigación doctoral, en torno a la pregunta de investigación: *¿Cómo puede un robot utilizado en una aplicación colaborativa comunicar sus intenciones para aumentar la conciencia de los usuarios sobre el estado actual y las acciones futuras del sistema?*",
-        "Superé mi primer hito, la confirmación de candidatura, y mi propuesta de investigación fue aceptada."
+        "Superé mi primer hito, la confirmación de candidatura: mi propuesta de investigación fue aceptada."
       ],
       "tags": [
         "Colaboración humano-robot",
@@ -257,6 +257,10 @@ export default {
         {
           "label": "Contexto",
           "text": "Doctorado en el [Australian Cobotics Centre](https://www.australiancobotics.com/), dentro de la School of Design de la QUT, en colaboración con Stryker y Cook Medical."
+        },
+        {
+          "label": "Alcance del proyecto",
+          "text": "Explorar cómo los robots colaborativos pueden mostrar sus intenciones en la cirugía ortopédica y en la fabricación de dispositivos médicos, donde equipos de profesionales cualificados usan conjuntamente la tecnología para realizar tareas complejas."
         },
         {
           "label": "Método",

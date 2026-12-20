@@ -240,7 +240,7 @@ export default {
       "outcomes": ["Der Entwurf meines Promotionsexposés, angenommen bei der Confirmation of Candidature."],
       "results": [
         "Ich habe mein Promotionsexposé verfasst, ausgehend von der Forschungsfrage: *Wie kann ein Roboter, der in einer kollaborativen Anwendung eingesetzt wird, seine Absichten vermitteln, damit Nutzer den aktuellen Zustand und die nächsten Aktionen des Systems besser wahrnehmen?*",
-        "Ich habe meinen ersten Meilenstein, die Confirmation of Candidature, bestanden, und mein Forschungsexposé wurde angenommen."
+        "Ich habe meinen ersten Meilenstein, die Confirmation of Candidature, bestanden: Mein Forschungsexposé wurde angenommen."
       ],
       "tags": [
         "Mensch-Roboter-Kollaboration",
@@ -257,6 +257,10 @@ export default {
         {
           "label": "Kontext",
           "text": "Promotion am [Australian Cobotics Centre](https://www.australiancobotics.com/), an der School of Design der QUT, in Partnerschaft mit Stryker und Cook Medical."
+        },
+        {
+          "label": "Projektumfang",
+          "text": "Untersuchen, wie kollaborative Roboter ihre Absichten in der orthopädischen Chirurgie und in der Herstellung von Medizinprodukten zeigen können, wo Teams von Fachkräften die Technologie gemeinsam für komplexe Aufgaben nutzen."
         },
         {
           "label": "Methode",

@@ -346,7 +346,7 @@ export const projects = [
     organisation: 'Queensland University of Technology (QUT) — Australian Cobotics Centre',
     organisationUrl: 'https://www.australiancobotics.com/',
     location: 'Brisbane, Australia',
-    cover: 'images/acc-team.jpg',
+    cover: 'images/acc-mako-or.jpg',
     summary:
       'The first year of a PhD on how collaborative robots can convey their status and intentions to the teams who work with them, in orthopaedic surgery and medical device manufacturing.',
     role: 'PhD Candidate',
@@ -354,7 +354,7 @@ export const projects = [
     outcomes: ['The draft of my PhD research proposal, accepted at the confirmation of candidature.'],
     results: [
       'I wrote my PhD research proposal, around the research question: *How can a robot used in a collaborative application convey its intentions to enhance users’ awareness of the current status and future actions of the system?*',
-      'I passed my first milestone, the confirmation of candidature, and my research proposal was accepted.',
+      'I passed my first milestone, the confirmation of candidature: my research proposal was accepted.',
     ],
     tags: ['Human-robot collaboration', 'Robotic-assisted surgery', 'Literature review', 'Non-participant observation'],
     problem:
@@ -368,6 +368,7 @@ export const projects = [
         label: 'Context',
         text: 'PhD at the [Australian Cobotics Centre](https://www.australiancobotics.com/), within the School of Design of QUT, in partnership with Stryker and Cook Medical.',
       },
+      { label: 'Project scope', text: 'Exploring how collaborative robots can display their intentions in orthopaedic surgery and medical device manufacturing, where teams of skilled workers jointly use the technology to perform complex tasks.' },
       { label: 'Method', text: 'Participatory Design within a Research through Design approach.' },
     ],
     process: [

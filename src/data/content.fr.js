@@ -241,7 +241,7 @@ export default {
       "outcomes": ["Le projet de ma proposition de recherche doctorale, accepté lors de la confirmation de candidature."],
       "results": [
         "J’ai rédigé ma proposition de recherche doctorale, autour de la question de recherche : *Comment un robot utilisé dans une application collaborative peut-il communiquer ses intentions pour renforcer la conscience qu’ont les utilisateurs de l’état actuel et des actions futures du système ?*",
-        "J’ai franchi ma première étape clé, la confirmation de candidature, et ma proposition de recherche a été acceptée."
+        "J’ai franchi ma première étape clé, la confirmation de candidature : ma proposition de recherche a été acceptée."
       ],
       "tags": [
         "Collaboration humain-robot",
@@ -258,6 +258,10 @@ export default {
         {
           "label": "Contexte",
           "text": "Doctorat à l’[Australian Cobotics Centre](https://www.australiancobotics.com/), au sein de la School of Design de la QUT, en partenariat avec Stryker et Cook Medical."
+        },
+        {
+          "label": "Périmètre du projet",
+          "text": "Explorer comment les robots collaboratifs peuvent montrer leurs intentions en chirurgie orthopédique et dans la fabrication de dispositifs médicaux, où des équipes de professionnels qualifiés utilisent ensemble la technologie pour accomplir des tâches complexes."
         },
         {
           "label": "Méthode",
