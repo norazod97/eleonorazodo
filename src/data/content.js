@@ -88,7 +88,7 @@ export const story = {
     {
       place: 'Brisbane, Australia',
       when: 'Bold enough to start a PhD at 26…',
-      text: 'With a master’s diploma in my pocket, I flew down under to continue my research at the **Australian Cobotics Centre**, in the **sunshine**.',
+      text: 'With a master’s diploma in my pocket, I flew down under to continue my research at the **Australian Cobotics Centre**, in the **sunshine**. After my first year, I moved back to Europe and chose a more applied path with the Engineering Doctorate at TU/e.',
       image: {
         src: 'images/story-brisbane.jpg',
         alt: 'Palm trees and the South Bank lagoon with the Brisbane skyline',

@@ -51,7 +51,7 @@ export default {
       {
         place: 'Brisbane, Australie',
         when: 'Assez audacieuse pour commencer un doctorat à 26 ans…',
-        text: 'Mon diplôme de master en poche, je me suis envolée pour l’autre bout du monde afin de poursuivre mes recherches à l’**Australian Cobotics Centre**, sous le **soleil**.',
+        text: 'Mon diplôme de master en poche, je me suis envolée pour l’autre bout du monde afin de poursuivre mes recherches à l’**Australian Cobotics Centre**, sous le **soleil**. Après ma première année, je suis revenue en Europe et j’ai choisi une voie plus appliquée avec l’Engineering Doctorate à la TU/e.',
         image: { alt: 'Des palmiers et le lagon de South Bank avec les gratte-ciel de Brisbane' },
       },
       {

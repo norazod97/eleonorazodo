@@ -50,7 +50,7 @@ export default {
       {
         place: 'Brisbane, Australia',
         when: 'Lo bastante valiente para empezar un doctorado a los 26…',
-        text: 'Con el título de máster en el bolsillo, volé a las antípodas para continuar mi investigación en el **Australian Cobotics Centre**, bajo el **sol**.',
+        text: 'Con el título de máster en el bolsillo, volé a las antípodas para continuar mi investigación en el **Australian Cobotics Centre**, bajo el **sol**. Después de mi primer año, volví a Europa y elegí un camino más aplicado con el Engineering Doctorate en la TU/e.',
         image: { alt: 'Palmeras y la laguna de South Bank con los rascacielos de Brisbane' },
       },
       {

@@ -50,7 +50,7 @@ export default {
       {
         place: 'Brisbane, Australien',
         when: 'Mutig genug, mit 26 eine Promotion zu beginnen…',
-        text: 'Mit dem Masterabschluss in der Tasche flog ich nach Australien, um meine Forschung am **Australian Cobotics Centre** fortzusetzen, im **Sonnenschein**.',
+        text: 'Mit dem Masterabschluss in der Tasche flog ich nach Australien, um meine Forschung am **Australian Cobotics Centre** fortzusetzen, im **Sonnenschein**. Nach meinem ersten Jahr kehrte ich nach Europa zurück und wählte mit dem Engineering Doctorate an der TU/e einen anwendungsorientierteren Weg.',
         image: { alt: 'Palmen und die South-Bank-Lagune vor der Skyline von Brisbane' },
       },
       {

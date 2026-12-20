@@ -50,7 +50,7 @@ export default {
       {
         place: 'Brisbane, Australia',
         when: 'Abbastanza audace da iniziare un dottorato a 26 anni…',
-        text: 'Con la laurea magistrale in tasca, sono volata dall’altra parte del mondo per proseguire la mia ricerca all’**Australian Cobotics Centre**, sotto il **sole**.',
+        text: 'Con la laurea magistrale in tasca, sono volata dall’altra parte del mondo per proseguire la mia ricerca all’**Australian Cobotics Centre**, sotto il **sole**. Dopo il primo anno sono tornata in Europa e ho scelto un percorso più applicato con l’Engineering Doctorate alla TU/e.',
         image: { alt: 'Palme e la laguna di South Bank con lo skyline di Brisbane' },
       },
       {

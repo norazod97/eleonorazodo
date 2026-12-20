@@ -50,7 +50,7 @@ export default {
       {
         place: 'Brisbane, Australië',
         when: 'Moedig genoeg om op mijn 26e aan een promotie te beginnen…',
-        text: 'Met mijn masterdiploma op zak vloog ik naar Australië om mijn onderzoek voort te zetten aan het **Australian Cobotics Centre**, in de **zon**.',
+        text: 'Met mijn masterdiploma op zak vloog ik naar Australië om mijn onderzoek voort te zetten aan het **Australian Cobotics Centre**, in de **zon**. Na mijn eerste jaar keerde ik terug naar Europa en koos ik voor een meer toegepast traject met de Engineering Doctorate aan de TU/e.',
         image: { alt: 'Palmbomen en de South Bank-lagune met de skyline van Brisbane' },
       },
       {
